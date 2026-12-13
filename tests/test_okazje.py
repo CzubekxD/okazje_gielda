@@ -61,11 +61,11 @@ def test_insider_po_spadku_daje_kup_z_widelkami_i_pozycja():
     assert set(k.sygnaly) == {"B", "C"} and k.poziom == "kup"
     w = k.widelki
     assert w["strefa_od"] == 62.0 and w["strefa_do"] == 66.0
-    assert w["wyjscie_ze_strata"] == 60.5  # min(64.5 - 4, 62)
-    assert w["cel"] == 64.0 + 2 * (64.0 - 60.5)
+    assert w["wyjscie_ze_strata"] == 58.0  # min(64.5 - 4, 62, 64 - 1.5 * 4)
+    assert w["cel"] == 64.0 + 2 * (64.0 - 58.0)
     # 50 zł / (64 * 4 * 1.005) = 0.1943 akcji (ułamkowe poza GPW)
     assert k.pozycja["sztuk"] == 0.1943
-    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1943 * (3.5 + 64 * 0.01) * 4, 2)
+    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1943 * (6.0 + 64 * 0.01) * 4, 2)
 
 
 def test_gpw_tylko_cale_akcje():
@@ -103,3 +103,10 @@ def test_subkonto_usd_bez_kosztu_przewalutowania():
     wielkosc_pozycji(k, {**KAPITAL, "subkonta_walutowe": ["USD"]}, 4.0)
     assert k.pozycja["sztuk"] == 0.1953  # 50 / (64 * 4)
     assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1953 * 4 * 4, 2)
+
+
+def test_stop_przy_przecenie_co_najmniej_1_5_atr():
+    k = _kandydat(zmiana_1s=-0.01, dolek_20s=63.5)
+    sygnal_przecena(k, PROGI)
+    policz_widelki(k)
+    assert k.widelki["wyjscie_ze_strata"] == 58.0

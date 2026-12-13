@@ -88,11 +88,12 @@ def policz_widelki(k: Kandydat) -> None:
         ceny = [z["cena"] for z in k.insiderzy if z["cena"] > 0]
         cena_ins = sum(ceny) / len(ceny) if ceny else kurs
         od, do = kurs - 0.5 * atr, kurs + 0.5 * atr
-        stop = min(cena_ins - atr, f["dolek_20s"])
+        stop = min(cena_ins - atr, f["dolek_20s"], kurs - 1.5 * atr)
         typ = "B"
     elif "C" in k.sygnaly:
         od, do = kurs - 0.5 * atr, kurs
-        stop = f["dolek_20s"] - 0.5 * atr
+        # przy kupowaniu przecen ciasny stop szkodzi (Kaminski-Lo): min. 1,5 ATR od kursu
+        stop = min(f["dolek_20s"] - 0.5 * atr, kurs - 1.5 * atr)
         typ = "C"
     elif "D" in k.sygnaly:
         return
