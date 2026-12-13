@@ -14,3 +14,4 @@
 9. Wezwania: licz zysk netto tak samo (spread szacuj z płynności, min. 1% dla małych spółek GPW, Belka 19%). Poniżej 5% netto – tylko informacja, bez rekomendacji.
 10. Strata przy wyjściu zawiera bufor na lukę cenową (0,5 ATR). Podawaj też zysk netto w skali roku (`zysk_netto_roczny_proc`), żeby porównać pomysły o różnym horyzoncie.
 11. Spółki z USA płacące dywidendę: dopisz, że od dywidendy pobierany jest podatek u źródła (15% z formularzem W-8BEN, który XTB obsługuje) i w Polsce dopłaca się do 19%.
+12. Pokaż `ostrzezenia` przy każdej pozycji (wyniki kwartalne w ciągu 7 dni, ta sama branża co inny pomysł lub otwarta pozycja). Przy ostrzeżeniu o wynikach zalecaj poczekać na raport.

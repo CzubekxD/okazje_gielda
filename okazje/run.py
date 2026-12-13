@@ -11,7 +11,7 @@ from pathlib import Path
 
 import yaml
 
-from . import ceny
+from . import ceny, kontekst
 from .sygnaly import (POZIOMY, Kandydat, plynny, policz_widelki, sygnal_insiderzy, sygnal_lista,
                       sygnal_przecena, ustal_poziom, wielkosc_pozycji)
 
@@ -105,6 +105,28 @@ def main(dzis: date | None = None) -> dict:
             k.poziom = "obserwuj"
             k.powody.append("po kosztach i podatku zysk przy celu poniżej progu: nieopłacalne")
         wybrani.append(k)
+    # Kontekst: branża i data wyników (tylko dla kandydatów i otwartych pozycji)
+    otwarte = kontekst.otwarte_pozycje(KATALOG / "data" / "dziennik.csv")
+    branze_pozycji = []
+    for t, w in otwarte.items():
+        sym = ceny.symbol_yahoo(t, w.get("rynek", "USA"))
+        try:
+            branze_pozycji.append((t, kontekst.dane_spolki(sym)["branza"]))
+        except Exception as e:  # noqa: BLE001
+            bledy.append(f"kontekst pozycji {t}: {e}")
+    for k in wybrani:
+        try:
+            d = kontekst.dane_spolki(ceny.symbol_yahoo(k.ticker, k.rynek))
+            k.sektor, k.branza, k.data_wynikow = d["sektor"], d["branza"], d["data_wynikow"]
+        except Exception as e:  # noqa: BLE001
+            bledy.append(f"kontekst {k.ticker}: {e}")
+        o = kontekst.ostrzezenie_wyniki(k.data_wynikow, dzis)
+        if o:
+            k.ostrzezenia.append(o)
+    kup = [(k.ticker, k.branza) for k in wybrani if k.poziom == "kup"]
+    for t, o in kontekst.ostrzezenia_koncentracji(kup, branze_pozycji).items():
+        next(k for k in wybrani if k.ticker == t).ostrzezenia.append(o)
+
     wybrani.sort(key=lambda k: (POZIOMY.index(k.poziom), -len(k.sygnaly), k.fakty["zmiana_20s"]))
 
     wynik = {
@@ -116,6 +138,7 @@ def main(dzis: date | None = None) -> dict:
                         "kandydaci": len(wybrani),
                         "wg_poziomu": {p: sum(k.poziom == p for k in wybrani) for p in POZIOMY}},
         "kandydaci": [asdict(k) for k in wybrani],
+        "otwarte_pozycje": list(otwarte.values()),
         "bledy": bledy[:200],
         "liczba_bledow": len(bledy),
     }

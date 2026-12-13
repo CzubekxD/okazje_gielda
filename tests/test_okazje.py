@@ -127,3 +127,28 @@ def test_duzy_zysk_po_kosztach_oplacalny():
     wielkosc_pozycji(k, {**KAPITAL, "subkonta_walutowe": ["USD"]}, 4.0)
     assert k.pozycja["oplacalny"]
     assert k.pozycja["zysk_netto_proc"] == round((76 / 64 - 1 - 0.001) * 0.81, 4)
+
+
+def test_ostrzezenie_o_wynikach():
+    from datetime import date
+    from okazje.kontekst import ostrzezenie_wyniki
+    assert "3 dni" in ostrzezenie_wyniki("2026-12-17", date(2026, 12, 14))
+    assert ostrzezenie_wyniki("2027-01-30", date(2026, 12, 14)) == ""
+    assert ostrzezenie_wyniki("", date(2026, 12, 14)) == ""
+
+
+def test_koncentracja_branzy():
+    from okazje.kontekst import ostrzezenia_koncentracji
+    o = ostrzezenia_koncentracji([("AMD", "Semiconductors"), ("COIN", "Financial Data")],
+                                 [("NVDA", "Semiconductors")])
+    assert "NVDA" in o["AMD"] and "COIN" not in o
+    o2 = ostrzezenia_koncentracji([("AMD", "Semiconductors"), ("INTC", "Semiconductors")], [])
+    assert "INTC" in o2["AMD"] and "AMD" in o2["INTC"]
+
+
+def test_otwarte_pozycje(tmp_path):
+    from okazje.kontekst import otwarte_pozycje
+    p = tmp_path / "d.csv"
+    p.write_text("data,ticker,rynek,akcja,cena\n2026-12-14,INTC,USA,kupno,64\n"
+                 "2026-12-15,AMD,USA,kupno,400\n2026-12-20,AMD,USA,sprzedaż,450\n")
+    assert list(otwarte_pozycje(p)) == ["INTC"]

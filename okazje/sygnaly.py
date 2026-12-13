@@ -21,6 +21,10 @@ class Kandydat:
     widelki: dict = field(default_factory=dict)
     pozycja: dict = field(default_factory=dict)
     zrodla: list[str] = field(default_factory=list)
+    ostrzezenia: list[str] = field(default_factory=list)
+    sektor: str = ""
+    branza: str = ""
+    data_wynikow: str = ""
 
 
 def _pct(x: float) -> str:
