@@ -117,7 +117,8 @@ def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
         return
     wejscie = (w["strefa_od"] + w["strefa_do"]) / 2
     fx = 1.0 if k.waluta == kapital["waluta"] else kurs_waluty
-    koszt_fx = kapital["koszt_przewalutowania"] if fx != 1.0 else 0.0
+    subkonto = k.waluta in (kapital.get("subkonta_walutowe") or [])
+    koszt_fx = kapital["koszt_przewalutowania"] if fx != 1.0 and not subkonto else 0.0
     cena_pln = wejscie * fx * (1 + koszt_fx)
     budzet = kapital["kwota_na_pomysl"]
     if k.rynek == "GPW" or not kapital.get("ulamkowe_poza_gpw", False):

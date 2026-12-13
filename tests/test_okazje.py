@@ -95,3 +95,11 @@ def test_sama_przecena_to_obserwacja():
     ustal_poziom(k, PROGI)
     policz_widelki(k)
     assert k.poziom == "obserwuj" and k.widelki["strefa_do"] == 64.0
+
+
+def test_subkonto_usd_bez_kosztu_przewalutowania():
+    k = _kandydat()
+    k.widelki = {"strefa_od": 62.0, "strefa_do": 66.0, "wyjscie_ze_strata": 60.0, "cel": 72.0}
+    wielkosc_pozycji(k, {**KAPITAL, "subkonta_walutowe": ["USD"]}, 4.0)
+    assert k.pozycja["sztuk"] == 0.1953  # 50 / (64 * 4)
+    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1953 * 4 * 4, 2)
