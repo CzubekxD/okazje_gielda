@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import io
 import logging
+import time
 
 import pandas as pd
 import requests
@@ -31,11 +32,18 @@ def pobierz(tickery: list[tuple[str, str]], okres: str = "13mo") -> tuple[dict, 
     lista = list(symbole)
     for i in range(0, len(lista), 100):
         paczka = lista[i : i + 100]
-        try:
-            dane = yf.download(paczka, period=okres, interval="1d", group_by="ticker",
-                               auto_adjust=False, progress=False, threads=True)
-        except Exception as e:  # noqa: BLE001
-            bledy.append(f"yfinance paczka {i}: {e}")
+        dane = None
+        for proba in range(3):  # Yahoo bywa kapryśne: 3 próby z przerwą
+            try:
+                dane = yf.download(paczka, period=okres, interval="1d", group_by="ticker",
+                                   auto_adjust=False, progress=False, threads=True)
+                break
+            except Exception as e:  # noqa: BLE001
+                if proba == 2:
+                    bledy.append(f"yfinance paczka {i}: {e}")
+                time.sleep(5 * (proba + 1))
+        time.sleep(2)
+        if dane is None:
             continue
         for sym in paczka:
             try:
