@@ -5,12 +5,12 @@ z widełkami cenowymi i uzasadnieniem. Nie składa zleceń.
 
 ## Jak to działa
 
-1. **6:30 (dni sesyjne), GitHub Actions** – `python -m okazje.run`:
+1. **ok. 5:45 (dni sesyjne), GitHub Actions** – `python -m okazje.run`:
    - ceny z Yahoo Finance (S&P 500 + lista GPW z `config.yaml` + lista obserwacyjna),
    - zakupy insiderów (Form 4) i czerwone flagi (NT 10-Q/10-K, 8-K pkt 4.02) z SEC EDGAR,
    - sygnały A–D, bramki ryzyka, widełki i wielkość pozycji,
    - wynik: `data/latest.json` i `data/daily/RRRR-MM-DD.json`.
-2. **7:30, Claude** czyta `data/latest.json`, sprawdza przyczyny przecen i wezwania na GPW,
+2. **ok. 7:15, Claude** czyta `data/latest.json`, sprawdza przyczyny przecen i wezwania na GPW,
    pisze raport w wątku projektu. Zasady raportu: `RAPORT.md`.
 3. **Ty** wpisujesz widełki jako alarmy cenowe i zlecenia z limitem w XTB.
 4. **Dziennik**: `data/dziennik.csv` (transakcje), rozliczenie co tydzień.

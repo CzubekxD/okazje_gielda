@@ -2,7 +2,7 @@ name: Dane dzienne
 
 on:
   schedule:
-    - cron: "30 5 * * 1-5"   # 6:30 w Warszawie zimą (UTC+1); latem 7:30
+    - cron: "45 4 * * 1-5"   # 5:45 w Warszawie zimą (UTC+1), latem 6:45; zapas na opóźnienia crona GitHuba
   workflow_dispatch: {}
 
 permissions:
