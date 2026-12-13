@@ -12,3 +12,5 @@
 7. Brak okazji to też wynik: napisz „dziś nic wyraźnego” zamiast naciągać.
 8. Przy każdej pozycji podaj **zysk netto przy celu** (`pozycja.zysk_netto_proc` i `zysk_netto_pln`: po spreadzie, przewalutowaniu i podatku Belki). Pozycje z `oplacalny: false` oznacz jako „nieopłacalne przy 50 zł” i nie rekomenduj zakupu.
 9. Wezwania: licz zysk netto tak samo (spread szacuj z płynności, min. 1% dla małych spółek GPW, Belka 19%). Poniżej 5% netto – tylko informacja, bez rekomendacji.
+10. Strata przy wyjściu zawiera bufor na lukę cenową (0,5 ATR). Podawaj też zysk netto w skali roku (`zysk_netto_roczny_proc`), żeby porównać pomysły o różnym horyzoncie.
+11. Spółki z USA płacące dywidendę: dopisz, że od dywidendy pobierany jest podatek u źródła (15% z formularzem W-8BEN, który XTB obsługuje) i w Polsce dopłaca się do 19%.

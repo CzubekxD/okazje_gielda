@@ -109,6 +109,7 @@ def policz_widelki(k: Kandydat) -> None:
     k.widelki = {k_: round(v, 2) for k_, v in
                  {"strefa_od": od, "strefa_do": do, "wyjscie_ze_strata": stop, "cel": cel}.items()}
     k.widelki["waznosc_sesji"] = 5
+    k.widelki["horyzont_dni"] = 90 if typ == "B" else 60
 
 
 def szacowany_spread(obrot: float, rynek: str) -> float:
@@ -133,7 +134,10 @@ def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
         szt = float(math.floor(budzet / cena_pln))
     else:
         szt = math.floor(budzet / cena_pln * 10000) / 10000
-    strata_na_akcje = ((wejscie - w["wyjscie_ze_strata"]) + wejscie * 2 * koszt_fx) * fx
+    # poślizg: przy luce cenowej sprzedaż wypada poniżej poziomu wyjścia; bufor 0,5 ATR
+    atr = k.fakty.get("atr14", 0) or 0
+    poslizg = 0.5 * atr if atr == atr else 0.0
+    strata_na_akcje = ((wejscie - w["wyjscie_ze_strata"] + poslizg) + wejscie * 2 * koszt_fx) * fx
     # zysk netto przy celu: po spreadzie, przewalutowaniu i podatku Belki
     spread = szacowany_spread(k.fakty.get("obrot_20s", 0), k.rynek)
     brutto = w["cel"] / wejscie - 1
@@ -146,6 +150,9 @@ def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
         "koszty_proc": round(spread + 2 * koszt_fx, 4),
         "zysk_netto_proc": round(netto, 4),
         "zysk_netto_pln": round(szt * cena_pln * netto, 2),
+        "horyzont_dni": w.get("horyzont_dni"),
+        "zysk_netto_roczny_proc": round((1 + netto) ** (365 / w["horyzont_dni"]) - 1, 4)
+        if w.get("horyzont_dni") and netto > -1 else None,
         "oplacalny": oplacalny,
         "sztuk": szt,
         "wartosc_pln": round(szt * cena_pln, 2),

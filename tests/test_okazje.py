@@ -65,7 +65,7 @@ def test_insider_po_spadku_daje_kup_z_widelkami_i_pozycja():
     assert w["cel"] == 64.0 + 2 * (64.0 - 58.0)
     # 50 zł / (64 * 4 * 1.005) = 0.1943 akcji (ułamkowe poza GPW)
     assert k.pozycja["sztuk"] == 0.1943
-    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1943 * (6.0 + 64 * 0.01) * 4, 2)
+    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1943 * (6.0 + 2.0 + 64 * 0.01) * 4, 2)
 
 
 def test_gpw_tylko_cale_akcje():
@@ -102,7 +102,7 @@ def test_subkonto_usd_bez_kosztu_przewalutowania():
     k.widelki = {"strefa_od": 62.0, "strefa_do": 66.0, "wyjscie_ze_strata": 60.0, "cel": 72.0}
     wielkosc_pozycji(k, {**KAPITAL, "subkonta_walutowe": ["USD"]}, 4.0)
     assert k.pozycja["sztuk"] == 0.1953  # 50 / (64 * 4)
-    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1953 * 4 * 4, 2)
+    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1953 * (4 + 2) * 4, 2)
 
 
 def test_stop_przy_przecenie_co_najmniej_1_5_atr():
