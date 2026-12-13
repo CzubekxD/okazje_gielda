@@ -111,22 +111,25 @@ def policz_widelki(k: Kandydat) -> None:
 
 
 def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
+    """Stała kwota na pomysł. Poza GPW akcje ułamkowe (XTB), na GPW tylko całe akcje."""
     w = k.widelki
     if not w or "wyjscie_ze_strata" not in w:
         return
     wejscie = (w["strefa_od"] + w["strefa_do"]) / 2
     fx = 1.0 if k.waluta == kapital["waluta"] else kurs_waluty
     koszt_fx = kapital["koszt_przewalutowania"] if fx != 1.0 else 0.0
-    ryzyko_na_akcje = ((wejscie - w["wyjscie_ze_strata"]) + wejscie * 2 * koszt_fx) * fx
-    if ryzyko_na_akcje <= 0:
-        return
-    budzet_ryzyka = kapital["kwota"] * kapital["ryzyko_na_pomysl"]
-    szt = math.floor(budzet_ryzyka / ryzyko_na_akcje)
-    max_szt = math.floor(kapital["kwota"] * kapital["max_udzial_w_walorze"] / (wejscie * fx))
-    szt = min(szt, max_szt)
+    cena_pln = wejscie * fx * (1 + koszt_fx)
+    budzet = kapital["kwota_na_pomysl"]
+    if k.rynek == "GPW" or not kapital.get("ulamkowe_poza_gpw", False):
+        szt = float(math.floor(budzet / cena_pln))
+    else:
+        szt = math.floor(budzet / cena_pln * 10000) / 10000
+    strata_na_akcje = ((wejscie - w["wyjscie_ze_strata"]) + wejscie * 2 * koszt_fx) * fx
+    zysk_na_akcje = ((w["cel"] - wejscie) - wejscie * 2 * koszt_fx) * fx
     k.pozycja = {
         "sztuk": szt,
-        "wartosc_pln": round(szt * wejscie * fx, 2),
-        "ryzyko_pln": round(szt * ryzyko_na_akcje, 2),
-        "uwaga": "kapitał za mały na 1 akcję przy tym ryzyku" if szt == 0 else "",
+        "wartosc_pln": round(szt * cena_pln, 2),
+        "strata_przy_wyjsciu_pln": round(szt * strata_na_akcje, 2),
+        "zysk_przy_celu_pln": round(szt * zysk_na_akcje, 2),
+        "uwaga": f"1 akcja kosztuje ok. {cena_pln:.0f} zł, więcej niż kwota na pomysł" if szt == 0 else "",
     }

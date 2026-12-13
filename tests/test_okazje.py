@@ -11,7 +11,7 @@ from okazje.wskazniki import atr, podsumuj, stopa_zwrotu
 
 PROGI = {"przecena_1_sesja": -0.12, "przecena_20_sesji": -0.25, "insider_spadek_od_szczytu": -0.20,
          "insider_okno_dni": 30, "plynnosc_min_usd": 1e6, "plynnosc_min_pln": 1e5, "insider_min_usd": 100000}
-KAPITAL = {"waluta": "PLN", "kwota": 10000, "ryzyko_na_pomysl": 0.01, "max_udzial_w_walorze": 0.2,
+KAPITAL = {"waluta": "PLN", "kwota": 100, "kwota_na_pomysl": 50, "ulamkowe_poza_gpw": True,
            "koszt_przewalutowania": 0.005}
 
 
@@ -63,8 +63,16 @@ def test_insider_po_spadku_daje_kup_z_widelkami_i_pozycja():
     assert w["strefa_od"] == 62.0 and w["strefa_do"] == 66.0
     assert w["wyjscie_ze_strata"] == 60.5  # min(64.5 - 4, 62)
     assert w["cel"] == 64.0 + 2 * (64.0 - 60.5)
-    # ryzyko na akcję w PLN: (3.5 + 64*0.01) * 4 = 16.56 -> 100 zł / 16.56 = 6 szt.
-    assert k.pozycja["sztuk"] == 6
+    # 50 zł / (64 * 4 * 1.005) = 0.1943 akcji (ułamkowe poza GPW)
+    assert k.pozycja["sztuk"] == 0.1943
+    assert k.pozycja["strata_przy_wyjsciu_pln"] == round(0.1943 * (3.5 + 64 * 0.01) * 4, 2)
+
+
+def test_gpw_tylko_cale_akcje():
+    k = Kandydat(ticker="LPP", rynek="GPW", waluta="PLN", fakty={})
+    k.widelki = {"strefa_od": 15000, "strefa_do": 15200, "wyjscie_ze_strata": 14000, "cel": 17000}
+    wielkosc_pozycji(k, KAPITAL, 4.0)
+    assert k.pozycja["sztuk"] == 0 and k.pozycja["uwaga"]
 
 
 def test_czerwona_flaga_obniza_poziom():
