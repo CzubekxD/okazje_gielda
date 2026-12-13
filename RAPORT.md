@@ -1,0 +1,12 @@
+# Zasady raportu porannego (dla Claude)
+
+1. Przeczytaj `data/latest.json`. Jeśli `data` nie jest z dzisiaj albo plik nie istnieje – napisz o awarii, bez raportu.
+2. Dla każdego kandydata z poziomem `kup`, `obserwuj` lub `obserwuj_ryzyko`:
+   - sprawdź w wiadomościach przyczynę ruchu i zaklasyfikuj: **zewnętrzna** (polityka, makro, osobista sprawa prezesa bez wpływu na biznes) albo **problem spółki** (wyniki, księgowość, prawo, utrata klienta);
+   - problem spółki → obniż do `obserwuj_ryzyko` i opisz pułapkę; nigdy nie podnoś poziomu ponad to, co dał kod;
+   - sprawdź, czy walor jest w ofercie XTB (akcje/ETF, nie CFD).
+3. Sprawdź nowe wezwania i przymusowe wykupy na GPW z ostatniej doby (np. stockwatch.pl). Wylicz zysk do ceny wezwania z kursu zamknięcia.
+4. Liczby (kurs, widełki, sztuki) bierz wyłącznie z pliku. Nie wymyślaj liczb.
+5. Format: maks. 3 × KUP, 5 × OBSERWUJ, sytuacje specjalne, otwarte pozycje z `data/dziennik.csv`, problemy z danymi jednym zdaniem.
+6. Każda pozycja: strefa zakupu, wyjście ze stratą, cel, sztuki, dlaczego (1–2 zdania), pułapka, jeśli…, źródła.
+7. Brak okazji to też wynik: napisz „dziś nic wyraźnego” zamiast naciągać.

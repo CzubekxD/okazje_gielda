@@ -1,0 +1,33 @@
+# Konfiguracja systemu okazji giełdowych. Edytuj śmiało.
+
+kapital:
+  waluta: PLN
+  kwota: 10000          # kapitał testowy (do ustalenia)
+  ryzyko_na_pomysl: 0.01  # 1% kapitału na pomysł
+  max_udzial_w_walorze: 0.20
+  max_pozycji: 5
+  koszt_przewalutowania: 0.005  # XTB: 0,5% w każdą stronę
+
+progi:
+  przecena_1_sesja: -0.12      # typ C: spadek o 12% w jednej sesji
+  przecena_20_sesji: -0.25     # typ C: spadek o 25% w 20 sesjach
+  insider_spadek_od_szczytu: -0.20  # typ B: zakup po spadku >= 20% od szczytu 52 tyg.
+  insider_okno_dni: 30
+  plynnosc_min_usd: 1000000    # średni obrót dzienny (20 sesji)
+  plynnosc_min_pln: 100000
+  flagi_okno_dni: 90           # NT 10-Q / NT 10-K w tym oknie = czerwona flaga
+
+# Uniwersum. "sp500" pobiera aktualny skład z Wikipedii.
+uniwersum:
+  usa: sp500
+  usa_dodatkowe: []            # np. [KLAR, UPBD]
+  gpw:                         # tickery GPW (bez .WA); lista startowa, do uzupełnienia
+    [PKO, PKN, PZU, PEO, KGH, LPP, DNP, ALE, CDR, SPL, MBK, CPS, OPL, PGE, KRU,
+     KTY, BDX, ALR, PCO, ZAB, JSW, TPE, ENA, MIL, BHW, ACP, ASB, CCC, XTB, ATT,
+     GPW, PEP, ZEP, BFT, TEN, 11B, DOM, ING, WPL, NEU, EAT, ECH, GPP, ASE, PLW]
+
+# Typ D: Twoja lista obserwacyjna. cena = cena zainteresowania.
+lista_obserwacyjna: []
+#  - ticker: NVDA
+#    cena: 120
+#    notatka: "chcę mieć przy wycenie jak w 2024"

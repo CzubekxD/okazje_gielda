@@ -1,0 +1,89 @@
+import math
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from okazje.edgar import parsuj_form4
+from okazje.sygnaly import (Kandydat, policz_widelki, sygnal_insiderzy, sygnal_przecena,
+                            ustal_poziom, wielkosc_pozycji)
+from okazje.wskazniki import atr, podsumuj, stopa_zwrotu
+
+PROGI = {"przecena_1_sesja": -0.12, "przecena_20_sesji": -0.25, "insider_spadek_od_szczytu": -0.20,
+         "insider_okno_dni": 30, "plynnosc_min_usd": 1e6, "plynnosc_min_pln": 1e5, "insider_min_usd": 100000}
+KAPITAL = {"waluta": "PLN", "kwota": 10000, "ryzyko_na_pomysl": 0.01, "max_udzial_w_walorze": 0.2,
+           "koszt_przewalutowania": 0.005}
+
+
+def _df(close):
+    close = pd.Series(close, index=pd.bdate_range("2026-01-01", periods=len(close)), dtype=float)
+    return pd.DataFrame({"Open": close, "High": close + 1, "Low": close - 1, "Close": close, "Volume": 1e6})
+
+
+def test_atr_stalego_zakresu():
+    assert atr(_df([100] * 30)) == 2.0
+
+
+def test_stopa_zwrotu():
+    s = pd.Series([100, 110, 88.0])
+    assert math.isclose(stopa_zwrotu(s, 1), -0.2)
+    assert math.isnan(stopa_zwrotu(s, 5))
+
+
+def test_podsumuj_spadek_od_szczytu():
+    f = podsumuj(_df(list(np.linspace(100, 200, 50)) + [100.0]))
+    assert f["od_szczytu_52t"] == -0.5 and f["zmiana_1s"] == -0.5
+
+
+def test_parsuj_form4():
+    t = parsuj_form4(Path(__file__).with_name("fixtures").joinpath("form4.xml").read_text())
+    assert len(t) == 2
+    kup = t[0]
+    assert kup["kod"] == "P" and kup["ceo_cfo"] and kup["wartosc_usd"] == 9_675_000
+    assert not kup["plan_10b5_1"]
+
+
+def _kandydat(**fakty):
+    f = {"kurs": 64.0, "zmiana_1s": -0.28, "zmiana_20s": -0.30, "od_szczytu_52t": -0.46,
+         "atr14": 4.0, "dolek_20s": 62.0, "obrot_20s": 5e9}
+    f.update(fakty)
+    return Kandydat(ticker="INTC", rynek="USA", waluta="USD", fakty=f)
+
+
+def test_insider_po_spadku_daje_kup_z_widelkami_i_pozycja():
+    k = _kandydat()
+    sygnal_przecena(k, PROGI)
+    zakup = {"osoba": "Doe", "ceo_cfo": True, "wartosc_usd": 9.7e6, "cena": 64.5, "link": "x"}
+    sygnal_insiderzy(k, [zakup], PROGI)
+    ustal_poziom(k, PROGI)
+    policz_widelki(k)
+    wielkosc_pozycji(k, KAPITAL, 4.0)
+    assert set(k.sygnaly) == {"B", "C"} and k.poziom == "kup"
+    w = k.widelki
+    assert w["strefa_od"] == 62.0 and w["strefa_do"] == 66.0
+    assert w["wyjscie_ze_strata"] == 60.5  # min(64.5 - 4, 62)
+    assert w["cel"] == 64.0 + 2 * (64.0 - 60.5)
+    # ryzyko na akcję w PLN: (3.5 + 64*0.01) * 4 = 16.56 -> 100 zł / 16.56 = 6 szt.
+    assert k.pozycja["sztuk"] == 6
+
+
+def test_czerwona_flaga_obniza_poziom():
+    k = _kandydat()
+    sygnal_insiderzy(k, [{"osoba": "Doe", "ceo_cfo": True, "wartosc_usd": 1e6, "cena": 64, "link": "x"}], PROGI)
+    k.flagi.append("opóźniony raport (NT 10-Q), 2026-12-01")
+    ustal_poziom(k, PROGI)
+    assert k.poziom == "obserwuj_ryzyko"
+
+
+def test_maly_zakup_insidera_ignorowany():
+    k = _kandydat()
+    sygnal_insiderzy(k, [{"osoba": "Doe", "ceo_cfo": True, "wartosc_usd": 5000, "cena": 64, "link": "x"}], PROGI)
+    assert k.sygnaly == []
+
+
+def test_sama_przecena_to_obserwacja():
+    k = _kandydat(zmiana_1s=-0.01)
+    sygnal_przecena(k, PROGI)
+    ustal_poziom(k, PROGI)
+    policz_widelki(k)
+    assert k.poziom == "obserwuj" and k.widelki["strefa_do"] == 64.0

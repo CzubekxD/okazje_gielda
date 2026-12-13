@@ -1,0 +1,132 @@
+"""Sygnały A–D, bramki ryzyka, widełki i wielkość pozycji. Wszystkie liczby liczy kod."""
+from __future__ import annotations
+
+import math
+from dataclasses import dataclass, field
+
+POZIOMY = ["kup", "obserwuj", "obserwuj_ryzyko", "budzik"]
+
+
+@dataclass
+class Kandydat:
+    ticker: str
+    rynek: str  # "USA" | "GPW"
+    waluta: str
+    fakty: dict
+    sygnaly: list[str] = field(default_factory=list)
+    powody: list[str] = field(default_factory=list)
+    flagi: list[str] = field(default_factory=list)
+    insiderzy: list[dict] = field(default_factory=list)
+    poziom: str = "obserwuj"
+    widelki: dict = field(default_factory=dict)
+    pozycja: dict = field(default_factory=dict)
+    zrodla: list[str] = field(default_factory=list)
+
+
+def _pct(x: float) -> str:
+    return f"{x * 100:+.1f}%"
+
+
+def plynny(f: dict, waluta: str, progi: dict) -> bool:
+    prog = progi["plynnosc_min_usd"] if waluta == "USD" else progi["plynnosc_min_pln"]
+    return f.get("obrot_20s", 0) >= prog
+
+
+def sygnal_przecena(k: Kandydat, progi: dict) -> None:
+    f = k.fakty
+    if f["zmiana_1s"] <= progi["przecena_1_sesja"]:
+        k.sygnaly.append("C")
+        k.powody.append(f"spadek {_pct(f['zmiana_1s'])} w jednej sesji")
+    elif f["zmiana_20s"] <= progi["przecena_20_sesji"]:
+        k.sygnaly.append("C")
+        k.powody.append(f"spadek {_pct(f['zmiana_20s'])} w 20 sesjach")
+
+
+def sygnal_insiderzy(k: Kandydat, zakupy: list[dict], progi: dict) -> None:
+    if not zakupy:
+        return
+    osoby = {z["osoba"] for z in zakupy}
+    wartosc = sum(z["wartosc_usd"] for z in zakupy)
+    ceo_cfo = any(z["ceo_cfo"] for z in zakupy)
+    if wartosc < progi.get("insider_min_usd", 100000):
+        return
+    if len(osoby) >= 2 or ceo_cfo:
+        k.sygnaly.append("B")
+        k.insiderzy = zakupy
+        kto = "prezes/CFO" if ceo_cfo else f"{len(osoby)} insiderów"
+        k.powody.append(f"{kto} kupił(o) akcje za {wartosc:,.0f} USD w {progi['insider_okno_dni']} dni".replace(",", " "))
+        k.zrodla += sorted({z["link"] for z in zakupy})
+
+
+def sygnal_lista(k: Kandydat, pozycja_listy: dict) -> None:
+    cena = float(pozycja_listy["cena"])
+    if k.fakty["kurs"] <= cena * 1.02:
+        k.sygnaly.append("D")
+        k.powody.append(f"kurs {k.fakty['kurs']} przy Twojej cenie zainteresowania {cena}")
+
+
+def ustal_poziom(k: Kandydat, progi: dict) -> None:
+    s = set(k.sygnaly)
+    f = k.fakty
+    if "B" in s and f["od_szczytu_52t"] <= progi["insider_spadek_od_szczytu"]:
+        k.poziom = "kup"
+    elif "B" in s and "C" in s:
+        k.poziom = "kup"  # zbieżność dwóch niezależnych typów
+    elif s == {"D"}:
+        k.poziom = "budzik"
+    else:
+        k.poziom = "obserwuj"
+    if k.flagi and k.poziom in ("kup", "obserwuj"):
+        k.poziom = "obserwuj_ryzyko"
+
+
+def policz_widelki(k: Kandydat) -> None:
+    f, atr, kurs = k.fakty, k.fakty["atr14"], k.fakty["kurs"]
+    if math.isnan(atr) or atr <= 0:
+        return
+    if "B" in k.sygnaly:
+        ceny = [z["cena"] for z in k.insiderzy if z["cena"] > 0]
+        cena_ins = sum(ceny) / len(ceny) if ceny else kurs
+        od, do = kurs - 0.5 * atr, kurs + 0.5 * atr
+        stop = min(cena_ins - atr, f["dolek_20s"])
+        typ = "B"
+    elif "C" in k.sygnaly:
+        od, do = kurs - 0.5 * atr, kurs
+        stop = f["dolek_20s"] - 0.5 * atr
+        typ = "C"
+    elif "D" in k.sygnaly:
+        return
+    else:
+        return
+    srodek = (od + do) / 2
+    if typ == "C":
+        spadek = min(f["zmiana_1s"], f["zmiana_20s"])
+        przed = kurs / (1 + spadek)
+        cel = kurs + 0.5 * (przed - kurs)
+    else:
+        cel = srodek + 2 * (srodek - stop)
+    k.widelki = {k_: round(v, 2) for k_, v in
+                 {"strefa_od": od, "strefa_do": do, "wyjscie_ze_strata": stop, "cel": cel}.items()}
+    k.widelki["waznosc_sesji"] = 5
+
+
+def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
+    w = k.widelki
+    if not w or "wyjscie_ze_strata" not in w:
+        return
+    wejscie = (w["strefa_od"] + w["strefa_do"]) / 2
+    fx = 1.0 if k.waluta == kapital["waluta"] else kurs_waluty
+    koszt_fx = kapital["koszt_przewalutowania"] if fx != 1.0 else 0.0
+    ryzyko_na_akcje = ((wejscie - w["wyjscie_ze_strata"]) + wejscie * 2 * koszt_fx) * fx
+    if ryzyko_na_akcje <= 0:
+        return
+    budzet_ryzyka = kapital["kwota"] * kapital["ryzyko_na_pomysl"]
+    szt = math.floor(budzet_ryzyka / ryzyko_na_akcje)
+    max_szt = math.floor(kapital["kwota"] * kapital["max_udzial_w_walorze"] / (wejscie * fx))
+    szt = min(szt, max_szt)
+    k.pozycja = {
+        "sztuk": szt,
+        "wartosc_pln": round(szt * wejscie * fx, 2),
+        "ryzyko_pln": round(szt * ryzyko_na_akcje, 2),
+        "uwaga": "kapitał za mały na 1 akcję przy tym ryzyku" if szt == 0 else "",
+    }
