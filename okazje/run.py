@@ -100,8 +100,10 @@ def main(dzis: date | None = None) -> dict:
             continue
         ustal_poziom(k, progi)
         policz_widelki(k)
-        if k.poziom == "kup":
-            wielkosc_pozycji(k, cfg["kapital"], usdpln)
+        wielkosc_pozycji(k, cfg["kapital"], usdpln)
+        if k.poziom == "kup" and k.pozycja and not k.pozycja["oplacalny"]:
+            k.poziom = "obserwuj"
+            k.powody.append("po kosztach i podatku zysk przy celu poniżej progu: nieopłacalne")
         wybrani.append(k)
     wybrani.sort(key=lambda k: (POZIOMY.index(k.poziom), -len(k.sygnaly), k.fakty["zmiana_20s"]))
 

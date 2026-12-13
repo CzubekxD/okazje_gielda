@@ -12,7 +12,7 @@ from okazje.wskazniki import atr, podsumuj, stopa_zwrotu
 PROGI = {"przecena_1_sesja": -0.12, "przecena_20_sesji": -0.25, "insider_spadek_od_szczytu": -0.20,
          "insider_okno_dni": 30, "plynnosc_min_usd": 1e6, "plynnosc_min_pln": 1e5, "insider_min_usd": 100000}
 KAPITAL = {"waluta": "PLN", "kwota": 100, "kwota_na_pomysl": 50, "ulamkowe_poza_gpw": True,
-           "koszt_przewalutowania": 0.005}
+           "koszt_przewalutowania": 0.005, "podatek_belki": 0.19, "min_zysk_netto": 0.05}
 
 
 def _df(close):
@@ -110,3 +110,20 @@ def test_stop_przy_przecenie_co_najmniej_1_5_atr():
     sygnal_przecena(k, PROGI)
     policz_widelki(k)
     assert k.widelki["wyjscie_ze_strata"] == 58.0
+
+
+def test_maly_zysk_po_kosztach_nieoplacalny():
+    k = Kandydat(ticker="ZEP", rynek="GPW", waluta="PLN", fakty={"obrot_20s": 500_000})
+    k.widelki = {"strefa_od": 23.9, "strefa_do": 24.1, "wyjscie_ze_strata": 22.0, "cel": 24.5}
+    wielkosc_pozycji(k, KAPITAL, 4.0)
+    p = k.pozycja
+    # brutto ~2,1%, spread 2% (mało płynna) -> ok. 0,1% przed podatkiem
+    assert not p["oplacalny"] and p["zysk_netto_proc"] < 0.01
+
+
+def test_duzy_zysk_po_kosztach_oplacalny():
+    k = Kandydat(ticker="INTC", rynek="USA", waluta="USD", fakty={"obrot_20s": 5e9})
+    k.widelki = {"strefa_od": 62.0, "strefa_do": 66.0, "wyjscie_ze_strata": 58.0, "cel": 76.0}
+    wielkosc_pozycji(k, {**KAPITAL, "subkonta_walutowe": ["USD"]}, 4.0)
+    assert k.pozycja["oplacalny"]
+    assert k.pozycja["zysk_netto_proc"] == round((76 / 64 - 1 - 0.001) * 0.81, 4)

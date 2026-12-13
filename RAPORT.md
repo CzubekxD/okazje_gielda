@@ -10,3 +10,5 @@
 5. Format: maks. 3 × KUP, 5 × OBSERWUJ, sytuacje specjalne, otwarte pozycje z `data/dziennik.csv`, problemy z danymi jednym zdaniem.
 6. Każda pozycja: strefa zakupu, wyjście ze stratą, cel, sztuki, dlaczego (1–2 zdania), pułapka, jeśli…, źródła.
 7. Brak okazji to też wynik: napisz „dziś nic wyraźnego” zamiast naciągać.
+8. Przy każdej pozycji podaj **zysk netto przy celu** (`pozycja.zysk_netto_proc` i `zysk_netto_pln`: po spreadzie, przewalutowaniu i podatku Belki). Pozycje z `oplacalny: false` oznacz jako „nieopłacalne przy 50 zł” i nie rekomenduj zakupu.
+9. Wezwania: licz zysk netto tak samo (spread szacuj z płynności, min. 1% dla małych spółek GPW, Belka 19%). Poniżej 5% netto – tylko informacja, bez rekomendacji.

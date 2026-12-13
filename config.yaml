@@ -7,7 +7,9 @@ kapital:
   kwota_na_pomysl: 50          # stała kwota na jedną pozycję (2 pomysły miesięcznie)
   ulamkowe_poza_gpw: true      # XTB: akcje ułamkowe dla USA/UE; na GPW całe akcje
   koszt_przewalutowania: 0.005 # XTB: 0,5% przy przewalutowaniu
-  subkonta_walutowe: [USD]     # środki zostają w tej walucie: brak kosztu przewalutowania na transakcji
+  subkonta_walutowe: [USD]
+  podatek_belki: 0.19          # od zysku; 0 jeśli kupujesz na IKE/IKZE
+  min_zysk_netto: 0.05         # poniżej tego zysku netto przy celu pomysł = nieopłacalny     # środki zostają w tej walucie: brak kosztu przewalutowania na transakcji
 
 progi:
   przecena_1_sesja: -0.12      # typ C: spadek o 12% w jednej sesji

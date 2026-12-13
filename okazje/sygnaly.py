@@ -111,6 +111,13 @@ def policz_widelki(k: Kandydat) -> None:
     k.widelki["waznosc_sesji"] = 5
 
 
+def szacowany_spread(obrot: float, rynek: str) -> float:
+    """Koszt wejścia i wyjścia (połowa spreadu x 2) szacowany z płynności. Przybliżenie."""
+    if rynek != "GPW":
+        return 0.001 if obrot >= 50e6 else 0.003 if obrot >= 5e6 else 0.01
+    return 0.003 if obrot >= 10e6 else 0.008 if obrot >= 1e6 else 0.02
+
+
 def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
     """Stała kwota na pomysł. Poza GPW akcje ułamkowe (XTB), na GPW tylko całe akcje."""
     w = k.widelki
@@ -127,11 +134,21 @@ def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
     else:
         szt = math.floor(budzet / cena_pln * 10000) / 10000
     strata_na_akcje = ((wejscie - w["wyjscie_ze_strata"]) + wejscie * 2 * koszt_fx) * fx
-    zysk_na_akcje = ((w["cel"] - wejscie) - wejscie * 2 * koszt_fx) * fx
+    # zysk netto przy celu: po spreadzie, przewalutowaniu i podatku Belki
+    spread = szacowany_spread(k.fakty.get("obrot_20s", 0), k.rynek)
+    brutto = w["cel"] / wejscie - 1
+    przed_podatkiem = brutto - spread - 2 * koszt_fx
+    belka = kapital.get("podatek_belki", 0.19)
+    netto = przed_podatkiem * (1 - belka) if przed_podatkiem > 0 else przed_podatkiem
+    oplacalny = netto >= kapital.get("min_zysk_netto", 0.05)
     k.pozycja = {
+        "zysk_brutto_proc": round(brutto, 4),
+        "koszty_proc": round(spread + 2 * koszt_fx, 4),
+        "zysk_netto_proc": round(netto, 4),
+        "zysk_netto_pln": round(szt * cena_pln * netto, 2),
+        "oplacalny": oplacalny,
         "sztuk": szt,
         "wartosc_pln": round(szt * cena_pln, 2),
         "strata_przy_wyjsciu_pln": round(szt * strata_na_akcje, 2),
-        "zysk_przy_celu_pln": round(szt * zysk_na_akcje, 2),
         "uwaga": f"1 akcja kosztuje ok. {cena_pln:.0f} zł, więcej niż kwota na pomysł" if szt == 0 else "",
     }
