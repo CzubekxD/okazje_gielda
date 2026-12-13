@@ -1,6 +1,6 @@
 {
  "data": "2026-12-13",
- "wygenerowano": "2026-12-13T19:14:14+00:00",
+ "wygenerowano": "2026-12-13T20:30:43+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-11",
@@ -70,10 +70,27 @@
     "strefa_do": 420.28,
     "wyjscie_ze_strata": 353.39,
     "cel": 502.77,
-    "waznosc_sesji": 5
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
    },
-   "pozycja": {},
-   "zrodla": []
+   "pozycja": {
+    "zysk_brutto_proc": 0.221,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1782,
+    "zysk_netto_pln": 8.89,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.7115,
+    "oplacalny": true,
+    "sztuk": 0.0293,
+    "wartosc_pln": 49.9,
+    "strata_przy_wyjsciu_pln": 9.14,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Technology",
+   "branza": "Semiconductors",
+   "data_wynikow": "2027-02-02"
   },
   {
    "ticker": "WSM",
@@ -103,12 +120,29 @@
    "widelki": {
     "strefa_od": 178.82,
     "strefa_do": 182.39,
-    "wyjscie_ze_strata": 176.83,
+    "wyjscie_ze_strata": 171.68,
     "cel": 216.38,
-    "waznosc_sesji": 5
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
    },
-   "pozycja": {},
-   "zrodla": []
+   "pozycja": {
+    "zysk_brutto_proc": 0.1981,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1596,
+    "zysk_netto_pln": 7.98,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.462,
+    "oplacalny": true,
+    "sztuk": 0.0669,
+    "wartosc_pln": 49.98,
+    "strata_przy_wyjsciu_pln": 3.46,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Consumer Cyclical",
+   "branza": "Specialty Retail",
+   "data_wynikow": "2027-03-17"
   },
   {
    "ticker": "SNDK",
@@ -140,10 +174,27 @@
     "strefa_do": 85.59,
     "wyjscie_ze_strata": 61.72,
     "cel": 101.39,
-    "waznosc_sesji": 5
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
    },
-   "pozycja": {},
-   "zrodla": []
+   "pozycja": {
+    "zysk_brutto_proc": 0.2224,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1794,
+    "zysk_netto_pln": 8.97,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.7282,
+    "oplacalny": true,
+    "sztuk": 0.1457,
+    "wartosc_pln": 49.98,
+    "strata_przy_wyjsciu_pln": 15.98,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Technology",
+   "branza": "Computer Hardware",
+   "data_wynikow": "2027-02-10"
   },
   {
    "ticker": "LYB",
@@ -173,12 +224,29 @@
    "widelki": {
     "strefa_od": 46.46,
     "strefa_do": 47.41,
-    "wyjscie_ze_strata": 46.38,
+    "wyjscie_ze_strata": 44.55,
     "cel": 55.64,
-    "waznosc_sesji": 5
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
    },
-   "pozycja": {},
-   "zrodla": []
+   "pozycja": {
+    "zysk_brutto_proc": 0.1855,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1494,
+    "zysk_netto_pln": 7.47,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.333,
+    "oplacalny": true,
+    "sztuk": 0.2575,
+    "wartosc_pln": 49.99,
+    "strata_przy_wyjsciu_pln": 3.55,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Basic Materials",
+   "branza": "Specialty Chemicals",
+   "data_wynikow": "2027-01-29"
   },
   {
    "ticker": "COIN",
@@ -208,14 +276,32 @@
    "widelki": {
     "strefa_od": 93.61,
     "strefa_do": 97.53,
-    "wyjscie_ze_strata": 86.4,
+    "wyjscie_ze_strata": 85.77,
     "cel": 114.1,
-    "waznosc_sesji": 5
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
    },
-   "pozycja": {},
-   "zrodla": []
+   "pozycja": {
+    "zysk_brutto_proc": 0.1939,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1562,
+    "zysk_netto_pln": 7.81,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.4185,
+    "oplacalny": true,
+    "sztuk": 0.1264,
+    "wartosc_pln": 49.97,
+    "strata_przy_wyjsciu_pln": 7.17,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Financial Services",
+   "branza": "Financial Data & Stock Exchanges",
+   "data_wynikow": "2027-02-11"
   }
  ],
+ "otwarte_pozycje": [],
  "bledy": [
   "SEC_USER_AGENT nie ustawiony: pominięto insiderów i flagi z EDGAR"
  ],
