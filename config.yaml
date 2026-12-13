@@ -23,8 +23,8 @@ uniwersum:
   usa: sp500
   usa_dodatkowe: []            # np. [KLAR, UPBD]
   gpw:                         # tickery GPW (bez .WA); lista startowa, do uzupełnienia
-    [PKO, PKN, PZU, PEO, KGH, LPP, DNP, ALE, CDR, SPL, MBK, CPS, OPL, PGE, KRU,
-     KTY, BDX, ALR, PCO, ZAB, JSW, TPE, ENA, MIL, BHW, ACP, ASB, CCC, XTB, ATT,
+    [PKO, PKN, PZU, PEO, KGH, LPP, DNP, ALE, CDR, MBK, CPS, OPL, PGE, KRU,
+     KTY, BDX, ALR, PCO, ZAB, JSW, TPE, ENA, MIL, BHW, ACP, ASB, XTB, ATT,
      GPW, PEP, ZEP, BFT, TEN, 11B, DOM, ING, WPL, NEU, EAT, ECH, GPP, ASE, PLW]
 
 # Typ D: Twoja lista obserwacyjna. cena = cena zainteresowania.
