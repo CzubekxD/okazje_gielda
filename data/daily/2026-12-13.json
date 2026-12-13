@@ -1,0 +1,223 @@
+{
+ "data": "2026-12-13",
+ "wygenerowano": "2026-12-13T19:14:14+00:00",
+ "rynek": {
+  "SPY": {
+   "data_notowania": "2026-12-11",
+   "kurs": 705.29,
+   "zmiana_1s": 0.0025,
+   "zmiana_5s": -0.0313,
+   "zmiana_20s": -0.0685,
+   "od_szczytu_52t": -0.0947,
+   "szczyt_52t": 779.09,
+   "dolek_20s": 686.75,
+   "atr14": 13.2757,
+   "obrot_20s": 43419986280.0
+  },
+  "^VIX": {
+   "data_notowania": "2026-12-11",
+   "kurs": 23.25,
+   "zmiana_1s": -0.1136,
+   "zmiana_5s": 0.0729,
+   "zmiana_20s": 0.2047,
+   "od_szczytu_52t": -0.3522,
+   "szczyt_52t": 35.89,
+   "dolek_20s": 15.39,
+   "atr14": 3.985,
+   "obrot_20s": 0.0
+  }
+ },
+ "usdpln": 4.1362,
+ "statystyki": {
+  "uniwersum": 546,
+  "z_notowaniami": 546,
+  "kandydaci": 5,
+  "wg_poziomu": {
+   "kup": 0,
+   "obserwuj": 5,
+   "obserwuj_ryzyko": 0,
+   "budzik": 0
+  }
+ },
+ "kandydaci": [
+  {
+   "ticker": "AMD",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-11",
+    "kurs": 420.28,
+    "zmiana_1s": 0.0315,
+    "zmiana_5s": -0.0684,
+    "zmiana_20s": -0.2819,
+    "od_szczytu_52t": -0.3528,
+    "szczyt_52t": 649.42,
+    "dolek_20s": 370.4,
+    "atr14": 34.0243,
+    "obrot_20s": 16796728147.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -28.2% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 403.27,
+    "strefa_do": 420.28,
+    "wyjscie_ze_strata": 353.39,
+    "cel": 502.77,
+    "waznosc_sesji": 5
+   },
+   "pozycja": {},
+   "zrodla": []
+  },
+  {
+   "ticker": "WSM",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-11",
+    "kurs": 182.39,
+    "zmiana_1s": -0.0042,
+    "zmiana_5s": -0.0565,
+    "zmiana_20s": -0.2715,
+    "od_szczytu_52t": -0.3247,
+    "szczyt_52t": 270.08,
+    "dolek_20s": 180.4,
+    "atr14": 7.1379,
+    "obrot_20s": 350677639.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -27.2% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 178.82,
+    "strefa_do": 182.39,
+    "wyjscie_ze_strata": 176.83,
+    "cel": 216.38,
+    "waznosc_sesji": 5
+   },
+   "pozycja": {},
+   "zrodla": []
+  },
+  {
+   "ticker": "SNDK",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-11",
+    "kurs": 85.59,
+    "zmiana_1s": 0.0019,
+    "zmiana_5s": -0.1646,
+    "zmiana_20s": -0.2696,
+    "od_szczytu_52t": -0.7068,
+    "szczyt_52t": 291.875,
+    "dolek_20s": 67.02,
+    "atr14": 10.6069,
+    "obrot_20s": 10737154463.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -27.0% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 80.29,
+    "strefa_do": 85.59,
+    "wyjscie_ze_strata": 61.72,
+    "cel": 101.39,
+    "waznosc_sesji": 5
+   },
+   "pozycja": {},
+   "zrodla": []
+  },
+  {
+   "ticker": "LYB",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-11",
+    "kurs": 47.41,
+    "zmiana_1s": -0.0593,
+    "zmiana_5s": -0.1439,
+    "zmiana_20s": -0.2578,
+    "od_szczytu_52t": -0.4245,
+    "szczyt_52t": 82.38,
+    "dolek_20s": 47.33,
+    "atr14": 1.9036,
+    "obrot_20s": 290780959.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -25.8% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 46.46,
+    "strefa_do": 47.41,
+    "wyjscie_ze_strata": 46.38,
+    "cel": 55.64,
+    "waznosc_sesji": 5
+   },
+   "pozycja": {},
+   "zrodla": []
+  },
+  {
+   "ticker": "COIN",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-11",
+    "kurs": 97.53,
+    "zmiana_1s": -0.0304,
+    "zmiana_5s": 0.068,
+    "zmiana_20s": -0.2536,
+    "od_szczytu_52t": -0.6375,
+    "szczyt_52t": 269.02,
+    "dolek_20s": 90.32,
+    "atr14": 7.8429,
+    "obrot_20s": 1125689234.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -25.4% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 93.61,
+    "strefa_do": 97.53,
+    "wyjscie_ze_strata": 86.4,
+    "cel": 114.1,
+    "waznosc_sesji": 5
+   },
+   "pozycja": {},
+   "zrodla": []
+  }
+ ],
+ "bledy": [
+  "SEC_USER_AGENT nie ustawiony: pominięto insiderów i flagi z EDGAR"
+ ],
+ "liczba_bledow": 1
+}
