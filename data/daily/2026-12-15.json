@@ -1,0 +1,382 @@
+{
+ "data": "2026-12-15",
+ "wygenerowano": "2026-12-15T19:06:59+00:00",
+ "rynek": {
+  "SPY": {
+   "data_notowania": "2026-12-15",
+   "kurs": 691.61,
+   "zmiana_1s": -0.0083,
+   "zmiana_5s": -0.0452,
+   "zmiana_20s": -0.0653,
+   "od_szczytu_52t": -0.1123,
+   "szczyt_52t": 779.09,
+   "dolek_20s": 686.75,
+   "minimum_sesji": 691.17,
+   "atr14": 11.6114,
+   "obrot_20s": 42431915871.0
+  },
+  "^VIX": {
+   "data_notowania": "2026-12-15",
+   "kurs": 25.06,
+   "zmiana_1s": 0.0183,
+   "zmiana_5s": 0.148,
+   "zmiana_20s": -0.0157,
+   "od_szczytu_52t": -0.3018,
+   "szczyt_52t": 35.89,
+   "dolek_20s": 15.39,
+   "minimum_sesji": 22.82,
+   "atr14": 3.3486,
+   "obrot_20s": 0.0
+  }
+ },
+ "usdpln": 4.1402,
+ "statystyki": {
+  "uniwersum": 546,
+  "z_notowaniami": 545,
+  "kandydaci": 5,
+  "wg_poziomu": {
+   "kup": 0,
+   "obserwuj": 5,
+   "obserwuj_ryzyko": 0,
+   "budzik": 0
+  }
+ },
+ "kandydaci": [
+  {
+   "ticker": "WSM",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-15",
+    "kurs": 177.76,
+    "zmiana_1s": -0.0102,
+    "zmiana_5s": -0.0535,
+    "zmiana_20s": -0.2947,
+    "od_szczytu_52t": -0.3418,
+    "szczyt_52t": 270.08,
+    "dolek_20s": 177.55,
+    "minimum_sesji": 177.55,
+    "atr14": 6.7993,
+    "obrot_20s": 338633537.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -29.5% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 174.36,
+    "strefa_do": 177.76,
+    "wyjscie_ze_strata": 167.56,
+    "cel": 214.9,
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.2206,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1779,
+    "zysk_netto_pln": 8.88,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.7073,
+    "oplacalny": true,
+    "sztuk": 0.0685,
+    "wartosc_pln": 49.93,
+    "strata_przy_wyjsciu_pln": 3.37,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Consumer Cyclical",
+   "branza": "Specialty Retail",
+   "data_wynikow": "2027-03-17"
+  },
+  {
+   "ticker": "FISV",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-15",
+    "kurs": 46.87,
+    "zmiana_1s": -0.0326,
+    "zmiana_5s": -0.1043,
+    "zmiana_20s": -0.2598,
+    "od_szczytu_52t": -0.329,
+    "szczyt_52t": 69.85,
+    "dolek_20s": 46.61,
+    "minimum_sesji": 46.61,
+    "atr14": 2.4079,
+    "obrot_20s": 376010624.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -26.0% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 45.67,
+    "strefa_do": 46.87,
+    "wyjscie_ze_strata": 43.26,
+    "cel": 55.1,
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.1908,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1538,
+    "zysk_netto_pln": 7.69,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.3872,
+    "oplacalny": true,
+    "sztuk": 0.261,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 4.55,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": "2027-02-10"
+  },
+  {
+   "ticker": "CRM",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-15",
+    "kurs": 160.08,
+    "zmiana_1s": -0.0269,
+    "zmiana_5s": -0.1271,
+    "zmiana_20s": -0.2549,
+    "od_szczytu_52t": -0.3987,
+    "szczyt_52t": 266.23,
+    "dolek_20s": 159.8,
+    "minimum_sesji": 159.8,
+    "atr14": 8.1057,
+    "obrot_20s": 1731059861.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -25.5% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 156.03,
+    "strefa_do": 160.08,
+    "wyjscie_ze_strata": 147.92,
+    "cel": 187.46,
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.186,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1499,
+    "zysk_netto_pln": 7.49,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.3387,
+    "oplacalny": true,
+    "sztuk": 0.0764,
+    "wartosc_pln": 49.99,
+    "strata_przy_wyjsciu_pln": 4.49,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Technology",
+   "branza": "Software - Application",
+   "data_wynikow": "2027-02-24"
+  },
+  {
+   "ticker": "LYB",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-15",
+    "kurs": 46.25,
+    "zmiana_1s": -0.0094,
+    "zmiana_5s": -0.128,
+    "zmiana_20s": -0.25,
+    "od_szczytu_52t": -0.4386,
+    "szczyt_52t": 82.38,
+    "dolek_20s": 45.98,
+    "minimum_sesji": 45.98,
+    "atr14": 1.8286,
+    "obrot_20s": 286232835.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -25.0% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 45.34,
+    "strefa_do": 46.25,
+    "wyjscie_ze_strata": 43.51,
+    "cel": 53.96,
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.1783,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.1436,
+    "zysk_netto_pln": 7.18,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.2621,
+    "oplacalny": true,
+    "sztuk": 0.2637,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 3.49,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Basic Materials",
+   "branza": "Specialty Chemicals",
+   "data_wynikow": "2027-01-29"
+  },
+  {
+   "ticker": "PZU",
+   "rynek": "GPW",
+   "waluta": "PLN",
+   "fakty": {
+    "data_notowania": "2026-12-15",
+    "kurs": 64.26,
+    "zmiana_1s": -0.1279,
+    "zmiana_5s": -0.1279,
+    "zmiana_20s": -0.1279,
+    "od_szczytu_52t": -0.1655,
+    "szczyt_52t": 77.0,
+    "dolek_20s": 63.64,
+    "minimum_sesji": 63.64,
+    "atr14": 0.7171,
+    "obrot_20s": 10089961.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -12.8% w jednej sesji"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 63.9,
+    "strefa_do": 64.26,
+    "wyjscie_ze_strata": 63.18,
+    "cel": 68.97,
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0763,
+    "koszty_proc": 0.003,
+    "zysk_netto_proc": 0.0594,
+    "zysk_netto_pln": 0.0,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 0.4204,
+    "oplacalny": true,
+    "sztuk": 0.0,
+    "wartosc_pln": 0.0,
+    "strata_przy_wyjsciu_pln": 0.0,
+    "uwaga": "1 akcja kosztuje ok. 64 zł, więcej niż kwota na pomysł"
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Financial Services",
+   "branza": "Insurance - Property & Casualty",
+   "data_wynikow": "2027-02-25"
+  }
+ ],
+ "otwarte_pozycje": [
+  {
+   "data": "2026-12-15",
+   "ticker": "COIN",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": "91",
+   "sztuk": "",
+   "waluta": "USD",
+   "typ_sygnalu": "C",
+   "poziom": "obserwuj",
+   "uwagi": "zrealizowane zlecenie limit 91; wyjście 83.40, cel 111.17; liczba sztuk do uzupełnienia"
+  }
+ ],
+ "sledzone": [
+  {
+   "data": "2026-12-15",
+   "ticker": "AMD",
+   "rynek": "USA",
+   "akcja": "zlecenie_kupna",
+   "cena": "410",
+   "sztuk": "",
+   "waluta": "USD",
+   "typ_sygnalu": "C",
+   "poziom": "obserwuj",
+   "uwagi": "kurs przed sesją poniżej 410; kupno po otwarciu 15.12 – potwierdzić cenę realizacji",
+   "fakty": {
+    "data_notowania": "2026-12-15",
+    "kurs": 419.355,
+    "zmiana_1s": 0.0266,
+    "zmiana_5s": 0.0009,
+    "zmiana_20s": -0.1684,
+    "od_szczytu_52t": -0.3543,
+    "szczyt_52t": 649.42,
+    "dolek_20s": 370.4,
+    "minimum_sesji": 403.6879,
+    "atr14": 29.9494,
+    "obrot_20s": 15306598430.0
+   }
+  },
+  {
+   "data": "2026-12-15",
+   "ticker": "COIN",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": "91",
+   "sztuk": "",
+   "waluta": "USD",
+   "typ_sygnalu": "C",
+   "poziom": "obserwuj",
+   "uwagi": "zrealizowane zlecenie limit 91; wyjście 83.40, cel 111.17; liczba sztuk do uzupełnienia",
+   "fakty": {
+    "data_notowania": "2026-12-15",
+    "kurs": 90.04,
+    "zmiana_1s": -0.0491,
+    "zmiana_5s": -0.0875,
+    "zmiana_20s": -0.2487,
+    "od_szczytu_52t": -0.6481,
+    "szczyt_52t": 255.86,
+    "dolek_20s": 88.85,
+    "minimum_sesji": 88.85,
+    "atr14": 7.4964,
+    "obrot_20s": 1070126461.0
+   }
+  }
+ ],
+ "bledy": [
+  "ANET: za mało notowań (0)",
+  "SEC_USER_AGENT nie ustawiony: pominięto insiderów i flagi z EDGAR"
+ ],
+ "liczba_bledow": 2
+}
