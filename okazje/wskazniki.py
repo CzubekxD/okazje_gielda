@@ -45,6 +45,7 @@ def podsumuj(df: pd.DataFrame) -> dict:
         "od_szczytu_52t": round(spadek_od_szczytu(close), 4),
         "szczyt_52t": round(float(close.tail(252).max()), 4),
         "dolek_20s": round(float(df["Low"].tail(20).min()), 4),
+        "minimum_sesji": round(float(df["Low"].iloc[-1]), 4),
         "atr14": round(atr(df), 4),
         "obrot_20s": round(sredni_obrot(df), 0),
     }
