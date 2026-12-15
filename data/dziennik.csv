@@ -5,3 +5,6 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 2026-12-15,COIN,USA,kupno,91,,USD,C,obserwuj,"zrealizowane zlecenie limit 91; wyjście 83.40, cel 111.17; liczba sztuk do uzupełnienia"
 2026-12-15,USD,-,gotowka,12,,USD,-,-,"wolna gotówka na subkoncie USD"
 2026-12-15,PLN,-,gotowka,39,,PLN,-,-,"wolna gotówka na koncie PLN"
+2026-12-15,AMD,USA,kupno,410.65,0.0292,USD,C,obserwuj,"zrealizowane (XTB 15.12); wyjście 353.39, cel 502.77"
+2026-12-15,COIN,USA,kupno,90.96,0.1318,USD,C,obserwuj,"dokładna cena i sztuki z XTB; wyjście 83.40, cel 111.17"
+2026-12-15,USD,-,gotowka,12.85,,USD,-,-,"wolne środki na koncie USD wg XTB 15.12 wieczorem"
