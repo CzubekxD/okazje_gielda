@@ -139,6 +139,8 @@ def main(dzis: date | None = None) -> dict:
                         "wg_poziomu": {p: sum(k.poziom == p for k in wybrani) for p in POZIOMY}},
         "kandydaci": [asdict(k) for k in wybrani],
         "otwarte_pozycje": list(otwarte.values()),
+        "sledzone": [{**w, "fakty": podsum.get((w["ticker"].upper(), w.get("rynek", "USA")), {})}
+                     for w in kontekst.sledzone(KATALOG / "data" / "dziennik.csv").values()],
         "bledy": bledy[:200],
         "liczba_bledow": len(bledy),
     }

@@ -15,3 +15,4 @@
 10. Strata przy wyjściu zawiera bufor na lukę cenową (0,5 ATR). Podawaj też zysk netto w skali roku (`zysk_netto_roczny_proc`), żeby porównać pomysły o różnym horyzoncie.
 11. Spółki z USA płacące dywidendę: dopisz, że od dywidendy pobierany jest podatek u źródła (15% z formularzem W-8BEN, który XTB obsługuje) i w Polsce dopłaca się do 19%.
 12. Pokaż `ostrzezenia` przy każdej pozycji (wyniki kwartalne w ciągu 7 dni, ta sama branża co inny pomysł lub otwarta pozycja). Przy ostrzeżeniu o wynikach zalecaj poczekać na raport.
+13. Sekcja „Twoje zlecenia i pozycje” na początku raportu: dla każdego wpisu w `sledzone` porównaj `fakty` (kurs, dolek) z ceną zlecenia. Zlecenie z limitem mogło się zrealizować, jeśli minimum sesji (`dolek_20s` nie wystarczy – sprawdź kurs i zapytaj Matiego) zeszło do limitu; poproś o potwierdzenie i wpisz „kupno” do dziennika. Dla pozycji: odległość do wyjścia ze stratą i do celu.

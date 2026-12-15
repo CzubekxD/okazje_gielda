@@ -152,3 +152,11 @@ def test_otwarte_pozycje(tmp_path):
     p.write_text("data,ticker,rynek,akcja,cena\n2026-12-14,INTC,USA,kupno,64\n"
                  "2026-12-15,AMD,USA,kupno,400\n2026-12-20,AMD,USA,sprzedaż,450\n")
     assert list(otwarte_pozycje(p)) == ["INTC"]
+
+
+def test_sledzone_zlecenia_i_pozycje(tmp_path):
+    from okazje.kontekst import sledzone
+    p = tmp_path / "d.csv"
+    p.write_text("data,ticker,rynek,akcja,cena\n2026-12-15,AMD,USA,zlecenie_kupna,410\n"
+                 "2026-12-15,COIN,USA,zlecenie_kupna,92\n2026-12-16,COIN,USA,anulowane,92\n")
+    assert list(sledzone(p)) == ["AMD"]

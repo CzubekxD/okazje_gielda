@@ -1,1 +1,2 @@
 data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
+2026-12-15,AMD,USA,zlecenie_kupna,410,,USD,C,obserwuj,"limit 410 USD, ok. 50 zł; poziomy z raportu 14.12: wyjście 353.39, cel 502.77"

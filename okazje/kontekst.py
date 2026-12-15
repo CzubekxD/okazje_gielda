@@ -70,3 +70,19 @@ def ostrzezenia_koncentracji(kup: list[tuple[str, str]], pozycje: list[tuple[str
         elif inne_kup:
             wynik[t] = f"ta sama branża ({br}) co inny pomysł dziś: {', '.join(inne_kup)}; wybierz jeden"
     return wynik
+
+
+def sledzone(dziennik: Path) -> dict[str, dict]:
+    """Ostatni wpis 'zlecenie' lub 'kupno' na ticker, bez późniejszej sprzedaży/anulowania."""
+    if not dziennik.exists():
+        return {}
+    wynik: dict[str, dict] = {}
+    with dziennik.open(newline="", encoding="utf-8") as f:
+        for w in csv.DictReader(f):
+            t = (w.get("ticker") or "").upper()
+            akcja = (w.get("akcja") or "").lower()
+            if akcja.startswith(("kup", "zlecenie")):
+                wynik[t] = w
+            elif akcja.startswith(("sprzed", "anul")):
+                wynik.pop(t, None)
+    return wynik
