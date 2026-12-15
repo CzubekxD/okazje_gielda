@@ -8,3 +8,4 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 2026-12-15,AMD,USA,kupno,410.65,0.0292,USD,C,obserwuj,"zrealizowane (XTB 15.12); wyjście 353.39, cel 502.77"
 2026-12-15,COIN,USA,kupno,90.96,0.1318,USD,C,obserwuj,"dokładna cena i sztuki z XTB; wyjście 83.40, cel 111.17"
 2026-12-15,USD,-,gotowka,12.85,,USD,-,-,"wolne środki na koncie USD wg XTB 15.12 wieczorem"
+2026-12-15,CDR,GPW,zlecenie_kupna,220,1,PLN,-,obserwuj,"fun portfel; limit 220 zł; wyjście 199, cel 280 (propozycja, do potwierdzenia)"
