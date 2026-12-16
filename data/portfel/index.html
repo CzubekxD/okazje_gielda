@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mój portfel</title>
+<meta name="claude:search" content="Dashboard małego portfela akcji: otwarte pozycje z kursem z ostatniej sesji, wynik w złotych i procentach, wolna gotówka i łączny wynik na plus lub minus. Każda pozycja ma pasek między poziomem wyjścia a celem. Odświeżany raz dziennie.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#e8f3ec);--mut:light-dark(#5b5f66,#9fb3a7);--line:light-dark(#e3e6e8,#1d3328);--up:light-dark(#00a862,#2bd48a);--dn:light-dark(#d4372c,#ff6b5e);--mist:light-dark(#eafaf2,#0d2419);--rose:light-dark(#fdecea,#2a1210)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.05;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.hero{color:#fff;padding:36px 0 30px}.hero.plus,.hero.zero{background:#00a862}.hero.minus{background:#c3322a}
+.hero h1{font-size:clamp(32px,6vw,52px)}.hero .big{font-size:clamp(44px,10vw,88px);font-weight:700;margin:14px 0 4px}
+.big{display:flex;flex-wrap:wrap;gap:0 .6em}.pos strong{display:flex;gap:0 .6em;flex-wrap:wrap}.hero p{margin:0;opacity:.92}.hero p.stale{background:#000a;padding:8px 10px;border-radius:8px;font-weight:600;opacity:1;margin-bottom:8px}.hero p.etf{font-weight:600;opacity:1;margin-bottom:6px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-bottom:1px solid var(--line)}
+.figs div{padding:18px 18px 18px 0}.figs span{display:block;color:var(--mut);font-size:14px}.figs b{font:500 26px "Space Grotesk",sans-serif}
+section{padding:28px 0 8px}h2{font-size:26px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.pos{border:1px solid var(--line);border-radius:10px;padding:18px}
+.pos header{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pos h3{font-size:30px}.pos strong{font:700 24px "Space Grotesk",sans-serif}.pos strong small{font-size:16px;font-weight:500}
+.plus strong,td.plus{color:var(--up)}.minus strong,td.minus{color:var(--dn)}
+.meta{color:var(--mut);font-size:14px;margin:6px 0 14px}
+.track{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--dn),#e6b800 45%,var(--up))}
+.track span{position:absolute;top:50%;transform:translate(-50%,-50%);border-radius:50%}
+.track .buy{width:4px;height:20px;border-radius:2px;background:var(--ink);opacity:.5}
+.track .now{width:20px;height:20px;background:var(--bg);border:4px solid var(--ink)}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:8px;gap:8px}
+.alert{margin:12px 0 0;padding:10px 12px;border-radius:8px;background:var(--rose);font-weight:600}.alert.ok{background:var(--mist)}
+ul{list-style:none;padding:0;margin:0}
+.cash li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.hist li{display:grid;grid-template-columns:7em minmax(0,1fr) 15em;align-items:center;gap:10px;padding:5px 0;font-size:14px}
+.hist i{display:block;height:12px;border-radius:3px;min-width:2px}.hist i.plus{background:var(--up)}.hist i.minus{background:var(--dn)}.hist b{text-align:right;font-weight:600}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+.note,.empty,footer{color:var(--mut);font-size:14px}footer{padding:24px 0 40px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<div class="hero plus"><div class="wrap">
+<h1>Portfel na plusie</h1>
+<div class="big"><span>+0,43 USD</span><span>+1,8%</span></div>
+<p class="etf">Cały kapitał systemu (46,19 USD razem z gotówką): system +0,43 USD (+0,9%), ETF S&amp;P 500 (SPY) kupiony od razu +0,39 USD (+0,8%). System wygrywa z ETF o 0,1 pkt proc.</p>
+<p class="stale">Uwaga: kursy nieaktualne (COIN z 2026-12-14, AMD z 2026-12-14, oczekiwana sesja 2026-12-15). Wynik i porównanie z ETF są dziś niewiarygodne. Sprawdź w XTB.</p>
+<p>Wynik na akcjach: +1,79 zł (otwarte +1,79 zł, zamknięte 0,00 zł). Kursy z sesji 2026-12-16.</p>
+</div></div>
+<div class="wrap">
+<div class="figs">
+<div><span>Wszystko razem</span><b>194,22 zł</b></div>
+<div><span>W akcjach</span><b>24,41 USD</b></div>
+<div><span>Gdyby cały kapitał od razu w ETF S&amp;P 500</span><b>46,58 USD</b></div>
+<div><span>System dziś (akcje + gotówka)</span><b>46,62 USD</b></div>
+<div><span>Wolna gotówka</span><b>92,53 zł</b></div>
+<div><span>Zainwestowane</span><b>99,90 zł</b></div>
+<div><span>Podatek do zapłaty (sprzedane w 2026)</span><b>0,00 zł</b></div>
+<div><span>Podatek teoretyczny (gdyby sprzedać wszystko dziś)</span><b>0,34 zł</b></div>
+</div>
+<section><h2>Otwarte pozycje</h2><div class="grid"><article class="pos plus">
+<header><h3>COIN</h3><strong><span>+0,49 USD</span><span>+4,1%</span></strong></header>
+<p class="meta">Kurs 94,69 USD z 2026-12-14 · ostatnia sesja −2,9%<br>
+Kupione 2026-12-15 po 90,96 USD · 0,1318 szt. · wartość 12,48 USD (51,99 zł) · wynik +2,05 zł<br>ETF S&amp;P 500 w tym czasie +0,8% · lepiej od ETF o 3,3 pkt proc.</p>
+<div class="bar" role="img" aria-label="Kurs 94,69 między wyjściem 83,40 a celem 111,17">
+<div class="track"><span class="buy" style="left:27.2%"></span><span class="now" style="left:40.7%"></span></div>
+<div class="ends"><span>wyjście 83,40</span><span>zakup 90,96</span><span>cel 111,17</span></div></div></article><article class="pos minus">
+<header><h3>AMD</h3><strong><span>−0,06 USD</span><span>−0,5%</span></strong></header>
+<p class="meta">Kurs 408,50 USD z 2026-12-14 · ostatnia sesja −2,8%<br>
+Kupione 2026-12-15 po 410,65 USD · 0,0292 szt. · wartość 11,93 USD (49,69 zł) · wynik −0,26 zł<br>ETF S&amp;P 500 w tym czasie +0,8% · gorzej od ETF o 1,4 pkt proc.</p>
+<div class="bar" role="img" aria-label="Kurs 408,50 między wyjściem 353,39 a celem 502,77">
+<div class="track"><span class="buy" style="left:38.3%"></span><span class="now" style="left:36.9%"></span></div>
+<div class="ends"><span>wyjście 353,39</span><span>zakup 410,65</span><span>cel 502,77</span></div></div></article></div></section>
+
+<div class="two">
+<section><h2>Gotówka</h2><ul class="cash"><li><span>PLN</span><b>39,00 PLN</b></li><li><span>USD</span><b>12,85 USD</b></li></ul><p class="note">USD przeliczone po 4,1661 zł.</p></section>
+<section><h2>Wynik dzień po dniu</h2><ul class="hist"><li><span>2026-12-15</span><i class='plus' style='width:30.7%'></i><b>+0,55 zł · +0,6%</b></li><li><span>2026-12-16</span><i class='plus' style='width:100.0%'></i><b>+1,79 zł · +1,8% · całość +0,9% vs ETF +0,8%</b></li></ul></section>
+</div>
+<footer>Wynik liczony tylko z akcji z dziennika (bez ETF i gotówki), po kursie zamknięcia, więc w trakcie sesji różni się od XTB. Do portfela wchodzi tylko potwierdzony zakup z dziennika i zostaje do sprzedaży. Kurs sprawdzany raz dziennie po sesji. Wynik bez prowizji i kosztu przewalutowania 0,5%. Porównanie z ETF: cały kapitał przeznaczony na system, razem z wolną gotówką, liczymy tak, jakby w dniu wpłaty od razu poszedł w ETF na S&amp;P 500 (SPY), i porównujemy z prawdziwym portfelem (akcje + gotówka). Kapitał startowy liczymy od pierwszego dnia dziennika, a każda kolejna wpłata (wiersz „wplata”) trafia do ETF-u w swoim dniu, jak przy regularnym dokładaniu do ETF-u akumulującego. SPY wypłaca dywidendy, więc ETF akumulujący byłby o ok. 1% rocznie lepszy. Kursy SPY z porannych danych. Na kartach pozycji: ta sama pozycja kontra SPY w tym samym czasie. Wszystko w USD po bieżącym kursie USD/PLN. Podatek Belki to szacunek: 19% od łącznego zysku w złotych w tym roku (zamknięte w 2026 plus otwarte), straty pomniejszają podstawę. Rozliczasz go sam w PIT-38 na podstawie PIT-8C z XTB, po kursach NBP z dnia przed transakcją.</footer>
+</div></body></html>
