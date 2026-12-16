@@ -27,7 +27,8 @@ def main() -> int:
         ok = [x for x in wsz if x in podsum]
         pl = [x for x in ok if plynny(podsum[x], ceny.WALUTA_RYNKU[r], cfg["progi"])]
         print(f"{r}: na liście {len(wsz)}, z notowaniami {len(ok)}, płynnych {len(pl)}")
-        print(f"  niepłynne: {sorted(f'{t} ({podsum[(t, r)]["obrot_20s"]:,.0f})' for t, r in set(ok) - set(pl))}")
+        niepl = sorted(f"{t} ({podsum[(t, r)]['obrot_20s']:,.0f})" for t, r in set(ok) - set(pl))
+        print(f"  niepłynne: {niepl}")
         stare = sorted(f"{t} ({podsum[(t, r)]['data_notowania']})" for t, r in ok
                        if sesje.nieaktualny(podsum[(t, r)]["data_notowania"], r))
         print(f"  bez ostatniej sesji: {stare}")
