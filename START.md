@@ -10,13 +10,15 @@ z podpiętym repozytorium). Każdy inny agent z tymi trzema rzeczami też da rad
 
 ## Krok 1. Rzeczy do kliknięcia (LLM tego za Ciebie nie zrobi)
 
-1. **Fork** tego repozytorium na swoje konto GitHub (przycisk *Fork*).
+1. **Fork** repozytorium https://github.com/CzubekxD/okazje_gielda_szablon na swoje konto GitHub
+   (przycisk *Fork*, nie „Use this template”: tylko fork dostaje aktualizacje).
 2. **Włącz Actions** w forku: zakładka *Actions* → „I understand my workflows, go ahead and enable them”.
 3. **Pozwól zapisywać:** *Settings → Actions → General → Workflow permissions* → „Read and write permissions” → *Save*.
 4. **Sekret SEC:** *Settings → Secrets and variables → Actions → New repository secret*,
    nazwa `SEC_USER_AGENT`, wartość `okazje-gieldowe twoj@email.pl` (**Twój** e-mail; SEC tego wymaga).
    Bez niego system działa, tylko bez zakupów insiderów z USA.
-5. **Wyczyść dane autora:** *Actions → „Start po forku (czyści dane autora)” → Run workflow*, wpisz `CZYSC`.
+5. Szablon ma już pusty dziennik. Jeśli forkujesz cudze repo z wpisami w `data/dziennik.csv`,
+   wyczyść je: *Actions → „Start po forku (czyści dane autora)” → Run workflow*, wpisz `CZYSC`.
 6. **Pierwsze dane:** *Actions → „Dane dzienne” → Run workflow*. Po ok. 5–10 min w repo pojawi się `data/latest.json`.
    Dalej uruchamia się samo w dni sesyjne (wieczorem i zapasowo rano).
 7. Opcjonalnie: popraw `config.yaml` (kwota na pomysł, kapitał, Twoja lista obserwacyjna).
@@ -61,6 +63,13 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 - `akcja`: `zlecenie_kupna`, `kupno`, `sprzedaz`, `anulowane` (zlecenie), `gotowka` (wolne środki), `wplata`.
 - `rynek`: `USA`, `GPW` albo `EU`.
 - Zakupy „dla zabawy”, spoza raportu, nie wpisuj: psują ocenę, czy system w ogóle działa.
+
+## Aktualizacje
+
+Autor dalej rozwija system. Co niedzielę workflow „Aktualizuj z szablonu” sam pobiera nowy kod
+do Twojego forka. Nie rusza Twojego dziennika ani danych. Gdy się nie uda (np. zmieniłeś te same
+linie w `config.yaml` albo autor zmienił workflow), w *Actions* zobaczysz ostrzeżenie:
+wtedy na stronie repozytorium kliknij *Sync fork → Update branch*. Możesz też uruchomić go ręcznie.
 
 ## Co warto wiedzieć
 
