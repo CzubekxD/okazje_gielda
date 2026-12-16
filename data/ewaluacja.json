@@ -1,0 +1,311 @@
+{
+ "wygenerowano": "2026-12-16T15:53:01+00:00",
+ "od": "2026-12-15",
+ "benchmark": "SPY",
+ "okna": [
+  5,
+  20,
+  60
+ ],
+ "okno_glowne": 20,
+ "kwota_na_sygnal_pln": 50.0,
+ "podsumowanie": {
+  "sygnalow": 8,
+  "ocenionych_20": 0,
+  "wystarczajaco": false,
+  "min_sygnalow": 30,
+  "wg_poziomu": {
+   "kup": {
+    "5": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "20": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "60": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    }
+   },
+   "obserwuj": {
+    "5": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "20": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "60": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    }
+   },
+   "obserwuj_ryzyko": {
+    "5": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "20": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "60": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    }
+   },
+   "budzik": {
+    "5": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "20": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    },
+    "60": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "dodatnich": 0
+    }
+   }
+  },
+  "widelki": {
+   "cel": 0,
+   "wyjscie": 0,
+   "nic": 0,
+   "w_toku": 8
+  }
+ },
+ "sygnaly": [
+  {
+   "ticker": "WSM",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-15",
+   "poziom": "obserwuj",
+   "typy": [
+    "C"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "FISV",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-15",
+   "poziom": "obserwuj",
+   "typy": [
+    "C"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "CRM",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-15",
+   "poziom": "obserwuj",
+   "typy": [
+    "C"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "LYB",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-15",
+   "poziom": "obserwuj",
+   "typy": [
+    "C"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "PZU",
+   "rynek": "GPW",
+   "waluta": "PLN",
+   "data": "2026-12-15",
+   "poziom": "obserwuj",
+   "typy": [
+    "C"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "BG",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-16",
+   "poziom": "kup",
+   "typy": [
+    "B"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "ETN",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-16",
+   "poziom": "kup",
+   "typy": [
+    "B"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "WMB",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-16",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  }
+ ],
+ "portfel_systemu": [],
+ "decyzje": {
+  "waluta": "USD",
+  "pozycje": [
+   {
+    "ticker": "AMD",
+    "rynek": "USA",
+    "waluta": "USD",
+    "data": "2026-12-15",
+    "cena": 410.65,
+    "sztuk": 0.0292,
+    "otwarta": true,
+    "zwrot": 0.012517,
+    "zwrot_spy": -0.017942,
+    "przewaga": 0.030459
+   },
+   {
+    "ticker": "COIN",
+    "rynek": "USA",
+    "waluta": "USD",
+    "data": "2026-12-15",
+    "cena": 90.96,
+    "sztuk": 0.1318,
+    "otwarta": true,
+    "zwrot": -0.007256,
+    "zwrot_spy": -0.017942,
+    "przewaga": 0.010686
+   }
+  ],
+  "seria": [
+   {
+    "data": "2026-12-15",
+    "wplacone": 23.98,
+    "ty": 24.0426,
+    "spy": 23.5493
+   }
+  ]
+ },
+ "bledy": []
+}
