@@ -1,4 +1,4 @@
-# Zasady raportu porannego (dla Claude)
+# Zasady raportu porannego (dla LLM)
 
 1. Przeczytaj `data/latest.json`. Jeśli `data` nie jest z dzisiaj albo plik nie istnieje – napisz o awarii, bez raportu. Jeśli `aktualnosc.dane_aktualne` jest `false`, zacznij raport od ostrzeżenia, że kursy są z sesji starszej niż `aktualnosc.oczekiwana_sesja` (chyba że to święto giełdowe), i nie podawaj widełek do zleceń bez sprawdzenia kursu w XTB.
 2. Dla każdego kandydata z poziomem `kup`, `obserwuj` lub `obserwuj_ryzyko`:
