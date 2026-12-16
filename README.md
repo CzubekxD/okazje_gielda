@@ -20,7 +20,26 @@ Liczby liczy kod. AI wyjaśnia i ocenia przyczyny, ale nie zmienia liczb.
 ## Konfiguracja
 
 - `config.yaml` – kapitał testowy, progi, uniwersum, lista obserwacyjna.
-- Sekret `SEC_USER_AGENT` (Settings → Secrets → Actions): `"Imię Nazwisko email"` – wymóg SEC.
+- Sekret `SEC_USER_AGENT` (Settings → Secrets and variables → Actions): nazwa i e-mail kontaktowy,
+  wymóg SEC dla każdego, kto odpytuje EDGAR. W tym repo: `okazje-gieldowe mateuszczubienko@gmail.com`.
+  **Jeśli korzystasz z forka, wpisz tu swój własny adres e-mail**, nie autora repozytorium.
+- Bez tego sekretu skrypt działa dalej, ale pomija insiderów (sygnał B) i flagi z EDGAR.
+  Informuje o tym w `bledy` w `data/latest.json`, w logu i jako ostrzeżenie w przebiegu Actions.
+
+## Po forku
+
+Fork nie dostaje sekretów ani zmiennych z oryginalnego repozytorium, a zaplanowane
+uruchomienia (`schedule`) są w forku domyślnie wyłączone. Po forku:
+
+1. **Włącz Actions:** zakładka *Actions* → „I understand my workflows, go ahead and enable them”.
+   Workflow „Dane dzienne” uruchomisz też ręcznie przyciskiem *Run workflow*.
+2. **Dodaj sekret `SEC_USER_AGENT`:** *Settings → Secrets and variables → Actions → New repository secret*,
+   wartość w formacie `nazwa-projektu twoj@email.pl`, np. `okazje-gieldowe jan.kowalski@example.com`.
+   Użyj **swojego** e-maila: SEC chce kontaktu do osoby, która faktycznie odpytuje serwery,
+   i może zablokować ruch bez poprawnego nagłówka.
+3. **Pozwól workflow zapisywać wyniki:** *Settings → Actions → General → Workflow permissions*
+   → „Read and write permissions” (workflow commituje `data/` do repozytorium).
+4. Dostosuj `config.yaml` (kapitał, lista obserwacyjna) i wyczyść `data/dziennik.csv` z wpisów autora.
 
 ## Lokalnie
 
@@ -28,7 +47,7 @@ Liczby liczy kod. AI wyjaśnia i ocenia przyczyny, ale nie zmienia liczb.
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
 pytest -q
-SEC_USER_AGENT="Imię Nazwisko email" python -m okazje.run
+SEC_USER_AGENT="okazje-gieldowe twoj@email.pl" python -m okazje.run
 ```
 
 ## Ograniczenia wersji darmowej
