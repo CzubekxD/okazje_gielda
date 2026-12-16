@@ -1,6 +1,6 @@
 {
  "data": "2026-12-16",
- "wygenerowano": "2026-12-16T07:29:14+00:00",
+ "wygenerowano": "2026-12-16T09:58:02+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-14",
@@ -29,7 +29,27 @@
    "obrot_20s": 0.0
   }
  },
- "usdpln": 4.1483,
+ "usdpln": 4.1661,
+ "aktualnosc": {
+  "dane_aktualne": false,
+  "oczekiwana_sesja": {
+   "GPW": "2026-12-15",
+   "USA": "2026-12-15"
+  },
+  "nieaktualne": 504,
+  "przyklady": [
+   "A (2026-12-14)",
+   "AAPL (2026-12-14)",
+   "ABBV (2026-12-14)",
+   "ABNB (2026-12-14)",
+   "ABT (2026-12-14)",
+   "ACGL (2026-12-14)",
+   "ACN (2026-12-14)",
+   "ADBE (2026-12-14)",
+   "ADI (2026-12-14)",
+   "ADM (2026-12-14)"
+  ]
+ },
  "statystyki": {
   "uniwersum": 546,
   "z_notowaniami": 546,
@@ -80,20 +100,20 @@
     "zysk_brutto_proc": 0.2191,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.1767,
-    "zysk_netto_pln": 8.83,
+    "zysk_netto_pln": 8.82,
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.6907,
     "oplacalny": true,
-    "sztuk": 0.0677,
-    "wartosc_pln": 49.95,
+    "sztuk": 0.0674,
+    "wartosc_pln": 49.94,
     "strata_przy_wyjsciu_pln": 3.43,
     "uwaga": ""
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "Consumer Cyclical",
-   "branza": "Specialty Retail",
-   "data_wynikow": "2027-03-17"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   },
   {
    "ticker": "LYB",
@@ -137,16 +157,16 @@
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.5014,
     "oplacalny": true,
-    "sztuk": 0.2607,
+    "sztuk": 0.2596,
     "wartosc_pln": 50.0,
     "strata_przy_wyjsciu_pln": 3.46,
     "uwaga": ""
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "Basic Materials",
-   "branza": "Specialty Chemicals",
-   "data_wynikow": "2027-01-29"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   },
   {
    "ticker": "COIN",
@@ -190,16 +210,16 @@
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.4607,
     "oplacalny": true,
-    "sztuk": 0.1298,
-    "wartosc_pln": 49.97,
+    "sztuk": 0.1293,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 7.14,
     "uwaga": ""
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "Financial Services",
-   "branza": "Financial Data & Stock Exchanges",
-   "data_wynikow": "2027-02-11"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   }
  ],
  "otwarte_pozycje": [
@@ -281,7 +301,8 @@
   }
  ],
  "bledy": [
+  "NIEAKTUALNE KURSY: 504 walorów bez sesji {'GPW': '2026-12-15', 'USA': '2026-12-15'} (np. A (2026-12-14), AAPL (2026-12-14), ABBV (2026-12-14)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe",
   "SEC_USER_AGENT nie ustawiony: pominięto insiderów i flagi z EDGAR"
  ],
- "liczba_bledow": 1
+ "liczba_bledow": 2
 }
