@@ -50,14 +50,14 @@ Pora na poranny raport okazji giełdowych. Po polsku, zwięźle.
 ## Krok 3. Dziennik: mów LLM-owi, co kupiłeś
 
 Raport śledzi Twoje pozycje tylko z `data/dziennik.csv`. Gdy coś kupisz, sprzedasz albo złożysz zlecenie,
-napisz LLM-owi zwykłym zdaniem (np. *„kupiłem XYZ 0,5 szt. po 100 USD z raportu”*) i poproś,
-żeby dopisał wiersz do `data/dziennik.csv` i zrobił commit. Format (pierwsza linia pliku to nagłówek):
+napisz LLM-owi zwykłym zdaniem (np. *„kupiłem COIN 0,1318 szt. po 90,96 USD z raportu”*) i poproś,
+żeby dopisał wiersz do `data/dziennik.csv` i zrobił commit. Format (pierwsza linia pliku to nagłówek; przykład to prawdziwe transakcje autora z pierwszego tygodnia testów):
 
 ```csv
 data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
-2026-01-05,XYZ,USA,zlecenie_kupna,100,,USD,C,obserwuj,"limit 100; wyjście 90, cel 120"
-2026-01-05,XYZ,USA,kupno,99.50,0.5,USD,C,obserwuj,"zrealizowane; wyjście 90, cel 120"
-2026-01-20,XYZ,USA,sprzedaz,118.00,0.5,USD,C,obserwuj,"blisko celu, zamykam"
+2026-12-15,AMD,USA,zlecenie_kupna,410,,USD,C,obserwuj,"limit 410; wyjście 353.39, cel 502.77"
+2026-12-15,AMD,USA,kupno,410.65,0.0292,USD,C,obserwuj,"zrealizowane; wyjście 353.39, cel 502.77"
+2026-12-15,COIN,USA,kupno,90.96,0.1318,USD,C,obserwuj,"zrealizowane; wyjście 83.40, cel 111.17"
 ```
 
 - `akcja`: `zlecenie_kupna`, `kupno`, `sprzedaz`, `anulowane` (zlecenie), `gotowka` (wolne środki), `wplata`.
