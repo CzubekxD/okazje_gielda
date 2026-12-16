@@ -95,7 +95,9 @@ def main(dzis: date | None = None) -> dict:
         except Exception as e:  # noqa: BLE001
             bledy.append(f"EDGAR: {e}")
     else:
-        bledy.append("SEC_USER_AGENT nie ustawiony: pominięto insiderów i flagi z EDGAR")
+        komunikat = "SEC_USER_AGENT nie ustawiony: pominięto insiderów i flagi z EDGAR"
+        log.warning(komunikat)
+        bledy.append(komunikat)
 
     wybrani = []
     for k in kandydaci.values():
