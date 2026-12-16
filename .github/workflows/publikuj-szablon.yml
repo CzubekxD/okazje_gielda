@@ -1,7 +1,7 @@
 name: Publikuj szablon
 
 # Po każdej zmianie kodu na main kopiuje SAM KOD do publicznego repo-szablonu.
-# Nie kopiuje data/ (dziennik, historia, latest.json) ani tego pliku. W szablonie data/ jest zawsze pusty,
+# Nie kopiuje data/ (dziennik, historia, latest.json), config.user.yaml ani tego pliku. W szablonie data/ jest zawsze pusty,
 # a historia commitów szablonu nie zawiera nic z historii tego repozytorium.
 # Wymaga sekretu SZABLON_TOKEN: fine-grained token z dostępem tylko do repo-szablonu,
 # uprawnienia Contents i Workflows: Read and write.
@@ -38,10 +38,10 @@ jobs:
           git clone -q "https://x-access-token:${TOKEN}@github.com/${SZABLON}.git" szablon
           cd szablon
           git checkout -q -B main
-          # Usuń wszystko poza .git i data/ (dane testerów i tak żyją w ich forkach, nie tutaj).
+          # Usuń wszystko poza .git i data/ (dane testerów żyją w ich prywatnych kopiach, nie tutaj).
           find . -mindepth 1 -maxdepth 1 ! -name .git ! -name data -exec rm -rf {} +
-          # Tylko pliki śledzone w gicie, bez data/ i bez tego workflow.
-          (cd ../zrodlo && git ls-files | grep -v -e '^data/' -e '^\.github/workflows/publikuj-szablon\.yml$' \
+          # Tylko pliki śledzone w gicie, bez data/, bez config.user.yaml i bez tego workflow.
+          (cd ../zrodlo && git ls-files | grep -v -e '^data/' -e '^config\.user\.yaml$' -e '^\.github/workflows/publikuj-szablon\.yml$' \
             | tar -cf - -T -) | tar -xf -
           # Pusty dziennik (sam nagłówek) i pusta historia.
           mkdir -p data/daily
@@ -57,4 +57,4 @@ jobs:
           fi
           git commit -q -m "Aktualizacja kodu ($(date -u +%F))"
           git push -q origin main
-          echo "::notice title=Szablon zaktualizowany::Testerzy dostaną zmiany przy najbliższej aktualizacji forka."
+          echo "::notice title=Szablon zaktualizowany::Testerzy dostaną zmiany przy najbliższej cotygodniowej aktualizacji."
