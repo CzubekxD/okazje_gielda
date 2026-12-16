@@ -11,7 +11,7 @@ from pathlib import Path
 
 import yaml
 
-from . import ceny, kontekst
+from . import ceny, kontekst, sesje
 from .sygnaly import (POZIOMY, Kandydat, plynny, policz_widelki, sygnal_insiderzy, sygnal_lista,
                       sygnal_przecena, ustal_poziom, wielkosc_pozycji)
 
@@ -53,6 +53,11 @@ def main(dzis: date | None = None) -> dict:
         usdpln, _ = 4.0, bledy.append(f"USDPLN: {e} (przyjęto 4,0)")
     rynek, b = ceny.pobierz([("SPY", "USA"), ("^VIX", "USA")], okres="3mo")
     bledy += b
+    aktualnosc = sesje.ocen_aktualnosc({**podsum, **rynek})
+    if not aktualnosc["dane_aktualne"]:
+        bledy.insert(0, f"NIEAKTUALNE KURSY: {aktualnosc['nieaktualne']} walorów bez sesji "
+                        f"{aktualnosc['oczekiwana_sesja']} (np. {', '.join(aktualnosc['przyklady'][:3])}); "
+                        "sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe")
 
     kandydaci: dict[tuple, Kandydat] = {}
     for (t, r), f in podsum.items():
@@ -134,6 +139,7 @@ def main(dzis: date | None = None) -> dict:
         "wygenerowano": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "rynek": {f"{t}": f for (t, _), f in rynek.items()},
         "usdpln": round(usdpln, 4),
+        "aktualnosc": aktualnosc,
         "statystyki": {"uniwersum": len(uniwersum), "z_notowaniami": len(podsum),
                         "kandydaci": len(wybrani),
                         "wg_poziomu": {p: sum(k.poziom == p for k in wybrani) for p in POZIOMY}},
