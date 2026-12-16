@@ -65,3 +65,8 @@ SEC_USER_AGENT="okazje-gieldowe twoj@email.pl" python -m okazje.run
 - Yahoo Finance jest nieoficjalne i bywa zawodne; błędy lądują w `bledy` w pliku wynikowym.
 - Brak danych fundamentalnych GPW i komunikatów ESPI w skrypcie (wezwania sprawdza Claude rano).
 - Progi są startowe (z badań), do kalibracji po ok. 3 miesiącach dziennika.
+
+## Licencja
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): możesz używać, zmieniać i udostępniać kod do celów niekomercyjnych
+(np. własne inwestowanie, nauka, testy). Użycie komercyjne (sprzedaż, płatna usługa, produkt firmy) wymaga zgody autora.
