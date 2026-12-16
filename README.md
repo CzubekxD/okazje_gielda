@@ -6,7 +6,8 @@ z widełkami cenowymi i uzasadnieniem. Nie składa zleceń.
 ## Jak to działa
 
 1. **ok. 5:45 (dni sesyjne), GitHub Actions** – `python -m okazje.run`:
-   - ceny z Yahoo Finance (S&P 500 + lista GPW z `config.yaml` + lista obserwacyjna),
+   - ceny z Yahoo Finance: S&P 500, GPW (WIG20 + mWIG40 + sWIG80), Europa w EUR (DAX + CAC 40 + Euro Stoxx 50)
+     i lista obserwacyjna; na GPW i w Europie działa tylko sygnał przeceny (C),
    - zakupy insiderów (Form 4) i czerwone flagi (NT 10-Q/10-K, 8-K pkt 4.02) z SEC EDGAR,
    - sygnały A–D, bramki ryzyka, widełki i wielkość pozycji,
    - wynik: `data/latest.json` i `data/daily/RRRR-MM-DD.json`.
@@ -20,6 +21,9 @@ Liczby liczy kod. AI wyjaśnia i ocenia przyczyny, ale nie zmienia liczb.
 ## Konfiguracja
 
 - `config.yaml` – kapitał testowy, progi, uniwersum, lista obserwacyjna.
+  Po zmianie listy GPW lub Europy (rewizje indeksów co kwartał) uruchom `python -m okazje.sprawdz_uniwersum`:
+  pokaże symbole bez notowań w Yahoo, bez ostatniej sesji i poniżej progu płynności.
+  Masz w XTB subkonto w EUR? Dopisz `EUR` do `kapital.subkonta_walutowe`, wtedy kod nie liczy 0,5% przewalutowania.
 - Sekret `SEC_USER_AGENT` (Settings → Secrets and variables → Actions): nazwa i e-mail kontaktowy,
   wymóg SEC dla każdego, kto odpytuje EDGAR. W tym repo: `okazje-gieldowe mateuszczubienko@gmail.com`.
   **Jeśli korzystasz z forka, wpisz tu swój własny adres e-mail**, nie autora repozytorium.

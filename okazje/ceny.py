@@ -23,8 +23,23 @@ def sklad_sp500() -> list[str]:
     return [s.replace(".", "-") for s in tabela["Symbol"].astype(str)]
 
 
+# Waluta notowań na rynku. "EU" = giełdy strefy euro (tickery z sufiksem Yahoo, np. SAP.DE).
+WALUTA_RYNKU = {"USA": "USD", "GPW": "PLN", "EU": "EUR"}
+SUFIKSY_EU = (".DE", ".PA", ".AS", ".MI", ".MC", ".BR", ".HE", ".LS", ".VI", ".IR")
+
+
 def symbol_yahoo(ticker: str, rynek: str) -> str:
     return f"{ticker}.WA" if rynek == "GPW" else ticker
+
+
+def rynek_z_symbolu(symbol: str) -> tuple[str, str]:
+    """'CDR.WA' -> ('CDR', 'GPW'); 'SAP.DE' -> ('SAP.DE', 'EU'); 'NVDA' -> ('NVDA', 'USA')."""
+    s = symbol.upper()
+    if s.endswith(".WA"):
+        return s.removesuffix(".WA"), "GPW"
+    if s.endswith(SUFIKSY_EU):
+        return s, "EU"
+    return s, "USA"
 
 
 def _pobierz_paczki(lista: list[str], bledy: list[str], **parametry) -> dict:
@@ -93,6 +108,11 @@ def pobierz(tickery: list[tuple[str, str]], okres: str = "13mo",
     return wyniki, bledy
 
 
-def kurs_usdpln() -> float:
-    df = yf.download("USDPLN=X", period="5d", progress=False, auto_adjust=False)
+def kurs_pln(waluta: str) -> float:
+    """Kurs waluty w złotych z Yahoo (np. USD -> USDPLN=X)."""
+    df = yf.download(f"{waluta}PLN=X", period="5d", progress=False, auto_adjust=False)
     return float(df["Close"].dropna().iloc[-1].squeeze())
+
+
+def kurs_usdpln() -> float:
+    return kurs_pln("USD")
