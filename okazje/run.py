@@ -29,12 +29,19 @@ def zbuduj_uniwersum(cfg: dict, bledy: list[str]) -> list[tuple[str, str]]:
             bledy.append(f"skład S&P 500: {e}")
     usa += [t.upper() for t in u.get("usa_dodatkowe") or []]
     lista = [(t, "USA") for t in dict.fromkeys(usa)]
-    lista += [(str(t).upper(), "GPW") for t in u.get("gpw") or []]
+    lista += [(str(t).upper(), "GPW") for t in dict.fromkeys(u.get("gpw") or [])]
+    lista += [(str(t).upper(), "EU") for t in dict.fromkeys(u.get("europa") or [])]
     for p in cfg.get("lista_obserwacyjna") or []:
-        para = (p["ticker"].upper().removesuffix(".WA"), "GPW" if p["ticker"].upper().endswith(".WA") else "USA")
+        para = ceny.rynek_z_symbolu(p["ticker"])
         if para not in lista:
             lista.append(para)
     return lista
+
+
+def _ticker_rynek(wiersz: dict) -> tuple[str, str]:
+    """(ticker, rynek) wiersza dziennika; bez kolumny rynek zgaduje po sufiksie (.WA, .DE, ...)."""
+    t, r = ceny.rynek_z_symbolu(wiersz["ticker"])
+    return t, (wiersz.get("rynek") or r)
 
 
 def main(dzis: date | None = None) -> dict:
@@ -47,10 +54,14 @@ def main(dzis: date | None = None) -> dict:
     log.info("Uniwersum: %d walorów", len(uniwersum))
     podsum, b = ceny.pobierz(uniwersum)
     bledy += b
-    try:
-        usdpln = ceny.kurs_usdpln()
-    except Exception as e:  # noqa: BLE001
-        usdpln, _ = 4.0, bledy.append(f"USDPLN: {e} (przyjęto 4,0)")
+    kursy = {"PLN": 1.0}
+    for waluta, zapas in (("USD", 4.0), ("EUR", 4.25)):
+        try:
+            kursy[waluta] = ceny.kurs_pln(waluta)
+        except Exception as e:  # noqa: BLE001
+            kursy[waluta] = zapas
+            bledy.append(f"{waluta}PLN: {e} (przyjęto {zapas})")
+    usdpln = kursy["USD"]
     rynek, b = ceny.pobierz([("SPY", "USA"), ("^VIX", "USA")], okres="3mo")
     bledy += b
     aktualnosc = sesje.ocen_aktualnosc({**podsum, **rynek})
@@ -61,7 +72,7 @@ def main(dzis: date | None = None) -> dict:
 
     kandydaci: dict[tuple, Kandydat] = {}
     for (t, r), f in podsum.items():
-        waluta = "PLN" if r == "GPW" else "USD"
+        waluta = ceny.WALUTA_RYNKU[r]
         k = Kandydat(ticker=t, rynek=r, waluta=waluta, fakty=f)
         if plynny(f, waluta, progi):
             sygnal_przecena(k, progi)
@@ -70,7 +81,7 @@ def main(dzis: date | None = None) -> dict:
     # Typ D: lista obserwacyjna
     for p in cfg.get("lista_obserwacyjna") or []:
         tk = p["ticker"].upper()
-        klucz = (tk.removesuffix(".WA"), "GPW" if tk.endswith(".WA") else "USA")
+        klucz = ceny.rynek_z_symbolu(tk)
         if klucz in kandydaci:
             sygnal_lista(kandydaci[klucz], p)
 
@@ -107,7 +118,7 @@ def main(dzis: date | None = None) -> dict:
             continue
         ustal_poziom(k, progi)
         policz_widelki(k)
-        wielkosc_pozycji(k, cfg["kapital"], usdpln)
+        wielkosc_pozycji(k, cfg["kapital"], kursy[k.waluta])
         if k.poziom == "kup" and k.pozycja and not k.pozycja["oplacalny"]:
             k.poziom = "obserwuj"
             k.powody.append("po kosztach i podatku zysk przy celu poniżej progu: nieopłacalne")
@@ -116,7 +127,7 @@ def main(dzis: date | None = None) -> dict:
     otwarte = kontekst.otwarte_pozycje(KATALOG / "data" / "dziennik.csv")
     branze_pozycji = []
     for t, w in otwarte.items():
-        sym = ceny.symbol_yahoo(t, w.get("rynek", "USA"))
+        sym = ceny.symbol_yahoo(*_ticker_rynek(w))
         try:
             branze_pozycji.append((t, kontekst.dane_spolki(sym)["branza"]))
         except Exception as e:  # noqa: BLE001
@@ -141,13 +152,18 @@ def main(dzis: date | None = None) -> dict:
         "wygenerowano": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "rynek": {f"{t}": f for (t, _), f in rynek.items()},
         "usdpln": round(usdpln, 4),
+        "kursy_walut": {f"{w}PLN": round(v, 4) for w, v in kursy.items() if w != "PLN"},
         "aktualnosc": aktualnosc,
         "statystyki": {"uniwersum": len(uniwersum), "z_notowaniami": len(podsum),
+                        "wg_rynku": {r: {"uniwersum": sum(x == r for _, x in uniwersum),
+                                         "z_notowaniami": sum(x == r for _, x in podsum),
+                                         "kandydaci": sum(k.rynek == r for k in wybrani)}
+                                     for r in ceny.WALUTA_RYNKU},
                         "kandydaci": len(wybrani),
                         "wg_poziomu": {p: sum(k.poziom == p for k in wybrani) for p in POZIOMY}},
         "kandydaci": [asdict(k) for k in wybrani],
         "otwarte_pozycje": list(otwarte.values()),
-        "sledzone": [{**w, "fakty": podsum.get((w["ticker"].upper(), w.get("rynek", "USA")), {})}
+        "sledzone": [{**w, "fakty": podsum.get(_ticker_rynek(w), {})}
                      for w in kontekst.sledzone(KATALOG / "data" / "dziennik.csv").values()],
         "bledy": bledy[:200],
         "liczba_bledow": len(bledy),

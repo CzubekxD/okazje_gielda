@@ -12,7 +12,8 @@ import pandas as pd
 
 # Godzina (UTC), po której uznajemy sesję za zamkniętą, z zapasem na czas letni i zimowy.
 # USA: 16:00 Nowy Jork = 21:00 UTC zimą, 20:00 latem. GPW: 17:05 Warszawa = 16:05 UTC zimą, 15:05 latem.
-ZAMKNIECIE_UTC = {"USA": time(21, 15), "GPW": time(16, 15)}
+# EU: Xetra 17:30, Euronext i Mediolan 17:35, Madryt 17:35 (CET) = ok. 16:35 UTC zimą.
+ZAMKNIECIE_UTC = {"USA": time(21, 15), "GPW": time(16, 15), "EU": time(16, 50)}
 
 
 def oczekiwana_sesja(rynek: str, teraz: datetime | None = None) -> date:

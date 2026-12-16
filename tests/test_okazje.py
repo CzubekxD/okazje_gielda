@@ -206,3 +206,58 @@ def test_ocen_aktualnosc():
                          ("COIN", "USA"): {"data_notowania": "2026-12-15"}}, teraz)
     assert a["dane_aktualne"] is False and a["nieaktualne"] == 1
     assert a["oczekiwana_sesja"] == {"USA": "2026-12-15"} and a["przyklady"] == ["AMD (2026-12-14)"]
+
+
+# --- Europa (EUR) i rozszerzona GPW ---
+
+def test_rynek_z_symbolu():
+    from okazje.ceny import rynek_z_symbolu
+    assert rynek_z_symbolu("cdr.wa") == ("CDR", "GPW")
+    assert rynek_z_symbolu("SAP.DE") == ("SAP.DE", "EU")
+    assert rynek_z_symbolu("NDA-FI.HE") == ("NDA-FI.HE", "EU")
+    assert rynek_z_symbolu("BRK-B") == ("BRK-B", "USA")
+
+
+def test_uniwersum_z_europa_bez_duplikatow():
+    from okazje.run import zbuduj_uniwersum
+    cfg = {"uniwersum": {"usa": None, "usa_dodatkowe": ["NVDA"], "gpw": ["CDR", "CDR"],
+                         "europa": ["SAP.DE", "SAP.DE", "MC.PA"]},
+           "lista_obserwacyjna": [{"ticker": "SAP.DE", "cena": 1}, {"ticker": "ASML.AS", "cena": 1}]}
+    assert zbuduj_uniwersum(cfg, []) == [("NVDA", "USA"), ("CDR", "GPW"), ("SAP.DE", "EU"),
+                                         ("MC.PA", "EU"), ("ASML.AS", "EU")]
+
+
+def test_config_gpw_i_europa_spojne():
+    """Lista w config.yaml: bez duplikatów, Europa tylko z sufiksem giełdy strefy euro."""
+    import yaml
+    from okazje.ceny import SUFIKSY_EU
+    cfg = yaml.safe_load((Path(__file__).resolve().parent.parent / "config.yaml").read_text())
+    gpw, eu = [str(t) for t in cfg["uniwersum"]["gpw"]], cfg["uniwersum"]["europa"]
+    assert len(gpw) == len(set(gpw)) and len(eu) == len(set(eu))
+    assert all(t.endswith(SUFIKSY_EU) for t in eu)
+    assert not any("." in t for t in gpw)
+    # ta sama spółka nie może wejść dwa razy pod różnymi klasami akcji (np. VOW i VOW3)
+    rdzenie = [(t.split(".")[0].rstrip("0123456789"), t.split(".")[1]) for t in eu]
+    assert len(rdzenie) == len(set(rdzenie))
+    assert "plynnosc_min_eur" in cfg["progi"]
+
+
+def test_plynnosc_w_eur():
+    from okazje.sygnaly import plynny
+    progi = {**PROGI, "plynnosc_min_eur": 1e6}
+    assert plynny({"obrot_20s": 2e6}, "EUR", progi)
+    assert not plynny({"obrot_20s": 5e5}, "EUR", progi)
+
+
+def test_pozycja_w_eur_z_przewalutowaniem():
+    k = Kandydat(ticker="SAP.DE", rynek="EU", waluta="EUR", fakty={"obrot_20s": 5e8})
+    k.widelki = {"strefa_od": 62.0, "strefa_do": 66.0, "wyjscie_ze_strata": 58.0, "cel": 76.0}
+    wielkosc_pozycji(k, {**KAPITAL, "subkonta_walutowe": ["USD"]}, 4.25)
+    # brak subkonta EUR -> 0,5% przewalutowania; ułamkowe: 50 / (64 * 4,25 * 1,005)
+    assert k.pozycja["sztuk"] == math.floor(50 / (64 * 4.25 * 1.005) * 10000) / 10000
+    assert k.pozycja["koszty_proc"] == round(0.001 + 0.01, 4)
+
+
+def test_oczekiwana_sesja_europa():
+    assert oczekiwana_sesja("EU", _utc("2026-12-15T16:00")).isoformat() == "2026-12-14"
+    assert oczekiwana_sesja("EU", _utc("2026-12-15T17:00")).isoformat() == "2026-12-15"

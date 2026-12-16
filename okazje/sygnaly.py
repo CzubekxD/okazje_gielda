@@ -10,7 +10,7 @@ POZIOMY = ["kup", "obserwuj", "obserwuj_ryzyko", "budzik"]
 @dataclass
 class Kandydat:
     ticker: str
-    rynek: str  # "USA" | "GPW"
+    rynek: str  # "USA" | "GPW" | "EU"
     waluta: str
     fakty: dict
     sygnaly: list[str] = field(default_factory=list)
@@ -32,7 +32,8 @@ def _pct(x: float) -> str:
 
 
 def plynny(f: dict, waluta: str, progi: dict) -> bool:
-    prog = progi["plynnosc_min_usd"] if waluta == "USD" else progi["plynnosc_min_pln"]
+    klucz = {"USD": "plynnosc_min_usd", "PLN": "plynnosc_min_pln", "EUR": "plynnosc_min_eur"}[waluta]
+    prog = progi.get(klucz, progi["plynnosc_min_usd"])
     return f.get("obrot_20s", 0) >= prog
 
 
@@ -124,7 +125,10 @@ def szacowany_spread(obrot: float, rynek: str) -> float:
 
 
 def wielkosc_pozycji(k: Kandydat, kapital: dict, kurs_waluty: float) -> None:
-    """Stała kwota na pomysł. Poza GPW akcje ułamkowe (XTB), na GPW tylko całe akcje."""
+    """Stała kwota na pomysł. Poza GPW akcje ułamkowe (XTB), na GPW tylko całe akcje.
+
+    kurs_waluty = ile złotych za 1 jednostkę waluty kandydata (USD albo EUR); dla PLN bez znaczenia.
+    """
     w = k.widelki
     if not w or "wyjscie_ze_strata" not in w:
         return
