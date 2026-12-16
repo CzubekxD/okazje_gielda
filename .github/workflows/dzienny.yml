@@ -15,6 +15,8 @@ concurrency:
 
 jobs:
   dane:
+    # Publiczny szablon nie zbiera danych, robią to dopiero forki testerów.
+    if: github.repository != 'CzubekxD/okazje_gielda_szablon'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
