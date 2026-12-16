@@ -160,3 +160,49 @@ def test_sledzone_zlecenia_i_pozycje(tmp_path):
     p.write_text("data,ticker,rynek,akcja,cena\n2026-12-15,AMD,USA,zlecenie_kupna,410\n"
                  "2026-12-15,COIN,USA,zlecenie_kupna,92\n2026-12-16,COIN,USA,anulowane,92\n")
     assert list(sledzone(p)) == ["AMD"]
+
+
+# --- aktualność notowań (okazje.sesje) ---
+from datetime import datetime, timezone  # noqa: E402
+
+from okazje.sesje import nieaktualny, obetnij_niepelna, ocen_aktualnosc, oczekiwana_sesja  # noqa: E402
+
+
+def _utc(s):
+    return datetime.fromisoformat(s).replace(tzinfo=timezone.utc)
+
+
+def test_oczekiwana_sesja_rano_to_wczoraj():
+    # środa 16.12.2026, 6:20 UTC -> ostatnia zamknięta sesja USA to wtorek 15.12
+    assert oczekiwana_sesja("USA", _utc("2026-12-16T06:20")).isoformat() == "2026-12-15"
+
+
+def test_oczekiwana_sesja_po_zamknieciu_i_w_weekend():
+    assert oczekiwana_sesja("USA", _utc("2026-12-15T22:30")).isoformat() == "2026-12-15"
+    assert oczekiwana_sesja("GPW", _utc("2026-12-15T17:00")).isoformat() == "2026-12-15"
+    # poniedziałek rano -> piątek
+    assert oczekiwana_sesja("USA", _utc("2026-12-14T06:00")).isoformat() == "2026-12-11"
+    assert oczekiwana_sesja("USA", _utc("2026-12-13T12:00")).isoformat() == "2026-12-11"
+
+
+def test_nieaktualny_wykrywa_brak_sesji():
+    teraz = _utc("2026-12-16T06:20")
+    assert nieaktualny("2026-12-14", "USA", teraz)
+    assert not nieaktualny("2026-12-15", "USA", teraz)
+    assert nieaktualny(None, "USA", teraz)
+
+
+def test_obetnij_niepelna_sesje():
+    df = _df([100.0] * 5)  # 1-7.01.2026 (dni robocze)
+    # 7.01 o 19:00 UTC sesja w USA trwa -> świeca z 7.01 odcięta
+    wynik = obetnij_niepelna(df, "USA", _utc("2026-01-07T19:00"))
+    assert str(wynik.index[-1].date()) == "2026-01-06"
+    assert len(obetnij_niepelna(df, "USA", _utc("2026-01-07T22:00"))) == 5
+
+
+def test_ocen_aktualnosc():
+    teraz = _utc("2026-12-16T06:20")
+    a = ocen_aktualnosc({("AMD", "USA"): {"data_notowania": "2026-12-14"},
+                         ("COIN", "USA"): {"data_notowania": "2026-12-15"}}, teraz)
+    assert a["dane_aktualne"] is False and a["nieaktualne"] == 1
+    assert a["oczekiwana_sesja"] == {"USA": "2026-12-15"} and a["przyklady"] == ["AMD (2026-12-14)"]

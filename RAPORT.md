@@ -1,6 +1,6 @@
 # Zasady raportu porannego (dla Claude)
 
-1. Przeczytaj `data/latest.json`. Jeśli `data` nie jest z dzisiaj albo plik nie istnieje – napisz o awarii, bez raportu.
+1. Przeczytaj `data/latest.json`. Jeśli `data` nie jest z dzisiaj albo plik nie istnieje – napisz o awarii, bez raportu. Jeśli `aktualnosc.dane_aktualne` jest `false`, zacznij raport od ostrzeżenia, że kursy są z sesji starszej niż `aktualnosc.oczekiwana_sesja` (chyba że to święto giełdowe), i nie podawaj widełek do zleceń bez sprawdzenia kursu w XTB.
 2. Dla każdego kandydata z poziomem `kup`, `obserwuj` lub `obserwuj_ryzyko`:
    - sprawdź w wiadomościach przyczynę ruchu i zaklasyfikuj: **zewnętrzna** (polityka, makro, osobista sprawa prezesa bez wpływu na biznes) albo **problem spółki** (wyniki, księgowość, prawo, utrata klienta);
    - problem spółki → obniż do `obserwuj_ryzyko` i opisz pułapkę; nigdy nie podnoś poziomu ponad to, co dał kod;
