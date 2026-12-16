@@ -1,6 +1,6 @@
 {
  "data": "2026-12-16",
- "wygenerowano": "2026-12-16T06:18:37+00:00",
+ "wygenerowano": "2026-12-16T06:20:08+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-14",
@@ -29,10 +29,10 @@
    "obrot_20s": 0.0
   }
  },
- "usdpln": 4.1491,
+ "usdpln": 4.1494,
  "statystyki": {
   "uniwersum": 546,
-  "z_notowaniami": 546,
+  "z_notowaniami": 545,
   "kandydaci": 3,
   "wg_poziomu": {
    "kup": 0,
@@ -86,7 +86,7 @@
     "oplacalny": true,
     "sztuk": 0.0677,
     "wartosc_pln": 49.96,
-    "strata_przy_wyjsciu_pln": 3.43,
+    "strata_przy_wyjsciu_pln": 3.44,
     "uwaga": ""
    },
    "zrodla": [],
@@ -281,7 +281,8 @@
   }
  ],
  "bledy": [
+  "AXP: za mało notowań (0)",
   "SEC_USER_AGENT nie ustawiony: pominięto insiderów i flagi z EDGAR"
  ],
- "liczba_bledow": 1
+ "liczba_bledow": 2
 }
