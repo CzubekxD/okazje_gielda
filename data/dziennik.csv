@@ -12,3 +12,4 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 2026-12-17,USD,-,gotowka,0.65,,USD,-,-,"wolne USD po zleceniu ETN (12,85 − 12,20)"
 2026-12-17,ETN,USA,kupno,327.00,0.0387,USD,B,kup,"zrealizowane po otwarciu 17.12 (luka w górę, powyżej strefy 309.09–321.39); TP 352.14, SL 296.79 ustawione w XTB"
 2026-12-17,USD,-,gotowka,0.20,,USD,-,-,"wolne USD po kupnie ETN (12,85 − 12,65)"
+2026-12-17,ETN,USA,lekcja,327.00,,USD,B,kup,"BŁĄD: zlecenie market złożone przy zamkniętej giełdzie wykonało się po luce w górę (327 zamiast strefy 309.09–321.39); stosunek zysku do straty spadł z ok. 2:1 do ok. 0,8:1. NA PRZYSZŁOŚĆ: zlecenie z limitem na górnej granicy strefy zakupu"
