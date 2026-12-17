@@ -8,3 +8,5 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 2026-12-15,AMD,USA,kupno,410.65,0.0292,USD,C,obserwuj,"zrealizowane (XTB 15.12); wyjście 353.39, cel 502.77"
 2026-12-15,COIN,USA,kupno,90.96,0.1318,USD,C,obserwuj,"dokładna cena i sztuki z XTB; wyjście 83.40, cel 111.17"
 2026-12-15,USD,-,gotowka,12.85,,USD,-,-,"wolne środki na koncie USD wg XTB 15.12 wieczorem"
+2026-12-17,ETN,USA,zlecenie_kupna,315.15,0.0387,USD,B,kup,"zlecenie market 17.12 8:16 (ok. 12,20 USD), realizacja po otwarciu USA; wyjście 296.79, cel 352.14 (ustawione w XTB)"
+2026-12-17,USD,-,gotowka,0.65,,USD,-,-,"wolne USD po zleceniu ETN (12,85 − 12,20)"
