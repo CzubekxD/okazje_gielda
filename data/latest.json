@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "wygenerowano": "2026-12-17T09:29:49+00:00",
+ "wygenerowano": "2026-12-17T11:19:27+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-16",
@@ -31,10 +31,10 @@
    "obrot_20s": 0.0
   }
  },
- "usdpln": 4.1544,
+ "usdpln": 4.1651,
  "kursy_walut": {
-  "USDPLN": 4.1544,
-  "EURPLN": 4.4474
+  "USDPLN": 4.1651,
+  "EURPLN": 4.4576
  },
  "aktualnosc": {
   "dane_aktualne": true,
@@ -48,11 +48,11 @@
  },
  "statystyki": {
   "uniwersum": 738,
-  "z_notowaniami": 737,
+  "z_notowaniami": 738,
   "wg_rynku": {
    "USA": {
     "uniwersum": 503,
-    "z_notowaniami": 502,
+    "z_notowaniami": 503,
     "kandydaci": 5
    },
    "GPW": {
@@ -197,8 +197,8 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.3209,
     "oplacalny": true,
-    "sztuk": 0.1393,
-    "wartosc_pln": 49.97,
+    "sztuk": 0.139,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 2.96,
     "uwaga": ""
    },
@@ -210,9 +210,9 @@
     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026079705/wk-form4_1797455067.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "",
-   "branza": "",
-   "data_wynikow": ""
+   "sektor": "Consumer Defensive",
+   "branza": "Farm Products",
+   "data_wynikow": "2027-02-03"
   },
   {
    "ticker": "ETN",
@@ -323,8 +323,8 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.4396,
     "oplacalny": true,
-    "sztuk": 0.0381,
-    "wartosc_pln": 49.9,
+    "sztuk": 0.038,
+    "wartosc_pln": 49.89,
     "strata_przy_wyjsciu_pln": 3.89,
     "uwaga": ""
    },
@@ -336,9 +336,9 @@
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/tm2630844-1_4seq1.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "",
-   "branza": "",
-   "data_wynikow": ""
+   "sektor": "Industrials",
+   "branza": "Specialty Industrial Machinery",
+   "data_wynikow": "2027-02-02"
   },
   {
    "ticker": "REX",
@@ -390,8 +390,8 @@
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "",
-   "branza": "",
+   "sektor": "Consumer Cyclical",
+   "branza": "Restaurants",
    "data_wynikow": ""
   },
   {
@@ -437,16 +437,16 @@
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.4496,
     "oplacalny": true,
-    "sztuk": 0.0666,
-    "wartosc_pln": 49.97,
+    "sztuk": 0.0664,
+    "wartosc_pln": 49.95,
     "strata_przy_wyjsciu_pln": 3.38,
     "uwaga": ""
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "",
-   "branza": "",
-   "data_wynikow": ""
+   "sektor": "Consumer Cyclical",
+   "branza": "Specialty Retail",
+   "data_wynikow": "2027-03-17"
   },
   {
    "ticker": "LYB",
@@ -491,16 +491,16 @@
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.3591,
     "oplacalny": true,
-    "sztuk": 0.2709,
+    "sztuk": 0.2702,
     "wartosc_pln": 50.0,
     "strata_przy_wyjsciu_pln": 3.59,
     "uwaga": ""
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "",
-   "branza": "",
-   "data_wynikow": ""
+   "sektor": "Basic Materials",
+   "branza": "Specialty Chemicals",
+   "data_wynikow": "2027-01-29"
   },
   {
    "ticker": "KTY",
@@ -552,9 +552,9 @@
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "",
-   "branza": "",
-   "data_wynikow": ""
+   "sektor": "Basic Materials",
+   "branza": "Aluminum",
+   "data_wynikow": "2027-03-25"
   },
   {
    "ticker": "WMB",
@@ -652,8 +652,8 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.5949,
     "oplacalny": true,
-    "sztuk": 0.1749,
-    "wartosc_pln": 49.99,
+    "sztuk": 0.1744,
+    "wartosc_pln": 49.98,
     "strata_przy_wyjsciu_pln": 4.51,
     "uwaga": ""
    },
@@ -663,9 +663,9 @@
     "https://www.sec.gov/Archives/edgar/data/107263/000191434126000003/wk-form4_1795205344.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "",
-   "branza": "",
-   "data_wynikow": ""
+   "sektor": "Energy",
+   "branza": "Oil & Gas Midstream",
+   "data_wynikow": "2027-02-09"
   }
  ],
  "otwarte_pozycje": [
@@ -782,8 +782,6 @@
    }
   }
  ],
- "bledy": [
-  "CDW: za mało notowań (0)"
- ],
- "liczba_bledow": 1
+ "bledy": [],
+ "liczba_bledow": 0
 }

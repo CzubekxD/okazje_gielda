@@ -148,17 +148,19 @@
     "zdarzenia": [
      "bez rotacji: BG: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 1/20, AMD 1/20, ETN 0/126)"
     ],
-    "wartosc_pln": 194.92
+    "wartosc_pln": 195.31
    },
    "bez_rotacji": {
     "zdarzenia": [
      "BG: brak gotówki, czeka"
     ],
-    "wartosc_pln": 194.92
+    "wartosc_pln": 195.31
    }
   }
  ],
  "wartosc_startowa_pln": 194.92,
+ "poprzednia_sesja": "2026-12-16",
+ "ostatnia_sesja": "2026-12-16",
  "warianty_przed": {
   "z_rotacja": {
    "gotowka": {
@@ -256,7 +258,5 @@
    ],
    "transakcje": []
   }
- },
- "poprzednia_sesja": "2026-12-16",
- "ostatnia_sesja": "2026-12-16"
+ }
 }
