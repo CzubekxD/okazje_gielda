@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "wygenerowano": "2026-12-17T06:20:59+00:00",
+ "wygenerowano": "2026-12-17T09:29:49+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-16",
@@ -12,6 +12,7 @@
    "szczyt_52t": 779.09,
    "dolek_20s": 686.75,
    "minimum_sesji": 687.76,
+   "maksimum_sesji": 698.62,
    "atr14": 10.9157,
    "obrot_20s": 43448086456.0
   },
@@ -25,49 +26,39 @@
    "szczyt_52t": 35.89,
    "dolek_20s": 15.39,
    "minimum_sesji": 23.23,
+   "maksimum_sesji": 25.36,
    "atr14": 3.3807,
    "obrot_20s": 0.0
   }
  },
- "usdpln": 4.1827,
+ "usdpln": 4.1544,
  "kursy_walut": {
-  "USDPLN": 4.1827,
-  "EURPLN": 4.4677
+  "USDPLN": 4.1544,
+  "EURPLN": 4.4474
  },
  "aktualnosc": {
-  "dane_aktualne": false,
+  "dane_aktualne": true,
   "oczekiwana_sesja": {
    "EU": "2026-12-16",
    "GPW": "2026-12-16",
    "USA": "2026-12-16"
   },
-  "nieaktualne": 233,
-  "przyklady": [
-   "11B (2026-12-15)",
-   "1AT (2026-12-15)",
-   "ABE (2026-12-15)",
-   "ABI.BR (2026-12-15)",
-   "ABS (2026-12-15)",
-   "AC.PA (2026-12-15)",
-   "ACA.PA (2026-12-15)",
-   "ACP (2026-12-15)",
-   "AD.AS (2026-12-15)",
-   "ADS.DE (2026-12-15)"
-  ]
+  "nieaktualne": 0,
+  "przyklady": []
  },
  "statystyki": {
   "uniwersum": 738,
-  "z_notowaniami": 738,
+  "z_notowaniami": 737,
   "wg_rynku": {
    "USA": {
     "uniwersum": 503,
-    "z_notowaniami": 503,
+    "z_notowaniami": 502,
     "kandydaci": 5
    },
    "GPW": {
     "uniwersum": 138,
     "z_notowaniami": 138,
-    "kandydaci": 0
+    "kandydaci": 2
    },
    "EU": {
     "uniwersum": 97,
@@ -75,10 +66,10 @@
     "kandydaci": 0
    }
   },
-  "kandydaci": 5,
+  "kandydaci": 7,
   "wg_poziomu": {
    "kup": 2,
-   "obserwuj": 3,
+   "obserwuj": 5,
    "obserwuj_ryzyko": 0,
    "budzik": 0
   }
@@ -98,6 +89,7 @@
     "szczyt_52t": 131.41,
     "dolek_20s": 83.6,
     "minimum_sesji": 85.56,
+    "maksimum_sesji": 86.89,
     "atr14": 2.555,
     "obrot_20s": 133531231.0
    },
@@ -205,8 +197,8 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.3209,
     "oplacalny": true,
-    "sztuk": 0.1384,
-    "wartosc_pln": 49.99,
+    "sztuk": 0.1393,
+    "wartosc_pln": 49.97,
     "strata_przy_wyjsciu_pln": 2.96,
     "uwaga": ""
    },
@@ -236,6 +228,7 @@
     "szczyt_52t": 459.96,
     "dolek_20s": 301.43,
     "minimum_sesji": 305.5,
+    "maksimum_sesji": 315.63,
     "atr14": 12.3,
     "obrot_20s": 967597638.0
    },
@@ -326,13 +319,13 @@
     "zysk_brutto_proc": 0.1171,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.094,
-    "zysk_netto_pln": 4.7,
+    "zysk_netto_pln": 4.69,
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.4396,
     "oplacalny": true,
-    "sztuk": 0.0379,
-    "wartosc_pln": 49.97,
-    "strata_przy_wyjsciu_pln": 3.9,
+    "sztuk": 0.0381,
+    "wartosc_pln": 49.9,
+    "strata_przy_wyjsciu_pln": 3.89,
     "uwaga": ""
    },
    "zrodla": [
@@ -342,6 +335,60 @@
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131076/tm2630470-2_4seq1.xml",
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/tm2630844-1_4seq1.xml"
    ],
+   "ostrzezenia": [],
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
+  },
+  {
+   "ticker": "REX",
+   "rynek": "GPW",
+   "waluta": "PLN",
+   "fakty": {
+    "data_notowania": "2026-12-16",
+    "kurs": 8.08,
+    "zmiana_1s": -0.0049,
+    "zmiana_5s": -0.1368,
+    "zmiana_20s": -0.2786,
+    "od_szczytu_52t": -0.4224,
+    "szczyt_52t": 13.99,
+    "dolek_20s": 7.98,
+    "minimum_sesji": 7.98,
+    "maksimum_sesji": 8.16,
+    "atr14": 0.4571,
+    "obrot_20s": 109255.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -27.9% w 20 sesjach"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 7.85,
+    "strefa_do": 8.08,
+    "wyjscie_ze_strata": 7.39,
+    "cel": 9.64,
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.2103,
+    "koszty_proc": 0.02,
+    "zysk_netto_proc": 0.1541,
+    "zysk_netto_pln": 7.37,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 1.3919,
+    "oplacalny": true,
+    "sztuk": 6.0,
+    "wartosc_pln": 47.79,
+    "strata_przy_wyjsciu_pln": 4.82,
+    "uwaga": ""
+   },
+   "zrodla": [],
    "ostrzezenia": [],
    "sektor": "",
    "branza": "",
@@ -361,6 +408,7 @@
     "szczyt_52t": 270.08,
     "dolek_20s": 175.15,
     "minimum_sesji": 175.15,
+    "maksimum_sesji": 183.62,
     "atr14": 6.7514,
     "obrot_20s": 349621297.0
    },
@@ -385,12 +433,12 @@
     "zysk_brutto_proc": 0.1969,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.1587,
-    "zysk_netto_pln": 7.92,
+    "zysk_netto_pln": 7.93,
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.4496,
     "oplacalny": true,
-    "sztuk": 0.0661,
-    "wartosc_pln": 49.93,
+    "sztuk": 0.0666,
+    "wartosc_pln": 49.97,
     "strata_przy_wyjsciu_pln": 3.38,
     "uwaga": ""
    },
@@ -414,6 +462,7 @@
     "szczyt_52t": 82.38,
     "dolek_20s": 44.39,
     "minimum_sesji": 44.39,
+    "maksimum_sesji": 46.56,
     "atr14": 1.8221,
     "obrot_20s": 322165670.0
    },
@@ -438,14 +487,68 @@
     "zysk_brutto_proc": 0.1881,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.1515,
-    "zysk_netto_pln": 7.57,
+    "zysk_netto_pln": 7.58,
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.3591,
     "oplacalny": true,
-    "sztuk": 0.269,
-    "wartosc_pln": 49.98,
-    "strata_przy_wyjsciu_pln": 3.58,
+    "sztuk": 0.2709,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 3.59,
     "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
+  },
+  {
+   "ticker": "KTY",
+   "rynek": "GPW",
+   "waluta": "PLN",
+   "fakty": {
+    "data_notowania": "2026-12-16",
+    "kurs": 1081.0,
+    "zmiana_1s": -0.1282,
+    "zmiana_5s": -0.1386,
+    "zmiana_20s": -0.1488,
+    "od_szczytu_52t": -0.1915,
+    "szczyt_52t": 1337.0,
+    "dolek_20s": 1081.0,
+    "minimum_sesji": 1081.0,
+    "maksimum_sesji": 1246.0,
+    "atr14": 40.7143,
+    "obrot_20s": 31248822.0
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -12.8% w jednej sesji"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "obserwuj",
+   "widelki": {
+    "strefa_od": 1060.64,
+    "strefa_do": 1081.0,
+    "wyjscie_ze_strata": 1019.93,
+    "cel": 1175.49,
+    "waznosc_sesji": 5,
+    "horyzont_dni": 60
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0977,
+    "koszty_proc": 0.003,
+    "zysk_netto_proc": 0.0767,
+    "zysk_netto_pln": 0.0,
+    "horyzont_dni": 60,
+    "zysk_netto_roczny_proc": 0.568,
+    "oplacalny": true,
+    "sztuk": 0.0,
+    "wartosc_pln": 0.0,
+    "strata_przy_wyjsciu_pln": 0.0,
+    "uwaga": "1 akcja kosztuje ok. 1071 zł, więcej niż kwota na pomysł"
    },
    "zrodla": [],
    "ostrzezenia": [],
@@ -467,6 +570,7 @@
     "szczyt_52t": 79.4,
     "dolek_20s": 64.04,
     "minimum_sesji": 67.42,
+    "maksimum_sesji": 69.25,
     "atr14": 1.9721,
     "obrot_20s": 565158280.0
    },
@@ -548,7 +652,7 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.5949,
     "oplacalny": true,
-    "sztuk": 0.1737,
+    "sztuk": 0.1749,
     "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 4.51,
     "uwaga": ""
@@ -618,6 +722,7 @@
     "szczyt_52t": 255.86,
     "dolek_20s": 84.7,
     "minimum_sesji": 84.7,
+    "maksimum_sesji": 89.32,
     "atr14": 7.2229,
     "obrot_20s": 1079499664.0
    }
@@ -645,13 +750,40 @@
     "szczyt_52t": 649.42,
     "dolek_20s": 370.4,
     "minimum_sesji": 429.73,
+    "maksimum_sesji": 460.44,
     "atr14": 30.0764,
     "obrot_20s": 15272264351.0
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "ETN",
+   "rynek": "USA",
+   "akcja": "zlecenie_kupna",
+   "cena": "315.15",
+   "sztuk": "0.0387",
+   "waluta": "USD",
+   "typ_sygnalu": "B",
+   "poziom": "kup",
+   "uwagi": "zlecenie market 17.12 8:16 (ok. 12,20 USD), realizacja po otwarciu USA; wyjście 296.79, cel 352.14 (ustawione w XTB)",
+   "fakty": {
+    "data_notowania": "2026-12-16",
+    "kurs": 315.24,
+    "zmiana_1s": 0.0291,
+    "zmiana_5s": -0.0633,
+    "zmiana_20s": -0.0649,
+    "od_szczytu_52t": -0.3146,
+    "szczyt_52t": 459.96,
+    "dolek_20s": 301.43,
+    "minimum_sesji": 305.5,
+    "maksimum_sesji": 315.63,
+    "atr14": 12.3,
+    "obrot_20s": 967597638.0
    }
   }
  ],
  "bledy": [
-  "NIEAKTUALNE KURSY: 233 walorów bez sesji {'EU': '2026-12-16', 'GPW': '2026-12-16', 'USA': '2026-12-16'} (np. 11B (2026-12-15), 1AT (2026-12-15), ABE (2026-12-15)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe"
+  "CDW: za mało notowań (0)"
  ],
  "liczba_bledow": 1
 }
