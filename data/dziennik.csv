@@ -10,3 +10,5 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 2026-12-15,USD,-,gotowka,12.85,,USD,-,-,"wolne środki na koncie USD wg XTB 15.12 wieczorem"
 2026-12-17,ETN,USA,zlecenie_kupna,315.15,0.0387,USD,B,kup,"zlecenie market 17.12 8:16 (ok. 12,20 USD), realizacja po otwarciu USA; wyjście 296.79, cel 352.14 (ustawione w XTB)"
 2026-12-17,USD,-,gotowka,0.65,,USD,-,-,"wolne USD po zleceniu ETN (12,85 − 12,20)"
+2026-12-17,ETN,USA,kupno,327.00,0.0387,USD,B,kup,"zrealizowane po otwarciu 17.12 (luka w górę, powyżej strefy 309.09–321.39); TP 352.14, SL 296.79 ustawione w XTB"
+2026-12-17,USD,-,gotowka,0.20,,USD,-,-,"wolne USD po kupnie ETN (12,85 − 12,65)"
