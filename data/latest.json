@@ -1,6 +1,6 @@
 {
  "data": "2026-12-17",
- "wygenerowano": "2026-12-17T02:45:54+00:00",
+ "wygenerowano": "2026-12-17T06:20:59+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-16",
@@ -29,10 +29,10 @@
    "obrot_20s": 0.0
   }
  },
- "usdpln": 4.1824,
+ "usdpln": 4.1827,
  "kursy_walut": {
-  "USDPLN": 4.1824,
-  "EURPLN": 4.4678
+  "USDPLN": 4.1827,
+  "EURPLN": 4.4677
  },
  "aktualnosc": {
   "dane_aktualne": false,
@@ -206,7 +206,7 @@
     "zysk_netto_roczny_proc": 0.3209,
     "oplacalny": true,
     "sztuk": 0.1384,
-    "wartosc_pln": 49.98,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 2.96,
     "uwaga": ""
    },
@@ -218,9 +218,9 @@
     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026079705/wk-form4_1797455067.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "Consumer Defensive",
-   "branza": "Farm Products",
-   "data_wynikow": "2027-02-03"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   },
   {
    "ticker": "ETN",
@@ -343,9 +343,9 @@
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/tm2630844-1_4seq1.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "Industrials",
-   "branza": "Specialty Industrial Machinery",
-   "data_wynikow": "2027-02-02"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   },
   {
    "ticker": "WSM",
@@ -396,9 +396,9 @@
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "Consumer Cyclical",
-   "branza": "Specialty Retail",
-   "data_wynikow": "2027-03-17"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   },
   {
    "ticker": "LYB",
@@ -438,20 +438,20 @@
     "zysk_brutto_proc": 0.1881,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.1515,
-    "zysk_netto_pln": 7.58,
+    "zysk_netto_pln": 7.57,
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.3591,
     "oplacalny": true,
-    "sztuk": 0.2691,
-    "wartosc_pln": 50.0,
-    "strata_przy_wyjsciu_pln": 3.59,
+    "sztuk": 0.269,
+    "wartosc_pln": 49.98,
+    "strata_przy_wyjsciu_pln": 3.58,
     "uwaga": ""
    },
    "zrodla": [],
    "ostrzezenia": [],
-   "sektor": "Basic Materials",
-   "branza": "Specialty Chemicals",
-   "data_wynikow": "2027-01-29"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   },
   {
    "ticker": "WMB",
@@ -549,7 +549,7 @@
     "zysk_netto_roczny_proc": 0.5949,
     "oplacalny": true,
     "sztuk": 0.1737,
-    "wartosc_pln": 49.98,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 4.51,
     "uwaga": ""
    },
@@ -559,9 +559,9 @@
     "https://www.sec.gov/Archives/edgar/data/107263/000191434126000003/wk-form4_1795205344.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "Energy",
-   "branza": "Oil & Gas Midstream",
-   "data_wynikow": "2027-02-09"
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": ""
   }
  ],
  "otwarte_pozycje": [
