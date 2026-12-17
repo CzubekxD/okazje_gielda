@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-16T15:53:01+00:00",
+ "wygenerowano": "2026-12-17T02:45:55+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -101,9 +101,9 @@
    "typy": [
     "C"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 175.15,
    "okna": {
     "5": null,
     "20": null,
@@ -112,7 +112,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   },
   {
    "ticker": "FISV",
@@ -123,9 +123,9 @@
    "typy": [
     "C"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 46.39,
    "okna": {
     "5": null,
     "20": null,
@@ -134,7 +134,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   },
   {
    "ticker": "CRM",
@@ -145,9 +145,9 @@
    "typy": [
     "C"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 158.85,
    "okna": {
     "5": null,
     "20": null,
@@ -156,7 +156,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   },
   {
    "ticker": "LYB",
@@ -167,9 +167,9 @@
    "typy": [
     "C"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 46.52,
    "okna": {
     "5": null,
     "20": null,
@@ -178,7 +178,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   },
   {
    "ticker": "PZU",
@@ -211,9 +211,9 @@
    "typy": [
     "B"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 85.87,
    "okna": {
     "5": null,
     "20": null,
@@ -222,7 +222,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   },
   {
    "ticker": "ETN",
@@ -233,9 +233,9 @@
    "typy": [
     "B"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 312.28,
    "okna": {
     "5": null,
     "20": null,
@@ -244,7 +244,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   },
   {
    "ticker": "WMB",
@@ -255,9 +255,9 @@
    "typy": [
     "B"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 68.7,
    "okna": {
     "5": null,
     "20": null,
@@ -266,10 +266,17 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   }
  ],
- "portfel_systemu": [],
+ "portfel_systemu": [
+  {
+   "data": "2026-12-16",
+   "wplacone": 350.0,
+   "system": 351.24,
+   "spy": 352.15
+  }
+ ],
  "decyzje": {
   "waluta": "USD",
   "pozycje": [
@@ -281,9 +288,9 @@
     "cena": 410.65,
     "sztuk": 0.0292,
     "otwarta": true,
-    "zwrot": 0.012517,
-    "zwrot_spy": -0.017942,
-    "przewaga": 0.030459
+    "zwrot": 0.10666,
+    "zwrot_spy": -0.007131,
+    "przewaga": 0.113791
    },
    {
     "ticker": "COIN",
@@ -293,9 +300,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": -0.007256,
-    "zwrot_spy": -0.017942,
-    "przewaga": 0.010686
+    "zwrot": -0.048263,
+    "zwrot_spy": -0.007131,
+    "przewaga": -0.041132
    }
   ],
   "seria": [
@@ -304,6 +311,12 @@
     "wplacone": 23.98,
     "ty": 24.0426,
     "spy": 23.5493
+   },
+   {
+    "data": "2026-12-16",
+    "wplacone": 23.98,
+    "ty": 24.6799,
+    "spy": 23.8085
    }
   ]
  },
