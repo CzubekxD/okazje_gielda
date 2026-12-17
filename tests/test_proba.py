@@ -47,6 +47,9 @@ def test_widelki_v2_stop_awaryjny_i_cel():
     w = pd.Series({"Close": 90.0, "atr20": 10.0, "z1": -0.10, "z20": -0.10})
     _, stop = proba.widelki_v2(w, "1s", 90.0)
     assert stop == pytest.approx(90 * 0.75)        # nie dalej niż −25%
+    w = pd.Series({"Close": 90.0, "atr20": 2.0, "z1": -0.10, "z20": -0.10})
+    cel, _ = proba.widelki_v2(w, "1s", 94.0)       # wejście po potwierdzeniu nad 1/3 spadku
+    assert cel == pytest.approx(97.0)
 
 
 def test_potwierdzenie():

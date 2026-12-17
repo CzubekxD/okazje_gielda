@@ -32,7 +32,7 @@ PRZERWA = 20                 # sesje bez wyzwolenia, żeby walor dał nowy sygna
 HORYZONT_V1 = 60
 HORYZONT_V2 = 20
 POTWIERDZENIE_MAX = 10       # najpóźniejsza sesja, w której czekamy na potwierdzenie
-INDEKSY = {"USA": ["SPY"], "GPW": ["WIG20.WA", "^WIG20", "WIG.WA"], "EU": ["^STOXX50E", "EXW1.DE"]}
+INDEKSY = {"USA": ["SPY"], "GPW": ["WIG20.WA", "^WIG20", "WIG.WA", "ETFBW20TR.WA", "ETFW20L.WA", "EPOL"], "EU": ["^STOXX50E", "EXW1.DE"]}
 
 
 # --- wskaźniki na całej historii (bez patrzenia w przyszłość: wartość w dniu t z danych do t) ----
@@ -120,7 +120,9 @@ def widelki_v2(w: pd.Series, rodzaj: str, wejscie: float) -> tuple[float, float]
     kurs, atr = w["Close"], w["atr20"]
     spadek = w["z1"] if rodzaj == "1s" else w["z20"]
     przed = kurs / (1 + spadek)
-    cel = min(kurs + (przed - kurs) / 3, wejscie + 1.5 * atr)
+    tretina = kurs + (przed - kurs) / 3
+    # po potwierdzeniu wejście bywa już nad 1/3 spadku; wtedy zostaje tylko cel z ATR
+    cel = min(tretina, wejscie + 1.5 * atr) if tretina > wejscie else wejscie + 1.5 * atr
     stop = max(wejscie * 0.75, min(wejscie * 0.85, wejscie - 3 * atr))
     return cel, stop
 
