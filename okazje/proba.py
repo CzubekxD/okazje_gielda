@@ -215,7 +215,11 @@ def przebieg(ramki: dict, indeksy: dict, spy: pd.DataFrame, progi: dict, plyn: d
                 if wersja == "v1":
                     cel, stop = widelki_v1(w, rodzaj)
                     wyniki.append(ocen_transakcje("stara", d, i + 1, wejscie, cel, stop, HORYZONT_V1, spy))
-                elif "odrzucony" not in s:
+                elif "odrzucony" in s:
+                    # dla porównania: co dałaby nowa reguła bez bramki
+                    cel, stop = widelki_v2(w, rodzaj, wejscie)
+                    wyniki.append(ocen_transakcje("odrzucone_przez_bramke", d, i + 1, wejscie, cel, stop, HORYZONT_V2, spy))
+                else:
                     cel, stop = widelki_v2(w, rodzaj, wejscie)
                     wyniki.append(ocen_transakcje("nowa", d, i + 1, wejscie, cel, stop, HORYZONT_V2, spy))
                     j = potwierdzenie(d, i + 1)
