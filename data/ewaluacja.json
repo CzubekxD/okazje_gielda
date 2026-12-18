@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-18T01:44:46+00:00",
+ "wygenerowano": "2026-12-18T06:21:07+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -322,6 +322,12 @@
    "wplacone": 400.0,
    "system": 401.24,
    "spy": 402.46
+  },
+  {
+   "data": "2026-12-17",
+   "wplacone": 400.0,
+   "system": 413.16,
+   "spy": 417.59
   }
  ],
  "decyzje": {
@@ -335,9 +341,9 @@
     "cena": 410.65,
     "sztuk": 0.0292,
     "otwarta": true,
-    "zwrot": 0.10666,
-    "zwrot_spy": -0.007131,
-    "przewaga": 0.113791
+    "zwrot": 0.235066,
+    "zwrot_spy": 0.025658,
+    "przewaga": 0.209409
    },
    {
     "ticker": "COIN",
@@ -348,8 +354,8 @@
     "sztuk": 0.1318,
     "otwarta": true,
     "zwrot": -0.048263,
-    "zwrot_spy": -0.007131,
-    "przewaga": -0.041132
+    "zwrot_spy": 0.025658,
+    "przewaga": -0.073921
    },
    {
     "ticker": "ETN",
@@ -359,9 +365,9 @@
     "cena": 327.0,
     "sztuk": 0.0387,
     "otwarta": true,
-    "zwrot": -0.035963,
-    "zwrot_spy": 0.0,
-    "przewaga": -0.035963
+    "zwrot": 0.014312,
+    "zwrot_spy": 0.020187,
+    "przewaga": -0.005875
    }
   ],
   "seria": [
@@ -376,6 +382,12 @@
     "wplacone": 23.98,
     "ty": 24.6799,
     "spy": 23.8085
+   },
+   {
+    "data": "2026-12-17",
+    "wplacone": 36.63,
+    "ty": 39.0556,
+    "spy": 37.5051
    }
   ]
  },

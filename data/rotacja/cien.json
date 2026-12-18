@@ -4,7 +4,7 @@
  "warianty": {
   "z_rotacja": {
    "gotowka": {
-    "USD": 0.65,
+    "USD": 3.2575459999999996,
     "PLN": 39.0
    },
    "pozycje": [
@@ -22,30 +22,10 @@
      "obrot_20s": 1079848108.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
-     }
-    },
-    {
-     "ticker": "AMD",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "C",
-     "data_wejscia": "2026-12-15",
-     "cena": 410.65,
-     "kurs": 454.45,
-     "sztuk": 0.0292,
-     "sl": 353.39,
-     "tp": 502.77,
-     "obrot_20s": 15275216003.0,
-     "stan": {
-      "typ": "C",
-      "wiek_sesji": 1,
-      "okno_sesji": 20,
-      "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
+      "powod": "sygnał C w oknie (2/20 sesji)"
      }
     },
     {
@@ -55,11 +35,31 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 315.24,
+     "kurs": 331.68,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 967597638.0,
+     "obrot_20s": 983201387.0,
+     "stan": {
+      "typ": "B",
+      "wiek_sesji": 0,
+      "okno_sesji": 126,
+      "status": "w_oknie",
+      "powod": "sygnał B w oknie (0/126 sesji)"
+     }
+    },
+    {
+     "ticker": "BG",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "B",
+     "data_wejscia": "2026-12-17",
+     "cena": 87.87,
+     "kurs": 87.87,
+     "sztuk": 0.1374,
+     "sl": 83.6,
+     "tp": 96.41,
+     "obrot_20s": 133045864.0,
      "stan": {
       "typ": "B",
       "wiek_sesji": 0,
@@ -69,11 +69,28 @@
      }
     }
    ],
-   "transakcje": []
+   "transakcje": [
+    {
+     "data": "2026-12-17",
+     "akcja": "sprzedaz",
+     "ticker": "AMD",
+     "cena": 502.77,
+     "wynik_proc": 0.2243,
+     "powod": "TP"
+    },
+    {
+     "data": "2026-12-17",
+     "akcja": "kupno",
+     "ticker": "BG",
+     "cena": 87.87,
+     "sztuk": 0.1374,
+     "powod": "KUP z wolnej gotówki"
+    }
+   ]
   },
   "bez_rotacji": {
    "gotowka": {
-    "USD": 0.65,
+    "USD": 3.2575459999999996,
     "PLN": 39.0
    },
    "pozycje": [
@@ -91,30 +108,10 @@
      "obrot_20s": 1079848108.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
-     }
-    },
-    {
-     "ticker": "AMD",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "C",
-     "data_wejscia": "2026-12-15",
-     "cena": 410.65,
-     "kurs": 454.45,
-     "sztuk": 0.0292,
-     "sl": 353.39,
-     "tp": 502.77,
-     "obrot_20s": 15275216003.0,
-     "stan": {
-      "typ": "C",
-      "wiek_sesji": 1,
-      "okno_sesji": 20,
-      "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
+      "powod": "sygnał C w oknie (2/20 sesji)"
      }
     },
     {
@@ -124,11 +121,31 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 315.24,
+     "kurs": 331.68,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 967597638.0,
+     "obrot_20s": 983201387.0,
+     "stan": {
+      "typ": "B",
+      "wiek_sesji": 0,
+      "okno_sesji": 126,
+      "status": "w_oknie",
+      "powod": "sygnał B w oknie (0/126 sesji)"
+     }
+    },
+    {
+     "ticker": "BG",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "B",
+     "data_wejscia": "2026-12-17",
+     "cena": 87.87,
+     "kurs": 87.87,
+     "sztuk": 0.1374,
+     "sl": 83.6,
+     "tp": 96.41,
+     "obrot_20s": 133045864.0,
      "stan": {
       "typ": "B",
       "wiek_sesji": 0,
@@ -138,7 +155,24 @@
      }
     }
    ],
-   "transakcje": []
+   "transakcje": [
+    {
+     "data": "2026-12-17",
+     "akcja": "sprzedaz",
+     "ticker": "AMD",
+     "cena": 502.77,
+     "wynik_proc": 0.2243,
+     "powod": "TP"
+    },
+    {
+     "data": "2026-12-17",
+     "akcja": "kupno",
+     "ticker": "BG",
+     "cena": 87.87,
+     "sztuk": 0.1374,
+     "powod": "KUP z wolnej gotówki"
+    }
+   ]
   }
  },
  "dni": [
@@ -156,11 +190,28 @@
     ],
     "wartosc_pln": 194.43
    }
+  },
+  {
+   "sesja": "2026-12-17",
+   "z_rotacja": {
+    "zdarzenia": [
+     "AMD: cel osiągnięty (TP 502.77)",
+     "BG: kupno z wolnej gotówki po 87.87"
+    ],
+    "wartosc_pln": 202.81
+   },
+   "bez_rotacji": {
+    "zdarzenia": [
+     "AMD: cel osiągnięty (TP 502.77)",
+     "BG: kupno z wolnej gotówki po 87.87"
+    ],
+    "wartosc_pln": 202.81
+   }
   }
  ],
  "wartosc_startowa_pln": 194.92,
  "poprzednia_sesja": "2026-12-16",
- "ostatnia_sesja": "2026-12-16",
+ "ostatnia_sesja": "2026-12-17",
  "warianty_przed": {
   "z_rotacja": {
    "gotowka": {
@@ -179,7 +230,14 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079499664.0
+     "obrot_20s": 1079848108.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 1,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (1/20 sesji)"
+     }
     },
     {
      "ticker": "AMD",
@@ -192,7 +250,14 @@
      "sztuk": 0.0292,
      "sl": 353.39,
      "tp": 502.77,
-     "obrot_20s": 15272264351.0
+     "obrot_20s": 15275216003.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 1,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (1/20 sesji)"
+     }
     },
     {
      "ticker": "ETN",
@@ -205,7 +270,14 @@
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 967597638.0
+     "obrot_20s": 967597638.0,
+     "stan": {
+      "typ": "B",
+      "wiek_sesji": 0,
+      "okno_sesji": 126,
+      "status": "w_oknie",
+      "powod": "sygnał B w oknie (0/126 sesji)"
+     }
     }
    ],
    "transakcje": []
@@ -227,7 +299,14 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079499664.0
+     "obrot_20s": 1079848108.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 1,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (1/20 sesji)"
+     }
     },
     {
      "ticker": "AMD",
@@ -240,7 +319,14 @@
      "sztuk": 0.0292,
      "sl": 353.39,
      "tp": 502.77,
-     "obrot_20s": 15272264351.0
+     "obrot_20s": 15275216003.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 1,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (1/20 sesji)"
+     }
     },
     {
      "ticker": "ETN",
@@ -253,7 +339,14 @@
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 967597638.0
+     "obrot_20s": 967597638.0,
+     "stan": {
+      "typ": "B",
+      "wiek_sesji": 0,
+      "okno_sesji": 126,
+      "status": "w_oknie",
+      "powod": "sygnał B w oknie (0/126 sesji)"
+     }
     }
    ],
    "transakcje": []
