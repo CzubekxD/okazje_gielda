@@ -158,3 +158,12 @@ def test_zakladka_pokazuje_warianty_i_tapniecia():
           "tapniecia": [{"data": "2026-03-02", "powody": ["VIX 31"], "status": "w_toku", "przewaga": 0.03}]}
     h = z.zakladka(ew)
     assert "Test A/B" in h and "Nowa reguła" in h and "Tąpnięcia rynku" in h and "VIX 31" in h
+
+
+def test_wynik_ewaluacji_z_liczbami_numpy_da_sie_zapisac():
+    import json
+
+    import numpy as np
+
+    from okazje.ewaluacja import _zaokraglij
+    assert json.dumps(_zaokraglij({"a": np.int64(3), "b": [np.float64(0.5), np.bool_(True)]})) == '{"a": 3, "b": [0.5, true]}'

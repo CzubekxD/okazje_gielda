@@ -356,6 +356,8 @@ def decyzje(wiersze: list[dict], ceny: dict, spy: pd.DataFrame, kursy: dict) -> 
 # --- uruchomienie ----------------------------------------------------------------------------------
 
 def _zaokraglij(x):
+    if hasattr(x, "item") and not isinstance(x, (list, dict, str)):  # liczby numpy/pandas -> Python
+        x = x.item()
     if isinstance(x, float):
         return None if math.isnan(x) else round(x, 6)
     if isinstance(x, dict):
