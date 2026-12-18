@@ -172,6 +172,28 @@ def main(dzis: date | None = None) -> dict:
 
     wybrani.sort(key=lambda k: (POZIOMY.index(k.poziom), -len(k.sygnaly), k.fakty["zmiana_20s"]))
 
+    # Wezwania na GPW (data/wezwania.csv prowadzi poranny raport) jako parking dla wolnej gotówki PLN
+    oceny_wezwan = []
+    lista_wezwan = wezwania.aktywne(wezwania.wczytaj(KATALOG / "data" / "wezwania.csv"), dzis)
+    if lista_wezwan:
+        from .rotacja import gotowka_z_dziennika
+        plik = KATALOG / "data" / "dziennik.csv"
+        wiersze = list(csv.DictReader(plik.open(encoding="utf-8"))) if plik.exists() else []
+        gotowka_pln = gotowka_z_dziennika(wiersze).get("PLN", 0.0)
+        brakujace = [(w["ticker"].upper(), "GPW") for w in lista_wezwan if (w["ticker"].upper(), "GPW") not in podsum]
+        dociagniete, b = ceny.pobierz(brakujace) if brakujace else ({}, [])
+        bledy += b
+        for w in lista_wezwan:
+            f = podsum.get((w["ticker"].upper(), "GPW")) or dociagniete.get((w["ticker"].upper(), "GPW"))
+            if not f:
+                bledy.append(f"wezwanie {w['ticker']}: brak notowań")
+                continue
+            try:
+                oceny_wezwan.append(wezwania.ocen_wezwanie(w, f["kurs"], f.get("obrot_20s", 0), dzis, gotowka_pln,
+                                                           cfg["kapital"].get("podatek_belki", 0.19)))
+            except (KeyError, ValueError) as e:
+                bledy.append(f"wezwanie {w.get('ticker')}: {e}")
+
     wynik = {
         "data": dzis.isoformat(),
         "wersja_regul": WERSJA_REGUL,
@@ -182,6 +204,7 @@ def main(dzis: date | None = None) -> dict:
         "aktualnosc": aktualnosc,
         "tapniecie_rynku": tapniecie_rynku(rynek.get(("SPY", "USA")), rynek.get(("^VIX", "USA")), progi),
         "odrzucone_przeceny": odrzucone,
+        "wezwania": oceny_wezwan,
         "statystyki": {"uniwersum": len(uniwersum), "z_notowaniami": len(podsum),
                         "wg_rynku": {r: {"uniwersum": sum(x == r for _, x in uniwersum),
                                          "z_notowaniami": sum(x == r for _, x in podsum),
