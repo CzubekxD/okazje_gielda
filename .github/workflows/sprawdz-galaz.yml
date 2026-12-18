@@ -37,5 +37,5 @@ jobs:
       - name: Ewaluacja i dashboard (bez zapisu)
         run: |
           python -m okazje.ewaluacja
-          python dashboard/generuj.py . /tmp/portfel
+          mkdir -p /tmp/portfel && python dashboard/generuj.py . /tmp/portfel
           python -c "import json; p=json.load(open('data/ewaluacja.json'))['podsumowanie']; print(json.dumps({k: p[k] for k in ('sygnalow','wg_wersji','warianty')}, ensure_ascii=False, indent=1)); print('tapniecia', json.load(open('data/ewaluacja.json'))['tapniecia'])"
