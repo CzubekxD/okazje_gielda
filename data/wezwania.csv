@@ -1,1 +1,3 @@
 ticker,spolka,rodzaj,cena_wezwania,koniec_zapisow,rozliczenie,zrodlo
+PZU,PZU SA (TEST),wszystkie,80,2027-01-29,,test
+CDR,CD PROJEKT (TEST),wszystkie,200,2027-01-29,,test
