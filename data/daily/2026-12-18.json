@@ -1,6 +1,6 @@
 {
  "data": "2026-12-18",
- "wygenerowano": "2026-12-18T06:21:07+00:00",
+ "wygenerowano": "2026-12-18T10:51:55+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-17",
@@ -31,31 +31,20 @@
    "obrot_20s": 0.0
   }
  },
- "usdpln": 4.1391,
+ "usdpln": 4.1421,
  "kursy_walut": {
-  "USDPLN": 4.1391,
-  "EURPLN": 4.4464
+  "USDPLN": 4.1421,
+  "EURPLN": 4.4391
  },
  "aktualnosc": {
-  "dane_aktualne": false,
+  "dane_aktualne": true,
   "oczekiwana_sesja": {
    "EU": "2026-12-17",
    "GPW": "2026-12-17",
    "USA": "2026-12-17"
   },
-  "nieaktualne": 306,
-  "przyklady": [
-   "11B (2026-12-16)",
-   "1AT (2026-12-16)",
-   "ABBV (2026-12-16)",
-   "ABE (2026-12-16)",
-   "ABI.BR (2026-12-16)",
-   "ABNB (2026-12-16)",
-   "ABS (2026-12-16)",
-   "AC.PA (2026-12-16)",
-   "ACA.PA (2026-12-16)",
-   "ACP (2026-12-16)"
-  ]
+  "nieaktualne": 0,
+  "przyklady": []
  },
  "statystyki": {
   "uniwersum": 738,
@@ -69,7 +58,7 @@
    "GPW": {
     "uniwersum": 138,
     "z_notowaniami": 138,
-    "kandydaci": 2
+    "kandydaci": 1
    },
    "EU": {
     "uniwersum": 97,
@@ -77,10 +66,10 @@
     "kandydaci": 0
    }
   },
-  "kandydaci": 6,
+  "kandydaci": 5,
   "wg_poziomu": {
    "kup": 2,
-   "obserwuj": 4,
+   "obserwuj": 3,
    "obserwuj_ryzyko": 0,
    "budzik": 0
   }
@@ -208,7 +197,7 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.3556,
     "oplacalny": true,
-    "sztuk": 0.1374,
+    "sztuk": 0.1373,
     "wartosc_pln": 49.97,
     "strata_przy_wyjsciu_pln": 3.11,
     "uwaga": ""
@@ -304,13 +293,13 @@
     "zysk_brutto_proc": 0.1824,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.1469,
-    "zysk_netto_pln": 7.34,
+    "zysk_netto_pln": 7.33,
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.7437,
     "oplacalny": true,
-    "sztuk": 0.0364,
-    "wartosc_pln": 49.97,
-    "strata_przy_wyjsciu_pln": 5.53,
+    "sztuk": 0.0363,
+    "wartosc_pln": 49.87,
+    "strata_przy_wyjsciu_pln": 5.52,
     "uwaga": ""
    },
    "zrodla": [
@@ -362,13 +351,13 @@
     "zysk_brutto_proc": 0.2329,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.1878,
-    "zysk_netto_pln": 9.39,
+    "zysk_netto_pln": 9.38,
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.8494,
     "oplacalny": true,
-    "sztuk": 0.0676,
-    "wartosc_pln": 49.97,
-    "strata_przy_wyjsciu_pln": 3.32,
+    "sztuk": 0.0675,
+    "wartosc_pln": 49.94,
+    "strata_przy_wyjsciu_pln": 3.31,
     "uwaga": ""
    },
    "zrodla": [],
@@ -382,47 +371,47 @@
    "rynek": "GPW",
    "waluta": "PLN",
    "fakty": {
-    "data_notowania": "2026-12-16",
-    "kurs": 8.08,
-    "zmiana_1s": -0.0049,
-    "zmiana_5s": -0.1368,
-    "zmiana_20s": -0.2786,
-    "od_szczytu_52t": -0.4224,
+    "data_notowania": "2026-12-17",
+    "kurs": 8.3,
+    "zmiana_1s": 0.0272,
+    "zmiana_5s": -0.0978,
+    "zmiana_20s": -0.2556,
+    "od_szczytu_52t": -0.4067,
     "szczyt_52t": 13.99,
     "dolek_20s": 7.98,
-    "minimum_sesji": 7.98,
-    "maksimum_sesji": 8.16,
-    "atr14": 0.4571,
-    "obrot_20s": 109255.0
+    "minimum_sesji": 8.0,
+    "maksimum_sesji": 8.8,
+    "atr14": 0.4821,
+    "obrot_20s": 113220.0
    },
    "sygnaly": [
     "C"
    ],
    "powody": [
-    "spadek -27.9% w 20 sesjach"
+    "spadek -25.6% w 20 sesjach"
    ],
    "flagi": [],
    "insiderzy": [],
    "poziom": "obserwuj",
    "widelki": {
-    "strefa_od": 7.85,
-    "strefa_do": 8.08,
-    "wyjscie_ze_strata": 7.39,
-    "cel": 9.64,
+    "strefa_od": 8.06,
+    "strefa_do": 8.3,
+    "wyjscie_ze_strata": 7.58,
+    "cel": 9.72,
     "waznosc_sesji": 5,
     "horyzont_dni": 60
    },
    "pozycja": {
-    "zysk_brutto_proc": 0.2103,
+    "zysk_brutto_proc": 0.1883,
     "koszty_proc": 0.02,
-    "zysk_netto_proc": 0.1541,
-    "zysk_netto_pln": 7.37,
+    "zysk_netto_proc": 0.1363,
+    "zysk_netto_pln": 6.69,
     "horyzont_dni": 60,
-    "zysk_netto_roczny_proc": 1.3919,
+    "zysk_netto_roczny_proc": 1.1755,
     "oplacalny": true,
     "sztuk": 6.0,
-    "wartosc_pln": 47.79,
-    "strata_przy_wyjsciu_pln": 4.82,
+    "wartosc_pln": 49.08,
+    "strata_przy_wyjsciu_pln": 5.05,
     "uwaga": ""
    },
    "zrodla": [],
@@ -430,60 +419,6 @@
    "sektor": "Consumer Cyclical",
    "branza": "Restaurants",
    "data_wynikow": ""
-  },
-  {
-   "ticker": "KTY",
-   "rynek": "GPW",
-   "waluta": "PLN",
-   "fakty": {
-    "data_notowania": "2026-12-16",
-    "kurs": 1081.0,
-    "zmiana_1s": -0.1282,
-    "zmiana_5s": -0.1386,
-    "zmiana_20s": -0.1488,
-    "od_szczytu_52t": -0.1915,
-    "szczyt_52t": 1337.0,
-    "dolek_20s": 1081.0,
-    "minimum_sesji": 1081.0,
-    "maksimum_sesji": 1246.0,
-    "atr14": 40.7143,
-    "obrot_20s": 31248822.0
-   },
-   "sygnaly": [
-    "C"
-   ],
-   "powody": [
-    "spadek -12.8% w jednej sesji"
-   ],
-   "flagi": [],
-   "insiderzy": [],
-   "poziom": "obserwuj",
-   "widelki": {
-    "strefa_od": 1060.64,
-    "strefa_do": 1081.0,
-    "wyjscie_ze_strata": 1019.93,
-    "cel": 1175.49,
-    "waznosc_sesji": 5,
-    "horyzont_dni": 60
-   },
-   "pozycja": {
-    "zysk_brutto_proc": 0.0977,
-    "koszty_proc": 0.003,
-    "zysk_netto_proc": 0.0767,
-    "zysk_netto_pln": 0.0,
-    "horyzont_dni": 60,
-    "zysk_netto_roczny_proc": 0.568,
-    "oplacalny": true,
-    "sztuk": 0.0,
-    "wartosc_pln": 0.0,
-    "strata_przy_wyjsciu_pln": 0.0,
-    "uwaga": "1 akcja kosztuje ok. 1071 zł, więcej niż kwota na pomysł"
-   },
-   "zrodla": [],
-   "ostrzezenia": [],
-   "sektor": "Basic Materials",
-   "branza": "Aluminum",
-   "data_wynikow": "2027-03-25"
   },
   {
    "ticker": "WMB",
@@ -581,8 +516,8 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.8029,
     "oplacalny": true,
-    "sztuk": 0.1716,
-    "wartosc_pln": 49.98,
+    "sztuk": 0.1715,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 5.57,
     "uwaga": ""
    },
@@ -609,20 +544,6 @@
    "typ_sygnalu": "C",
    "poziom": "obserwuj",
    "uwagi": "dokładna cena i sztuki z XTB; wyjście 83.40, cel 111.17",
-   "transze": 1,
-   "data_pierwszego_kupna": "2026-12-15"
-  },
-  {
-   "data": "2026-12-15",
-   "ticker": "AMD",
-   "rynek": "USA",
-   "akcja": "kupno",
-   "cena": 410.65,
-   "sztuk": 0.0292,
-   "waluta": "USD",
-   "typ_sygnalu": "C",
-   "poziom": "obserwuj",
-   "uwagi": "zrealizowane (XTB 15.12); wyjście 353.39, cel 502.77",
    "transze": 1,
    "data_pierwszego_kupna": "2026-12-15"
   },
@@ -656,46 +577,18 @@
    "transze": 1,
    "data_pierwszego_kupna": "2026-12-15",
    "fakty": {
-    "data_notowania": "2026-12-16",
-    "kurs": 86.57,
-    "zmiana_1s": -0.0413,
-    "zmiana_5s": -0.1939,
-    "zmiana_20s": -0.2473,
-    "od_szczytu_52t": -0.6617,
+    "data_notowania": "2026-12-17",
+    "kurs": 92.87,
+    "zmiana_1s": 0.0728,
+    "zmiana_5s": -0.0767,
+    "zmiana_20s": -0.1596,
+    "od_szczytu_52t": -0.637,
     "szczyt_52t": 255.86,
     "dolek_20s": 84.7,
-    "minimum_sesji": 84.7,
-    "maksimum_sesji": 89.32,
-    "atr14": 7.2229,
-    "obrot_20s": 1079848108.0
-   }
-  },
-  {
-   "data": "2026-12-15",
-   "ticker": "AMD",
-   "rynek": "USA",
-   "akcja": "kupno",
-   "cena": 410.65,
-   "sztuk": 0.0292,
-   "waluta": "USD",
-   "typ_sygnalu": "C",
-   "poziom": "obserwuj",
-   "uwagi": "zrealizowane (XTB 15.12); wyjście 353.39, cel 502.77",
-   "transze": 1,
-   "data_pierwszego_kupna": "2026-12-15",
-   "fakty": {
-    "data_notowania": "2026-12-17",
-    "kurs": 507.18,
-    "zmiana_1s": 0.116,
-    "zmiana_5s": 0.2448,
-    "zmiana_20s": -0.0433,
-    "od_szczytu_52t": -0.219,
-    "szczyt_52t": 649.42,
-    "dolek_20s": 370.4,
-    "minimum_sesji": 471.92,
-    "maksimum_sesji": 509.38,
-    "atr14": 31.9793,
-    "obrot_20s": 15164243154.0
+    "minimum_sesji": 88.86,
+    "maksimum_sesji": 93.18,
+    "atr14": 7.325,
+    "obrot_20s": 1069788123.0
    }
   },
   {
@@ -727,8 +620,6 @@
    }
   }
  ],
- "bledy": [
-  "NIEAKTUALNE KURSY: 306 walorów bez sesji {'EU': '2026-12-17', 'GPW': '2026-12-17', 'USA': '2026-12-17'} (np. 11B (2026-12-16), 1AT (2026-12-16), ABBV (2026-12-16)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe"
- ],
- "liczba_bledow": 1
+ "bledy": [],
+ "liczba_bledow": 0
 }

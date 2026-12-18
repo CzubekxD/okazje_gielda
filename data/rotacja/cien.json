@@ -4,7 +4,7 @@
  "warianty": {
   "z_rotacja": {
    "gotowka": {
-    "USD": 3.2575459999999996,
+    "USD": 3.2663329999999977,
     "PLN": 39.0
    },
    "pozycje": [
@@ -15,11 +15,11 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 86.57,
+     "kurs": 92.87,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079848108.0,
+     "obrot_20s": 1069788123.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 2,
@@ -56,7 +56,7 @@
      "data_wejscia": "2026-12-17",
      "cena": 87.87,
      "kurs": 87.87,
-     "sztuk": 0.1374,
+     "sztuk": 0.1373,
      "sl": 83.6,
      "tp": 96.41,
      "obrot_20s": 133045864.0,
@@ -83,14 +83,14 @@
      "akcja": "kupno",
      "ticker": "BG",
      "cena": 87.87,
-     "sztuk": 0.1374,
+     "sztuk": 0.1373,
      "powod": "KUP z wolnej gotówki"
     }
    ]
   },
   "bez_rotacji": {
    "gotowka": {
-    "USD": 3.2575459999999996,
+    "USD": 3.2663329999999977,
     "PLN": 39.0
    },
    "pozycje": [
@@ -101,11 +101,11 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 86.57,
+     "kurs": 92.87,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079848108.0,
+     "obrot_20s": 1069788123.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 2,
@@ -142,7 +142,7 @@
      "data_wejscia": "2026-12-17",
      "cena": 87.87,
      "kurs": 87.87,
-     "sztuk": 0.1374,
+     "sztuk": 0.1373,
      "sl": 83.6,
      "tp": 96.41,
      "obrot_20s": 133045864.0,
@@ -169,7 +169,7 @@
      "akcja": "kupno",
      "ticker": "BG",
      "cena": 87.87,
-     "sztuk": 0.1374,
+     "sztuk": 0.1373,
      "powod": "KUP z wolnej gotówki"
     }
    ]
@@ -198,14 +198,14 @@
      "AMD: cel osiągnięty (TP 502.77)",
      "BG: kupno z wolnej gotówki po 87.87"
     ],
-    "wartosc_pln": 202.81
+    "wartosc_pln": 206.37
    },
    "bez_rotacji": {
     "zdarzenia": [
      "AMD: cel osiągnięty (TP 502.77)",
      "BG: kupno z wolnej gotówki po 87.87"
     ],
-    "wartosc_pln": 202.81
+    "wartosc_pln": 206.37
    }
   }
  ],

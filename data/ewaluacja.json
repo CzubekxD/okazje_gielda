@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-18T06:21:07+00:00",
+ "wygenerowano": "2026-12-18T10:51:56+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -280,9 +280,9 @@
    "typy": [
     "C"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-17",
+   "cena_wejscia": 8.8,
    "okna": {
     "5": null,
     "20": null,
@@ -291,7 +291,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   },
   {
    "ticker": "KTY",
@@ -302,9 +302,9 @@
    "typy": [
     "C"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-17",
+   "cena_wejscia": 1086.0,
    "okna": {
     "5": null,
     "20": null,
@@ -313,7 +313,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null
+   "strefa_trafiona": true
   }
  ],
  "portfel_systemu": [
@@ -325,9 +325,9 @@
   },
   {
    "data": "2026-12-17",
-   "wplacone": 400.0,
-   "system": 413.16,
-   "spy": 417.59
+   "wplacone": 500.0,
+   "system": 512.81,
+   "spy": 519.61
   }
  ],
  "decyzje": {
@@ -340,10 +340,12 @@
     "data": "2026-12-15",
     "cena": 410.65,
     "sztuk": 0.0292,
-    "otwarta": true,
-    "zwrot": 0.235066,
+    "data_sprzedazy": "2026-12-17",
+    "cena_sprzedazy": 502.82,
+    "otwarta": false,
+    "zwrot": 0.224449,
     "zwrot_spy": 0.025658,
-    "przewaga": 0.209409
+    "przewaga": 0.198791
    },
    {
     "ticker": "COIN",
@@ -353,9 +355,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": -0.048263,
+    "zwrot": 0.020998,
     "zwrot_spy": 0.025658,
-    "przewaga": -0.073921
+    "przewaga": -0.00466
    },
    {
     "ticker": "ETN",
@@ -386,7 +388,7 @@
    {
     "data": "2026-12-17",
     "wplacone": 36.63,
-    "ty": 39.0556,
+    "ty": 39.7586,
     "spy": 37.5051
    }
   ]
