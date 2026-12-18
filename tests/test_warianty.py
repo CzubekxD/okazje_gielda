@@ -167,3 +167,10 @@ def test_wynik_ewaluacji_z_liczbami_numpy_da_sie_zapisac():
 
     from okazje.ewaluacja import _zaokraglij
     assert json.dumps(_zaokraglij({"a": np.int64(3), "b": [np.float64(0.5), np.bool_(True)]})) == '{"a": 3, "b": [0.5, true]}'
+
+
+def test_luka_nad_celem_w_pierwszej_sesji_nie_daje_straty():
+    # stara reguła: cel 96,1; następnego dnia kurs otwiera się na 100 (luka nad celem) -> sprzedaż po 100, zwrot 0
+    cena = _historia([100.0] * 70)
+    st = ocen_warianty(_sygnal(), cena, SPY, [])["stara"]
+    assert st["wyjscie"] == "cel" and st["sesji"] == 1 and st["zwrot"] == pytest.approx(0)

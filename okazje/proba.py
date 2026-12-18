@@ -97,9 +97,10 @@ def symuluj(przyszle: pd.DataFrame, wejscie: float, cel: float, stop: float, hor
     okno = przyszle.iloc[:horyzont]
     for n, (_, s) in enumerate(okno.iterrows(), start=1):
         if s["Low"] <= stop:
-            return {"wyjscie": "stop", "sesji": n, "cena": min(stop, s["Open"]) if n > 1 else stop}
+            return {"wyjscie": "stop", "sesji": n, "cena": min(stop, s["Open"])}
         if s["High"] >= cel:
-            return {"wyjscie": "cel", "sesji": n, "cena": max(cel, s["Open"]) if n > 1 else cel}
+            # także w 1. sesji: gdy otwarcie (= wejście) jest już nad celem, sprzedaż po otwarciu, nie po celu
+            return {"wyjscie": "cel", "sesji": n, "cena": max(cel, s["Open"])}
     if len(okno) < horyzont:
         return {"wyjscie": "brak_danych", "sesji": len(okno), "cena": None}
     return {"wyjscie": "czas", "sesji": horyzont, "cena": float(okno["Close"].iloc[-1])}
