@@ -1,18 +1,18 @@
 {
- "wygenerowano": "2026-12-18T22:38:01+00:00",
+ "wygenerowano": "2026-12-18T23:10:39+00:00",
  "okres": {
   "od": "2025-01-02",
   "do": "2026-09-24"
  },
  "uniwersum": 738,
- "z_historia": 738,
+ "z_historia": 737,
  "indeksy": {
   "USA": "SPY",
   "GPW": "ETFBW20TR.WA",
   "EU": "^STOXX50E"
  },
  "walorow_bez_dat_wynikow": 35,
- "walorow_sprawdzanych_pod_wyniki": 394,
+ "walorow_sprawdzanych_pod_wyniki": 393,
  "podsumowanie": {
   "tygodni": 90.0,
   "wersje": {
@@ -174,22 +174,22 @@
      "sredni_stop_proc": -0.1637
     },
     "20s": {
-     "transakcji": 134,
+     "transakcji": 133,
      "bez_wejscia": 0,
-     "sredni_zwrot": 0.0205,
-     "mediana_zwrotu": 0.0449,
-     "srednia_przewaga": 0.0142,
-     "mediana_przewagi": 0.0336,
-     "trafien_proc": 0.7015,
-     "wygrywa_z_spy_proc": 0.694,
+     "sredni_zwrot": 0.0207,
+     "mediana_zwrotu": 0.0456,
+     "srednia_przewaga": 0.0148,
+     "mediana_przewagi": 0.0337,
+     "trafien_proc": 0.7068,
+     "wygrywa_z_spy_proc": 0.6992,
      "wyjscia": {
       "cel": 89,
       "stop": 8,
-      "czas": 37
+      "czas": 36
      },
-     "srednio_sesji": 10.3657,
-     "sredni_cel_proc": 0.0587,
-     "sredni_stop_proc": -0.1608
+     "srednio_sesji": 10.2932,
+     "sredni_cel_proc": 0.0589,
+     "sredni_stop_proc": -0.1609
     },
     "EU": {
      "transakcji": 23,
@@ -228,39 +228,39 @@
      "sredni_stop_proc": -0.15
     },
     "USA": {
-     "transakcji": 324,
+     "transakcji": 323,
      "bez_wejscia": 0,
      "sredni_zwrot": 0.0093,
-     "mediana_zwrotu": 0.0399,
-     "srednia_przewaga": 0.004,
-     "mediana_przewagi": 0.0272,
-     "trafien_proc": 0.6759,
-     "wygrywa_z_spy_proc": 0.6481,
+     "mediana_zwrotu": 0.04,
+     "srednia_przewaga": 0.0043,
+     "mediana_przewagi": 0.0281,
+     "trafien_proc": 0.678,
+     "wygrywa_z_spy_proc": 0.6502,
      "wyjscia": {
       "cel": 203,
       "stop": 24,
-      "czas": 97
+      "czas": 96
      },
-     "srednio_sesji": 10.6914,
-     "sredni_cel_proc": 0.0557,
+     "srednio_sesji": 10.6625,
+     "sredni_cel_proc": 0.0558,
      "sredni_stop_proc": -0.1633
     },
     "razem": {
-     "transakcji": 348,
+     "transakcji": 347,
      "bez_wejscia": 0,
-     "sredni_zwrot": 0.0081,
-     "mediana_zwrotu": 0.0373,
-     "srednia_przewaga": 0.0032,
-     "mediana_przewagi": 0.025,
-     "trafien_proc": 0.6724,
-     "wygrywa_z_spy_proc": 0.6466,
+     "sredni_zwrot": 0.0082,
+     "mediana_zwrotu": 0.0376,
+     "srednia_przewaga": 0.0034,
+     "mediana_przewagi": 0.0252,
+     "trafien_proc": 0.6744,
+     "wygrywa_z_spy_proc": 0.6484,
      "wyjscia": {
       "cel": 216,
       "stop": 25,
-      "czas": 107
+      "czas": 106
      },
-     "srednio_sesji": 10.75,
-     "sredni_cel_proc": 0.0549,
+     "srednio_sesji": 10.7233,
+     "sredni_cel_proc": 0.055,
      "sredni_stop_proc": -0.1626
     }
    },
@@ -272,7 +272,7 @@
      "mediana_zwrotu": 0.019,
      "srednia_przewaga": -0.0158,
      "mediana_przewagi": 0.0159,
-     "trafien_proc": 0.6164,
+     "trafien_proc": 0.6226,
      "wygrywa_z_spy_proc": 0.5786,
      "wyjscia": {
       "cel": 96,
@@ -284,22 +284,22 @@
      "sredni_stop_proc": -0.1695
     },
     "20s": {
-     "transakcji": 183,
-     "bez_wejscia": 63,
-     "sredni_zwrot": -0.0074,
+     "transakcji": 182,
+     "bez_wejscia": 64,
+     "sredni_zwrot": -0.0076,
      "mediana_zwrotu": 0.0176,
-     "srednia_przewaga": -0.0116,
-     "mediana_przewagi": 0.0121,
-     "trafien_proc": 0.7049,
-     "wygrywa_z_spy_proc": 0.6448,
+     "srednia_przewaga": -0.012,
+     "mediana_przewagi": 0.012,
+     "trafien_proc": 0.7033,
+     "wygrywa_z_spy_proc": 0.6429,
      "wyjscia": {
       "cel": 120,
       "stop": 26,
-      "czas": 37
+      "czas": 36
      },
-     "srednio_sesji": 9.4645,
-     "sredni_cel_proc": 0.048,
-     "sredni_stop_proc": -0.1631
+     "srednio_sesji": 9.4066,
+     "sredni_cel_proc": 0.0479,
+     "sredni_stop_proc": -0.1632
     },
     "EU": {
      "transakcji": 24,
@@ -338,38 +338,38 @@
      "sredni_stop_proc": -0.1601
     },
     "USA": {
-     "transakcji": 249,
-     "bez_wejscia": 100,
-     "sredni_zwrot": -0.0073,
-     "mediana_zwrotu": 0.018,
-     "srednia_przewaga": -0.0138,
-     "mediana_przewagi": 0.014,
-     "trafien_proc": 0.6867,
-     "wygrywa_z_spy_proc": 0.6345,
+     "transakcji": 248,
+     "bez_wejscia": 101,
+     "sredni_zwrot": -0.0074,
+     "mediana_zwrotu": 0.0183,
+     "srednia_przewaga": -0.0142,
+     "mediana_przewagi": 0.0139,
+     "trafien_proc": 0.6895,
+     "wygrywa_z_spy_proc": 0.6331,
      "wyjscia": {
       "cel": 164,
       "stop": 43,
-      "czas": 42
+      "czas": 41
      },
-     "srednio_sesji": 9.008,
+     "srednio_sesji": 8.9637,
      "sredni_cel_proc": 0.0553,
-     "sredni_stop_proc": -0.1689
+     "sredni_stop_proc": -0.169
     },
     "razem": {
-     "transakcji": 342,
-     "bez_wejscia": 145,
-     "sredni_zwrot": -0.008,
-     "mediana_zwrotu": 0.0182,
-     "srednia_przewaga": -0.0135,
-     "mediana_przewagi": 0.0133,
-     "trafien_proc": 0.6637,
-     "wygrywa_z_spy_proc": 0.614,
+     "transakcji": 341,
+     "bez_wejscia": 146,
+     "sredni_zwrot": -0.0081,
+     "mediana_zwrotu": 0.0183,
+     "srednia_przewaga": -0.0138,
+     "mediana_przewagi": 0.0132,
+     "trafien_proc": 0.6657,
+     "wygrywa_z_spy_proc": 0.6129,
      "wyjscia": {
       "cel": 216,
       "stop": 55,
-      "czas": 71
+      "czas": 70
      },
-     "srednio_sesji": 9.7895,
+     "srednio_sesji": 9.7595,
      "sredni_cel_proc": 0.0541,
      "sredni_stop_proc": -0.1661
     }
@@ -379,11 +379,11 @@
      "transakcji": 508,
      "bez_wejscia": 0,
      "sredni_zwrot": 0.0096,
-     "mediana_zwrotu": 0.0172,
+     "mediana_zwrotu": 0.0158,
      "srednia_przewaga": 0.0057,
      "mediana_przewagi": 0.0192,
-     "trafien_proc": 0.5335,
-     "wygrywa_z_spy_proc": 0.5709,
+     "trafien_proc": 0.5177,
+     "wygrywa_z_spy_proc": 0.5748,
      "wyjscia": {
       "cel": 258,
       "stop": 237,
@@ -396,12 +396,12 @@
     "20s": {
      "transakcji": 344,
      "bez_wejscia": 0,
-     "sredni_zwrot": 0.0345,
-     "mediana_zwrotu": 0.0517,
-     "srednia_przewaga": 0.0206,
-     "mediana_przewagi": 0.0119,
-     "trafien_proc": 0.5174,
-     "wygrywa_z_spy_proc": 0.5233,
+     "sredni_zwrot": 0.0342,
+     "mediana_zwrotu": 0.04,
+     "srednia_przewaga": 0.0203,
+     "mediana_przewagi": 0.0107,
+     "trafien_proc": 0.5058,
+     "wygrywa_z_spy_proc": 0.5174,
      "wyjscia": {
       "cel": 171,
       "stop": 166,
@@ -414,12 +414,12 @@
     "EU": {
      "transakcji": 82,
      "bez_wejscia": 0,
-     "sredni_zwrot": -0.0005,
+     "sredni_zwrot": -0.0023,
      "mediana_zwrotu": -0.0421,
-     "srednia_przewaga": -0.0078,
-     "mediana_przewagi": -0.0187,
-     "trafien_proc": 0.3902,
-     "wygrywa_z_spy_proc": 0.4268,
+     "srednia_przewaga": -0.0096,
+     "mediana_przewagi": -0.0265,
+     "trafien_proc": 0.3537,
+     "wygrywa_z_spy_proc": 0.3902,
      "wyjscia": {
       "cel": 29,
       "stop": 52,
@@ -432,11 +432,11 @@
     "GPW": {
      "transakcji": 80,
      "bez_wejscia": 0,
-     "sredni_zwrot": 0.0402,
+     "sredni_zwrot": 0.0398,
      "mediana_zwrotu": 0.0644,
-     "srednia_przewaga": 0.0217,
+     "srednia_przewaga": 0.0213,
      "mediana_przewagi": 0.0472,
-     "trafien_proc": 0.6625,
+     "trafien_proc": 0.6125,
      "wygrywa_z_spy_proc": 0.5625,
      "wyjscia": {
       "cel": 48,
@@ -451,11 +451,11 @@
      "transakcji": 690,
      "bez_wejscia": 0,
      "sredni_zwrot": 0.0197,
-     "mediana_zwrotu": 0.0232,
-     "srednia_przewaga": 0.0129,
+     "mediana_zwrotu": 0.0229,
+     "srednia_przewaga": 0.013,
      "mediana_przewagi": 0.0213,
-     "trafien_proc": 0.5275,
-     "wygrywa_z_spy_proc": 0.5652,
+     "trafien_proc": 0.5203,
+     "wygrywa_z_spy_proc": 0.5696,
      "wyjscia": {
       "cel": 352,
       "stop": 321,
@@ -468,11 +468,11 @@
     "razem": {
      "transakcji": 852,
      "bez_wejscia": 0,
-     "sredni_zwrot": 0.0196,
-     "mediana_zwrotu": 0.0229,
-     "srednia_przewaga": 0.0117,
-     "mediana_przewagi": 0.0182,
-     "trafien_proc": 0.527,
+     "sredni_zwrot": 0.0195,
+     "mediana_zwrotu": 0.0172,
+     "srednia_przewaga": 0.0116,
+     "mediana_przewagi": 0.0173,
+     "trafien_proc": 0.5129,
      "wygrywa_z_spy_proc": 0.5516,
      "wyjscia": {
       "cel": 429,
@@ -494,7 +494,7 @@
    "1/2_60": 0.7228
   },
   "odrzucone_v2": {
-   "bramka wiadomości: wyniki": 347,
+   "bramka wiadomości: wyniki": 346,
    "cena < 5 USD": 1
   }
  },
