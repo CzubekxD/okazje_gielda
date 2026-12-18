@@ -377,7 +377,11 @@ def main() -> dict:
     }
     out = KATALOG / "data" / "proba"
     out.mkdir(parents=True, exist_ok=True)
+    # W repo tylko podsumowanie; pełna lista sygnałów (kilka MB) zostaje w artefakcie przebiegu Actions.
+    lista = wynik.pop("sygnaly")
     (out / "wynik.json").write_text(json.dumps(wynik, ensure_ascii=False, indent=1, default=float))
+    (out / "sygnaly.json").write_text(json.dumps(lista, ensure_ascii=False, default=float))
+    wynik["sygnaly"] = lista
     log.info("Podsumowanie: %s", json.dumps(wynik["podsumowanie"], ensure_ascii=False, default=float)[:3000])
     return wynik
 
