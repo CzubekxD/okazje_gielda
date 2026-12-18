@@ -16,3 +16,5 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 2026-12-17,AMD,USA,sprzedaz,502.82,0.0292,USD,C,obserwuj,"TP zrealizowany (XTB 17.12); zysk +2,69 USD"
 2026-12-17,USD,-,gotowka,14.88,,USD,-,-,"wolne USD po sprzedaży AMD wg XTB 18.12 rano"
 2026-12-18,BG,USA,zlecenie_kupna,87.87,0.1693,USD,B,kup,"limit 87,87 (14,88 USD), złożone 18.12 przed otwarciem, niezrealizowane – kurs uciekł w górę; TP 96.41, SL 83.60; strefa ważna 5 sesji"
+2026-12-18,BG,USA,kupno,87.87,0.1608,USD,B,kup,"zrealizowany limit 87,87 (XTB 18.12, zrzut 23:00); wyjście 83.60, cel 94.41 (TP ustawiony w XTB na 94,41, raport podawał 96,41)"
+2026-12-18,USD,-,gotowka,0.75,,USD,-,-,"wolne USD po kupnie BG (14,88 − 14,13), szacunek"
