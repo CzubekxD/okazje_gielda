@@ -1,6 +1,7 @@
 """Uruchomienie dzienne: python -m okazje.run  ->  data/daily/RRRR-MM-DD.json + data/latest.json"""
 from __future__ import annotations
 
+import csv
 import json
 import logging
 import os
@@ -9,7 +10,7 @@ from dataclasses import asdict
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import ceny, konfig, kontekst, rotacja, sesje
+from . import ceny, konfig, kontekst, rotacja, sesje, wezwania
 from .sygnaly import (POZIOMY, WERSJA_REGUL, Kandydat, bramka_wiadomosci, flagi_nozy, plynny, policz_widelki,
                       sygnal_insiderzy, sygnal_lista, sygnal_przecena, tapniecie_rynku, ustal_poziom,
                       wielkosc_pozycji)
