@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-17T06:21:00+00:00",
+ "wygenerowano": "2026-12-18T06:21:07+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -10,7 +10,7 @@
  "okno_glowne": 20,
  "kwota_na_sygnal_pln": 50.0,
  "podsumowanie": {
-  "sygnalow": 8,
+  "sygnalow": 10,
   "ocenionych_20": 0,
   "wystarczajaco": false,
   "min_sygnalow": 30,
@@ -85,10 +85,10 @@
    }
   },
   "widelki": {
-   "cel": 0,
+   "cel": 1,
    "wyjscie": 0,
    "nic": 0,
-   "w_toku": 8
+   "w_toku": 9
   }
  },
  "sygnaly": [
@@ -189,16 +189,19 @@
    "typy": [
     "C"
    ],
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-16",
+   "cena_wejscia": 73.68,
    "okna": {
     "5": null,
     "20": null,
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "cel",
+    "data": "2026-12-16",
+    "sesji": 1,
+    "cena": 73.68
    },
    "strefa_trafiona": null
   },
@@ -267,14 +270,64 @@
     "wynik": "w_toku"
    },
    "strefa_trafiona": true
+  },
+  {
+   "ticker": "REX",
+   "rynek": "GPW",
+   "waluta": "PLN",
+   "data": "2026-12-17",
+   "poziom": "obserwuj",
+   "typy": [
+    "C"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "KTY",
+   "rynek": "GPW",
+   "waluta": "PLN",
+   "data": "2026-12-17",
+   "poziom": "obserwuj",
+   "typy": [
+    "C"
+   ],
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
   }
  ],
  "portfel_systemu": [
   {
    "data": "2026-12-16",
-   "wplacone": 350.0,
-   "system": 351.24,
-   "spy": 352.15
+   "wplacone": 400.0,
+   "system": 401.24,
+   "spy": 402.46
+  },
+  {
+   "data": "2026-12-17",
+   "wplacone": 400.0,
+   "system": 413.16,
+   "spy": 417.59
   }
  ],
  "decyzje": {
@@ -288,9 +341,9 @@
     "cena": 410.65,
     "sztuk": 0.0292,
     "otwarta": true,
-    "zwrot": 0.10666,
-    "zwrot_spy": -0.007131,
-    "przewaga": 0.113791
+    "zwrot": 0.235066,
+    "zwrot_spy": 0.025658,
+    "przewaga": 0.209409
    },
    {
     "ticker": "COIN",
@@ -301,8 +354,20 @@
     "sztuk": 0.1318,
     "otwarta": true,
     "zwrot": -0.048263,
-    "zwrot_spy": -0.007131,
-    "przewaga": -0.041132
+    "zwrot_spy": 0.025658,
+    "przewaga": -0.073921
+   },
+   {
+    "ticker": "ETN",
+    "rynek": "USA",
+    "waluta": "USD",
+    "data": "2026-12-17",
+    "cena": 327.0,
+    "sztuk": 0.0387,
+    "otwarta": true,
+    "zwrot": 0.014312,
+    "zwrot_spy": 0.020187,
+    "przewaga": -0.005875
    }
   ],
   "seria": [
@@ -317,6 +382,12 @@
     "wplacone": 23.98,
     "ty": 24.6799,
     "spy": 23.8085
+   },
+   {
+    "data": "2026-12-17",
+    "wplacone": 36.63,
+    "ty": 39.0556,
+    "spy": 37.5051
    }
   ]
  },
