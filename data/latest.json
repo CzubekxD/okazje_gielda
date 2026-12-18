@@ -1,6 +1,6 @@
 {
- "data": "2026-12-17",
- "wygenerowano": "2026-12-17T11:19:27+00:00",
+ "data": "2026-12-18",
+ "wygenerowano": "2026-12-18T01:44:46+00:00",
  "rynek": {
   "SPY": {
    "data_notowania": "2026-12-16",
@@ -14,37 +14,48 @@
    "minimum_sesji": 687.76,
    "maksimum_sesji": 698.62,
    "atr14": 10.9157,
-   "obrot_20s": 43448086456.0
+   "obrot_20s": 43453516426.0
   },
   "^VIX": {
-   "data_notowania": "2026-12-16",
-   "kurs": 23.77,
-   "zmiana_1s": -0.0642,
-   "zmiana_5s": 0.1466,
-   "zmiana_20s": -0.0322,
-   "od_szczytu_52t": -0.3377,
+   "data_notowania": "2026-12-17",
+   "kurs": 20.38,
+   "zmiana_1s": -0.1426,
+   "zmiana_5s": -0.223,
+   "zmiana_20s": -0.2834,
+   "od_szczytu_52t": -0.4322,
    "szczyt_52t": 35.89,
    "dolek_20s": 15.39,
-   "minimum_sesji": 23.23,
-   "maksimum_sesji": 25.36,
-   "atr14": 3.3807,
+   "minimum_sesji": 20.05,
+   "maksimum_sesji": 22.76,
+   "atr14": 3.3814,
    "obrot_20s": 0.0
   }
  },
- "usdpln": 4.1651,
+ "usdpln": 4.1417,
  "kursy_walut": {
-  "USDPLN": 4.1651,
-  "EURPLN": 4.4576
+  "USDPLN": 4.1417,
+  "EURPLN": 4.4465
  },
  "aktualnosc": {
-  "dane_aktualne": true,
+  "dane_aktualne": false,
   "oczekiwana_sesja": {
-   "EU": "2026-12-16",
-   "GPW": "2026-12-16",
-   "USA": "2026-12-16"
+   "EU": "2026-12-17",
+   "GPW": "2026-12-17",
+   "USA": "2026-12-17"
   },
-  "nieaktualne": 0,
-  "przyklady": []
+  "nieaktualne": 739,
+  "przyklady": [
+   "11B (2026-12-16)",
+   "1AT (2026-12-16)",
+   "A (2026-12-16)",
+   "AAPL (2026-12-16)",
+   "ABBV (2026-12-16)",
+   "ABE (2026-12-16)",
+   "ABI.BR (2026-12-16)",
+   "ABNB (2026-12-16)",
+   "ABS (2026-12-16)",
+   "ABT (2026-12-16)"
+  ]
  },
  "statystyki": {
   "uniwersum": 738,
@@ -197,8 +208,8 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.3209,
     "oplacalny": true,
-    "sztuk": 0.139,
-    "wartosc_pln": 49.99,
+    "sztuk": 0.1398,
+    "wartosc_pln": 50.0,
     "strata_przy_wyjsciu_pln": 2.96,
     "uwaga": ""
    },
@@ -236,7 +247,7 @@
     "B"
    ],
    "powody": [
-    "4 insiderów kupił(o) akcje za 820 479 USD w 30 dni"
+    "3 insiderów kupił(o) akcje za 649 586 USD w 30 dni"
    ],
    "flagi": [],
    "insiderzy": [
@@ -278,32 +289,6 @@
      "plan_10b5_1": false,
      "data_zgloszenia": "2026-11-23",
      "link": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131074/tm2630470-1_4seq1.xml"
-    },
-    {
-     "osoba": "Johnson Gerald",
-     "funkcja": "Director",
-     "ceo_cfo": false,
-     "data_transakcji": "2026-11-16",
-     "kod": "P",
-     "akcje": 300.0,
-     "cena": 338.819,
-     "wartosc_usd": 101645.7,
-     "plan_10b5_1": false,
-     "data_zgloszenia": "2026-11-17",
-     "link": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129068/tm2630058-2_4seq1.xml"
-    },
-    {
-     "osoba": "Foster David B",
-     "funkcja": "See Remarks below.",
-     "ceo_cfo": false,
-     "data_transakcji": "2026-11-16",
-     "kod": "P",
-     "akcje": 200.0,
-     "cena": 346.24,
-     "wartosc_usd": 69248.0,
-     "plan_10b5_1": false,
-     "data_zgloszenia": "2026-11-17",
-     "link": "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129065/tm2630058-1_4seq1.xml"
     }
    ],
    "poziom": "kup",
@@ -323,14 +308,12 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.4396,
     "oplacalny": true,
-    "sztuk": 0.038,
-    "wartosc_pln": 49.89,
+    "sztuk": 0.0382,
+    "wartosc_pln": 49.87,
     "strata_przy_wyjsciu_pln": 3.89,
     "uwaga": ""
    },
    "zrodla": [
-    "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129065/tm2630058-1_4seq1.xml",
-    "https://www.sec.gov/Archives/edgar/data/1551182/000110465926129068/tm2630058-2_4seq1.xml",
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131074/tm2630470-1_4seq1.xml",
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926131076/tm2630470-2_4seq1.xml",
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/tm2630844-1_4seq1.xml"
@@ -437,8 +420,8 @@
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.4496,
     "oplacalny": true,
-    "sztuk": 0.0664,
-    "wartosc_pln": 49.95,
+    "sztuk": 0.0668,
+    "wartosc_pln": 49.97,
     "strata_przy_wyjsciu_pln": 3.38,
     "uwaga": ""
    },
@@ -487,12 +470,12 @@
     "zysk_brutto_proc": 0.1881,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.1515,
-    "zysk_netto_pln": 7.58,
+    "zysk_netto_pln": 7.57,
     "horyzont_dni": 60,
     "zysk_netto_roczny_proc": 1.3591,
     "oplacalny": true,
-    "sztuk": 0.2702,
-    "wartosc_pln": 50.0,
+    "sztuk": 0.2717,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 3.59,
     "uwaga": ""
    },
@@ -652,7 +635,7 @@
     "horyzont_dni": 90,
     "zysk_netto_roczny_proc": 0.5949,
     "oplacalny": true,
-    "sztuk": 0.1744,
+    "sztuk": 0.1754,
     "wartosc_pln": 49.98,
     "strata_przy_wyjsciu_pln": 4.51,
     "uwaga": ""
@@ -696,6 +679,20 @@
    "uwagi": "zrealizowane (XTB 15.12); wyjście 353.39, cel 502.77",
    "transze": 1,
    "data_pierwszego_kupna": "2026-12-15"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "ETN",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": 327.0,
+   "sztuk": 0.0387,
+   "waluta": "USD",
+   "typ_sygnalu": "B",
+   "poziom": "kup",
+   "uwagi": "zrealizowane po otwarciu 17.12 (luka w górę, powyżej strefy 309.09–321.39); TP 352.14, SL 296.79 ustawione w XTB",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-17"
   }
  ],
  "sledzone": [
@@ -724,7 +721,7 @@
     "minimum_sesji": 84.7,
     "maksimum_sesji": 89.32,
     "atr14": 7.2229,
-    "obrot_20s": 1079499664.0
+    "obrot_20s": 1079848108.0
    }
   },
   {
@@ -752,20 +749,22 @@
     "minimum_sesji": 429.73,
     "maksimum_sesji": 460.44,
     "atr14": 30.0764,
-    "obrot_20s": 15272264351.0
+    "obrot_20s": 15275216003.0
    }
   },
   {
    "data": "2026-12-17",
    "ticker": "ETN",
    "rynek": "USA",
-   "akcja": "zlecenie_kupna",
-   "cena": "315.15",
-   "sztuk": "0.0387",
+   "akcja": "kupno",
+   "cena": 327.0,
+   "sztuk": 0.0387,
    "waluta": "USD",
    "typ_sygnalu": "B",
    "poziom": "kup",
-   "uwagi": "zlecenie market 17.12 8:16 (ok. 12,20 USD), realizacja po otwarciu USA; wyjście 296.79, cel 352.14 (ustawione w XTB)",
+   "uwagi": "zrealizowane po otwarciu 17.12 (luka w górę, powyżej strefy 309.09–321.39); TP 352.14, SL 296.79 ustawione w XTB",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-17",
    "fakty": {
     "data_notowania": "2026-12-16",
     "kurs": 315.24,
@@ -782,6 +781,8 @@
    }
   }
  ],
- "bledy": [],
- "liczba_bledow": 0
+ "bledy": [
+  "NIEAKTUALNE KURSY: 739 walorów bez sesji {'EU': '2026-12-17', 'GPW': '2026-12-17', 'USA': '2026-12-17'} (np. 11B (2026-12-16), 1AT (2026-12-16), A (2026-12-16)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe"
+ ],
+ "liczba_bledow": 1
 }

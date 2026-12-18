@@ -20,5 +20,13 @@
   "proc": 0.02921,
   "system_proc": 0.0206,
   "etf_proc": 0.00656
+ },
+ {
+  "data": "2026-12-18",
+  "razem": 192.57,
+  "wynik": 1.02,
+  "proc": 0.00669,
+  "system_proc": 0.0053,
+  "etf_proc": 0.00656
  }
 ]

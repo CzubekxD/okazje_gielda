@@ -19,7 +19,7 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079499664.0,
+     "obrot_20s": 1079848108.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 1,
@@ -39,7 +39,7 @@
      "sztuk": 0.0292,
      "sl": 353.39,
      "tp": 502.77,
-     "obrot_20s": 15272264351.0,
+     "obrot_20s": 15275216003.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 1,
@@ -88,7 +88,7 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079499664.0,
+     "obrot_20s": 1079848108.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 1,
@@ -108,7 +108,7 @@
      "sztuk": 0.0292,
      "sl": 353.39,
      "tp": 502.77,
-     "obrot_20s": 15272264351.0,
+     "obrot_20s": 15275216003.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 1,
@@ -148,13 +148,13 @@
     "zdarzenia": [
      "bez rotacji: BG: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 1/20, AMD 1/20, ETN 0/126)"
     ],
-    "wartosc_pln": 195.31
+    "wartosc_pln": 194.43
    },
    "bez_rotacji": {
     "zdarzenia": [
      "BG: brak gotówki, czeka"
     ],
-    "wartosc_pln": 195.31
+    "wartosc_pln": 194.43
    }
   }
  ],

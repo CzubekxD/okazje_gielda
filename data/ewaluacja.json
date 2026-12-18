@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-17T11:19:28+00:00",
+ "wygenerowano": "2026-12-18T01:44:46+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -350,6 +350,18 @@
     "zwrot": -0.048263,
     "zwrot_spy": -0.007131,
     "przewaga": -0.041132
+   },
+   {
+    "ticker": "ETN",
+    "rynek": "USA",
+    "waluta": "USD",
+    "data": "2026-12-17",
+    "cena": 327.0,
+    "sztuk": 0.0387,
+    "otwarta": true,
+    "zwrot": -0.035963,
+    "zwrot_spy": 0.0,
+    "przewaga": -0.035963
    }
   ],
   "seria": [
