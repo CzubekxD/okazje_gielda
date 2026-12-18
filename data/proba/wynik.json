@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-18T23:17:10+00:00",
+ "wygenerowano": "2026-12-18T23:36:14+00:00",
  "okres": {
   "od": "2025-01-02",
   "do": "2026-09-24"
@@ -284,22 +284,22 @@
      "sredni_stop_proc": -0.1695
     },
     "20s": {
-     "transakcji": 182,
-     "bez_wejscia": 64,
-     "sredni_zwrot": -0.0076,
+     "transakcji": 183,
+     "bez_wejscia": 63,
+     "sredni_zwrot": -0.0074,
      "mediana_zwrotu": 0.0176,
-     "srednia_przewaga": -0.012,
-     "mediana_przewagi": 0.012,
-     "trafien_proc": 0.7033,
-     "wygrywa_z_spy_proc": 0.6429,
+     "srednia_przewaga": -0.0116,
+     "mediana_przewagi": 0.0121,
+     "trafien_proc": 0.7049,
+     "wygrywa_z_spy_proc": 0.6448,
      "wyjscia": {
       "cel": 120,
       "stop": 26,
-      "czas": 36
+      "czas": 37
      },
-     "srednio_sesji": 9.4066,
-     "sredni_cel_proc": 0.0479,
-     "sredni_stop_proc": -0.1632
+     "srednio_sesji": 9.4645,
+     "sredni_cel_proc": 0.048,
+     "sredni_stop_proc": -0.1631
     },
     "EU": {
      "transakcji": 24,
@@ -338,38 +338,38 @@
      "sredni_stop_proc": -0.1601
     },
     "USA": {
-     "transakcji": 248,
-     "bez_wejscia": 101,
-     "sredni_zwrot": -0.0074,
-     "mediana_zwrotu": 0.0183,
-     "srednia_przewaga": -0.0142,
-     "mediana_przewagi": 0.0139,
-     "trafien_proc": 0.6855,
-     "wygrywa_z_spy_proc": 0.6331,
+     "transakcji": 249,
+     "bez_wejscia": 100,
+     "sredni_zwrot": -0.0073,
+     "mediana_zwrotu": 0.018,
+     "srednia_przewaga": -0.0138,
+     "mediana_przewagi": 0.014,
+     "trafien_proc": 0.6867,
+     "wygrywa_z_spy_proc": 0.6345,
      "wyjscia": {
       "cel": 164,
       "stop": 43,
-      "czas": 41
+      "czas": 42
      },
-     "srednio_sesji": 8.9637,
+     "srednio_sesji": 9.008,
      "sredni_cel_proc": 0.0553,
-     "sredni_stop_proc": -0.169
+     "sredni_stop_proc": -0.1689
     },
     "razem": {
-     "transakcji": 341,
-     "bez_wejscia": 146,
-     "sredni_zwrot": -0.0081,
-     "mediana_zwrotu": 0.0183,
-     "srednia_przewaga": -0.0138,
-     "mediana_przewagi": 0.0132,
-     "trafien_proc": 0.6628,
-     "wygrywa_z_spy_proc": 0.6129,
+     "transakcji": 342,
+     "bez_wejscia": 145,
+     "sredni_zwrot": -0.008,
+     "mediana_zwrotu": 0.0182,
+     "srednia_przewaga": -0.0135,
+     "mediana_przewagi": 0.0133,
+     "trafien_proc": 0.6637,
+     "wygrywa_z_spy_proc": 0.614,
      "wyjscia": {
       "cel": 216,
       "stop": 55,
-      "czas": 70
+      "czas": 71
      },
-     "srednio_sesji": 9.7595,
+     "srednio_sesji": 9.7895,
      "sredni_cel_proc": 0.0541,
      "sredni_stop_proc": -0.1661
     }
