@@ -15,6 +15,170 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
+     "kurs": 93.67,
+     "sztuk": 0.1318,
+     "sl": 83.4,
+     "tp": 111.17,
+     "obrot_20s": 1079640981.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 3,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (3/20 sesji)"
+     }
+    },
+    {
+     "ticker": "ETN",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "B",
+     "data_wejscia": "2026-12-17",
+     "cena": 315.15,
+     "kurs": 335.34,
+     "sztuk": 0.0387,
+     "sl": 296.79,
+     "tp": 352.14,
+     "obrot_20s": 1009597223.0,
+     "stan": {
+      "typ": "B",
+      "wiek_sesji": 1,
+      "okno_sesji": 126,
+      "status": "w_oknie",
+      "powod": "sygnał B w oknie (1/126 sesji)"
+     }
+    }
+   ],
+   "transakcje": [
+    {
+     "data": "2026-12-17",
+     "akcja": "sprzedaz",
+     "ticker": "AMD",
+     "cena": 502.77,
+     "wynik_proc": 0.2243,
+     "powod": "TP"
+    }
+   ]
+  },
+  "bez_rotacji": {
+   "gotowka": {
+    "USD": 15.330884,
+    "PLN": 39.0
+   },
+   "pozycje": [
+    {
+     "ticker": "COIN",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "C",
+     "data_wejscia": "2026-12-15",
+     "cena": 90.96,
+     "kurs": 93.67,
+     "sztuk": 0.1318,
+     "sl": 83.4,
+     "tp": 111.17,
+     "obrot_20s": 1079640981.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 3,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (3/20 sesji)"
+     }
+    },
+    {
+     "ticker": "ETN",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "B",
+     "data_wejscia": "2026-12-17",
+     "cena": 315.15,
+     "kurs": 335.34,
+     "sztuk": 0.0387,
+     "sl": 296.79,
+     "tp": 352.14,
+     "obrot_20s": 1009597223.0,
+     "stan": {
+      "typ": "B",
+      "wiek_sesji": 1,
+      "okno_sesji": 126,
+      "status": "w_oknie",
+      "powod": "sygnał B w oknie (1/126 sesji)"
+     }
+    }
+   ],
+   "transakcje": [
+    {
+     "data": "2026-12-17",
+     "akcja": "sprzedaz",
+     "ticker": "AMD",
+     "cena": 502.77,
+     "wynik_proc": 0.2243,
+     "powod": "TP"
+    }
+   ]
+  }
+ },
+ "dni": [
+  {
+   "sesja": "2026-12-16",
+   "z_rotacja": {
+    "zdarzenia": [
+     "bez rotacji: BG: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 1/20, AMD 1/20, ETN 0/126)"
+    ],
+    "wartosc_pln": 194.43
+   },
+   "bez_rotacji": {
+    "zdarzenia": [
+     "BG: brak gotówki, czeka"
+    ],
+    "wartosc_pln": 194.43
+   }
+  },
+  {
+   "sesja": "2026-12-17",
+   "z_rotacja": {
+    "zdarzenia": [
+     "AMD: cel osiągnięty (TP 502.77)"
+    ],
+    "wartosc_pln": 206.53
+   },
+   "bez_rotacji": {
+    "zdarzenia": [
+     "AMD: cel osiągnięty (TP 502.77)"
+    ],
+    "wartosc_pln": 206.53
+   }
+  },
+  {
+   "sesja": "2026-12-18",
+   "z_rotacja": {
+    "zdarzenia": [],
+    "wartosc_pln": 207.56
+   },
+   "bez_rotacji": {
+    "zdarzenia": [],
+    "wartosc_pln": 207.56
+   }
+  }
+ ],
+ "wartosc_startowa_pln": 194.92,
+ "poprzednia_sesja": "2026-12-17",
+ "ostatnia_sesja": "2026-12-18",
+ "warianty_przed": {
+  "z_rotacja": {
+   "gotowka": {
+    "USD": 15.330884,
+    "PLN": 39.0
+   },
+   "pozycje": [
+    {
+     "ticker": "COIN",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "C",
+     "data_wejscia": "2026-12-15",
+     "cena": 90.96,
      "kurs": 92.87,
      "sztuk": 0.1318,
      "sl": 83.4,
@@ -117,181 +281,6 @@
      "powod": "TP"
     }
    ]
-  }
- },
- "dni": [
-  {
-   "sesja": "2026-12-16",
-   "z_rotacja": {
-    "zdarzenia": [
-     "bez rotacji: BG: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 1/20, AMD 1/20, ETN 0/126)"
-    ],
-    "wartosc_pln": 194.43
-   },
-   "bez_rotacji": {
-    "zdarzenia": [
-     "BG: brak gotówki, czeka"
-    ],
-    "wartosc_pln": 194.43
-   }
-  },
-  {
-   "sesja": "2026-12-17",
-   "z_rotacja": {
-    "zdarzenia": [
-     "AMD: cel osiągnięty (TP 502.77)"
-    ],
-    "wartosc_pln": 206.53
-   },
-   "bez_rotacji": {
-    "zdarzenia": [
-     "AMD: cel osiągnięty (TP 502.77)"
-    ],
-    "wartosc_pln": 206.53
-   }
-  }
- ],
- "wartosc_startowa_pln": 194.92,
- "poprzednia_sesja": "2026-12-16",
- "ostatnia_sesja": "2026-12-17",
- "warianty_przed": {
-  "z_rotacja": {
-   "gotowka": {
-    "USD": 0.65,
-    "PLN": 39.0
-   },
-   "pozycje": [
-    {
-     "ticker": "COIN",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "C",
-     "data_wejscia": "2026-12-15",
-     "cena": 90.96,
-     "kurs": 86.57,
-     "sztuk": 0.1318,
-     "sl": 83.4,
-     "tp": 111.17,
-     "obrot_20s": 1079848108.0,
-     "stan": {
-      "typ": "C",
-      "wiek_sesji": 1,
-      "okno_sesji": 20,
-      "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
-     }
-    },
-    {
-     "ticker": "AMD",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "C",
-     "data_wejscia": "2026-12-15",
-     "cena": 410.65,
-     "kurs": 454.45,
-     "sztuk": 0.0292,
-     "sl": 353.39,
-     "tp": 502.77,
-     "obrot_20s": 15275216003.0,
-     "stan": {
-      "typ": "C",
-      "wiek_sesji": 1,
-      "okno_sesji": 20,
-      "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
-     }
-    },
-    {
-     "ticker": "ETN",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "B",
-     "data_wejscia": "2026-12-17",
-     "cena": 315.15,
-     "kurs": 315.24,
-     "sztuk": 0.0387,
-     "sl": 296.79,
-     "tp": 352.14,
-     "obrot_20s": 967597638.0,
-     "stan": {
-      "typ": "B",
-      "wiek_sesji": 0,
-      "okno_sesji": 126,
-      "status": "w_oknie",
-      "powod": "sygnał B w oknie (0/126 sesji)"
-     }
-    }
-   ],
-   "transakcje": []
-  },
-  "bez_rotacji": {
-   "gotowka": {
-    "USD": 0.65,
-    "PLN": 39.0
-   },
-   "pozycje": [
-    {
-     "ticker": "COIN",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "C",
-     "data_wejscia": "2026-12-15",
-     "cena": 90.96,
-     "kurs": 86.57,
-     "sztuk": 0.1318,
-     "sl": 83.4,
-     "tp": 111.17,
-     "obrot_20s": 1079848108.0,
-     "stan": {
-      "typ": "C",
-      "wiek_sesji": 1,
-      "okno_sesji": 20,
-      "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
-     }
-    },
-    {
-     "ticker": "AMD",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "C",
-     "data_wejscia": "2026-12-15",
-     "cena": 410.65,
-     "kurs": 454.45,
-     "sztuk": 0.0292,
-     "sl": 353.39,
-     "tp": 502.77,
-     "obrot_20s": 15275216003.0,
-     "stan": {
-      "typ": "C",
-      "wiek_sesji": 1,
-      "okno_sesji": 20,
-      "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
-     }
-    },
-    {
-     "ticker": "ETN",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "B",
-     "data_wejscia": "2026-12-17",
-     "cena": 315.15,
-     "kurs": 315.24,
-     "sztuk": 0.0387,
-     "sl": 296.79,
-     "tp": 352.14,
-     "obrot_20s": 967597638.0,
-     "stan": {
-      "typ": "B",
-      "wiek_sesji": 0,
-      "okno_sesji": 126,
-      "status": "w_oknie",
-      "powod": "sygnał B w oknie (0/126 sesji)"
-     }
-    }
-   ],
-   "transakcje": []
   }
  }
 }
