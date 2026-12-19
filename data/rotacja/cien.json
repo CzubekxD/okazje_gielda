@@ -4,7 +4,7 @@
  "warianty": {
   "z_rotacja": {
    "gotowka": {
-    "USD": 3.2663329999999977,
+    "USD": 15.330884,
     "PLN": 39.0
    },
    "pozycje": [
@@ -19,7 +19,7 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1069788123.0,
+     "obrot_20s": 1070199073.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 2,
@@ -47,26 +47,6 @@
       "status": "w_oknie",
       "powod": "sygnał B w oknie (0/126 sesji)"
      }
-    },
-    {
-     "ticker": "BG",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "B",
-     "data_wejscia": "2026-12-17",
-     "cena": 87.87,
-     "kurs": 87.87,
-     "sztuk": 0.1373,
-     "sl": 83.6,
-     "tp": 96.41,
-     "obrot_20s": 133045864.0,
-     "stan": {
-      "typ": "B",
-      "wiek_sesji": 0,
-      "okno_sesji": 126,
-      "status": "w_oknie",
-      "powod": "sygnał B w oknie (0/126 sesji)"
-     }
     }
    ],
    "transakcje": [
@@ -77,20 +57,12 @@
      "cena": 502.77,
      "wynik_proc": 0.2243,
      "powod": "TP"
-    },
-    {
-     "data": "2026-12-17",
-     "akcja": "kupno",
-     "ticker": "BG",
-     "cena": 87.87,
-     "sztuk": 0.1373,
-     "powod": "KUP z wolnej gotówki"
     }
    ]
   },
   "bez_rotacji": {
    "gotowka": {
-    "USD": 3.2663329999999977,
+    "USD": 15.330884,
     "PLN": 39.0
    },
    "pozycje": [
@@ -105,7 +77,7 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1069788123.0,
+     "obrot_20s": 1070199073.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 2,
@@ -133,26 +105,6 @@
       "status": "w_oknie",
       "powod": "sygnał B w oknie (0/126 sesji)"
      }
-    },
-    {
-     "ticker": "BG",
-     "rynek": "USA",
-     "waluta": "USD",
-     "typ": "B",
-     "data_wejscia": "2026-12-17",
-     "cena": 87.87,
-     "kurs": 87.87,
-     "sztuk": 0.1373,
-     "sl": 83.6,
-     "tp": 96.41,
-     "obrot_20s": 133045864.0,
-     "stan": {
-      "typ": "B",
-      "wiek_sesji": 0,
-      "okno_sesji": 126,
-      "status": "w_oknie",
-      "powod": "sygnał B w oknie (0/126 sesji)"
-     }
     }
    ],
    "transakcje": [
@@ -163,14 +115,6 @@
      "cena": 502.77,
      "wynik_proc": 0.2243,
      "powod": "TP"
-    },
-    {
-     "data": "2026-12-17",
-     "akcja": "kupno",
-     "ticker": "BG",
-     "cena": 87.87,
-     "sztuk": 0.1373,
-     "powod": "KUP z wolnej gotówki"
     }
    ]
   }
@@ -195,17 +139,15 @@
    "sesja": "2026-12-17",
    "z_rotacja": {
     "zdarzenia": [
-     "AMD: cel osiągnięty (TP 502.77)",
-     "BG: kupno z wolnej gotówki po 87.87"
+     "AMD: cel osiągnięty (TP 502.77)"
     ],
-    "wartosc_pln": 206.37
+    "wartosc_pln": 206.53
    },
    "bez_rotacji": {
     "zdarzenia": [
-     "AMD: cel osiągnięty (TP 502.77)",
-     "BG: kupno z wolnej gotówki po 87.87"
+     "AMD: cel osiągnięty (TP 502.77)"
     ],
-    "wartosc_pln": 206.37
+    "wartosc_pln": 206.53
    }
   }
  ],
