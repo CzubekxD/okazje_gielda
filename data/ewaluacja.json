@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-19T10:23:17+00:00",
+ "wygenerowano": "2026-12-21T06:21:07+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -783,5 +783,53 @@
   ]
  },
  "tapniecia": [],
+ "proba_plynnosci": {
+  "od": "2026-12-21",
+  "A_prog_1mln": {
+   "sygnalow": 0,
+   "kup": 0,
+   "weszlo": 0,
+   "okno_5": {
+    "ocenionych": 0,
+    "sredni_zwrot": null,
+    "srednia_przewaga": null
+   },
+   "okno_20": {
+    "ocenionych": 0,
+    "sredni_zwrot": null,
+    "srednia_przewaga": null
+   },
+   "widelki": {
+    "cel": 0,
+    "wyjscie": 0,
+    "nic": 0,
+    "w_toku": 0,
+    "brak": 0
+   }
+  },
+  "B_300tys_1mln": {
+   "sygnalow": 0,
+   "kup": 0,
+   "weszlo": 0,
+   "okno_5": {
+    "ocenionych": 0,
+    "sredni_zwrot": null,
+    "srednia_przewaga": null
+   },
+   "okno_20": {
+    "ocenionych": 0,
+    "sredni_zwrot": null,
+    "srednia_przewaga": null
+   },
+   "widelki": {
+    "cel": 0,
+    "wyjscie": 0,
+    "nic": 0,
+    "w_toku": 0,
+    "brak": 0
+   }
+  },
+  "uwaga": "zwroty przed kosztami; szacowany spread A ok. 0,8%, B ok. 2%"
+ },
  "bledy": []
 }

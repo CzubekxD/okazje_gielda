@@ -1,7 +1,7 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-21",
  "wersja_regul": "v2",
- "wygenerowano": "2026-12-19T10:23:16+00:00",
+ "wygenerowano": "2026-12-21T06:21:07+00:00",
  "rynek": {
   "^VIX": {
    "data_notowania": "2026-12-18",
@@ -16,7 +16,8 @@
    "maksimum_sesji": 21.19,
    "atr14": 3.485,
    "atr20": 4.615,
-   "obrot_20s": 0.0
+   "obrot_20s": 0.0,
+   "sesji_zamrozonych": 0
   },
   "SPY": {
    "data_notowania": "2026-12-18",
@@ -31,7 +32,8 @@
    "maksimum_sesji": 728.45,
    "atr14": 12.1286,
    "atr20": 14.643,
-   "obrot_20s": 45255977656.0
+   "obrot_20s": 45255977656.0,
+   "sesji_zamrozonych": 0
   },
   "ETFBW20TR": {
    "data_notowania": "2026-12-18",
@@ -46,7 +48,8 @@
    "maksimum_sesji": 84.04,
    "atr14": 1.6857,
    "atr20": 1.8395,
-   "obrot_20s": 2668866.0
+   "obrot_20s": 2668866.0,
+   "sesji_zamrozonych": 0
   },
   "^STOXX50E": {
    "data_notowania": "2026-12-18",
@@ -61,13 +64,14 @@
    "maksimum_sesji": 6126.8101,
    "atr14": 75.6356,
    "atr20": 86.2115,
-   "obrot_20s": 141348625798.0
+   "obrot_20s": 141348625798.0,
+   "sesji_zamrozonych": 0
   }
  },
- "usdpln": 4.1461,
+ "usdpln": 4.1454,
  "kursy_walut": {
-  "USDPLN": 4.1461,
-  "EURPLN": 4.4457
+  "USDPLN": 4.1454,
+  "EURPLN": 4.4288
  },
  "aktualnosc": {
   "dane_aktualne": true,
@@ -108,6 +112,82 @@
    "zmiana_20s": -0.1925
   }
  ],
+ "radar": {
+  "GPW": [
+   {
+    "ticker": "MBK",
+    "kurs": 1394.5,
+    "zmiana_1s": 0.0,
+    "zmiana_20s": -0.1227,
+    "ponad_rynek_1s": -0.0084,
+    "ponad_rynek_20s": -0.1318,
+    "bliskosc": 0.659,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "DAT",
+    "kurs": 85.2,
+    "zmiana_1s": 0.0083,
+    "zmiana_20s": -0.1189,
+    "ponad_rynek_1s": -0.0001,
+    "ponad_rynek_20s": -0.128,
+    "bliskosc": 0.64,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "CMP",
+    "kurs": 115.8,
+    "zmiana_1s": -0.0508,
+    "zmiana_20s": 0.1697,
+    "ponad_rynek_1s": -0.0592,
+    "ponad_rynek_20s": 0.1606,
+    "bliskosc": 0.592,
+    "okno": "1s",
+    "bez_indeksu": false
+   }
+  ],
+  "EU": [
+   {
+    "ticker": "MTX.DE",
+    "kurs": 302.1,
+    "zmiana_1s": -0.0884,
+    "zmiana_20s": -0.0939,
+    "ponad_rynek_1s": -0.0999,
+    "ponad_rynek_20s": -0.124,
+    "bliskosc": 0.999,
+    "okno": "1s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "STLAP.PA",
+    "kurs": 2.6875,
+    "zmiana_1s": 0.0223,
+    "zmiana_20s": -0.1401,
+    "ponad_rynek_1s": 0.0108,
+    "ponad_rynek_20s": -0.1702,
+    "bliskosc": 0.851,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "KER.PA",
+    "kurs": 149.96,
+    "zmiana_1s": -0.0167,
+    "zmiana_20s": -0.1298,
+    "ponad_rynek_1s": -0.0282,
+    "ponad_rynek_20s": -0.1599,
+    "bliskosc": 0.799,
+    "okno": "20s",
+    "bez_indeksu": false
+   }
+  ]
+ },
+ "cien_plynnosci": [],
+ "zamrozone": [
+  "PZU (GPW, kurs 73.68 od 47 sesji)"
+ ],
  "wezwania": [],
  "statystyki": {
   "uniwersum": 738,
@@ -116,7 +196,7 @@
    "USA": {
     "uniwersum": 503,
     "z_notowaniami": 503,
-    "kandydaci": 3
+    "kandydaci": 2
    },
    "GPW": {
     "uniwersum": 138,
@@ -129,10 +209,10 @@
     "kandydaci": 0
    }
   },
-  "kandydaci": 3,
+  "kandydaci": 2,
   "wg_poziomu": {
    "kup": 0,
-   "obserwuj": 3,
+   "obserwuj": 2,
    "obserwuj_ryzyko": 0,
    "budzik": 0
   }
@@ -156,6 +236,7 @@
     "atr14": 2.4021,
     "atr20": 2.979,
     "obrot_20s": 144819872.0,
+    "sesji_zamrozonych": 0,
     "rynek_1s": 0.0115,
     "rynek_20s": 0.0161
    },
@@ -257,9 +338,9 @@
     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026079705/wk-form4_1797455067.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "Consumer Defensive",
-   "branza": "Farm Products",
-   "data_wynikow": "2027-02-03",
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": "",
    "insider": {
     "srednia_cena": 91.31,
     "kurs_vs_insider": -0.0469
@@ -284,6 +365,7 @@
     "atr14": 12.9757,
     "atr20": 14.489,
     "obrot_20s": 1009597223.0,
+    "sesji_zamrozonych": 0,
     "rynek_1s": 0.0115,
     "rynek_20s": 0.0161
    },
@@ -344,112 +426,12 @@
     "https://www.sec.gov/Archives/edgar/data/1551182/000110465926132815/tm2630844-1_4seq1.xml"
    ],
    "ostrzezenia": [],
-   "sektor": "Industrials",
-   "branza": "Specialty Industrial Machinery",
-   "data_wynikow": "2027-02-02",
+   "sektor": "",
+   "branza": "",
+   "data_wynikow": "",
    "insider": {
     "srednia_cena": 309.49,
     "kurs_vs_insider": 0.0835
-   },
-   "wersja_regul": "v2"
-  },
-  {
-   "ticker": "WMB",
-   "rynek": "USA",
-   "waluta": "USD",
-   "fakty": {
-    "data_notowania": "2026-12-18",
-    "kurs": 72.11,
-    "zmiana_1s": 0.0247,
-    "zmiana_5s": 0.0506,
-    "zmiana_20s": 0.0904,
-    "od_szczytu_52t": -0.0918,
-    "szczyt_52t": 79.4,
-    "dolek_20s": 64.04,
-    "minimum_sesji": 70.4,
-    "maksimum_sesji": 72.69,
-    "atr14": 2.1129,
-    "atr20": 2.0375,
-    "obrot_20s": 627138882.0,
-    "rynek_1s": 0.0115,
-    "rynek_20s": 0.0161
-   },
-   "sygnaly": [
-    "B"
-   ],
-   "powody": [
-    "2 insiderów kupił(o) akcje za 1 629 991 USD w 30 dni"
-   ],
-   "flagi": [],
-   "insiderzy": [
-    {
-     "osoba": "Turner Robb E",
-     "funkcja": "Director",
-     "ceo_cfo": false,
-     "data_transakcji": "2026-11-24",
-     "kod": "P",
-     "akcje": 10000.0,
-     "cena": 65.39,
-     "wartosc_usd": 653900.0,
-     "plan_10b5_1": false,
-     "data_zgloszenia": "2026-11-25",
-     "link": "https://www.sec.gov/Archives/edgar/data/107263/000140544426000010/wk-form4_1795624792.xml"
-    },
-    {
-     "osoba": "Turner Robb E",
-     "funkcja": "Director",
-     "ceo_cfo": false,
-     "data_transakcji": "2026-11-24",
-     "kod": "P",
-     "akcje": 5000.0,
-     "cena": 64.95,
-     "wartosc_usd": 324750.0,
-     "plan_10b5_1": false,
-     "data_zgloszenia": "2026-11-25",
-     "link": "https://www.sec.gov/Archives/edgar/data/107263/000140544426000010/wk-form4_1795624792.xml"
-    },
-    {
-     "osoba": "Turner Robb E",
-     "funkcja": "Director",
-     "ceo_cfo": false,
-     "data_transakcji": "2026-11-20",
-     "kod": "P",
-     "akcje": 10000.0,
-     "cena": 64.65,
-     "wartosc_usd": 646500.0,
-     "plan_10b5_1": false,
-     "data_zgloszenia": "2026-11-23",
-     "link": "https://www.sec.gov/Archives/edgar/data/107263/000140544426000008/wk-form4_1795459533.xml"
-    },
-    {
-     "osoba": "Tyson Jesse J",
-     "funkcja": "Director",
-     "ceo_cfo": false,
-     "data_transakcji": "2026-11-19",
-     "kod": "P",
-     "akcje": 72.0,
-     "cena": 67.23,
-     "wartosc_usd": 4840.56,
-     "plan_10b5_1": false,
-     "data_zgloszenia": "2026-11-20",
-     "link": "https://www.sec.gov/Archives/edgar/data/107263/000191434126000003/wk-form4_1795205344.xml"
-    }
-   ],
-   "poziom": "obserwuj",
-   "widelki": {},
-   "pozycja": {},
-   "zrodla": [
-    "https://www.sec.gov/Archives/edgar/data/107263/000140544426000008/wk-form4_1795459533.xml",
-    "https://www.sec.gov/Archives/edgar/data/107263/000140544426000010/wk-form4_1795624792.xml",
-    "https://www.sec.gov/Archives/edgar/data/107263/000191434126000003/wk-form4_1795205344.xml"
-   ],
-   "ostrzezenia": [],
-   "sektor": "Energy",
-   "branza": "Oil & Gas Midstream",
-   "data_wynikow": "2027-02-09",
-   "insider": {
-    "srednia_cena": 65.01,
-    "kurs_vs_insider": 0.1091
    },
    "wersja_regul": "v2"
   }
@@ -526,6 +508,7 @@
     "atr14": 7.1857,
     "atr20": 7.3405,
     "obrot_20s": 1079640981.0,
+    "sesji_zamrozonych": 0,
     "rynek_1s": 0.0115,
     "rynek_20s": 0.0161
    }
@@ -557,6 +540,7 @@
     "atr14": 12.9757,
     "atr20": 14.489,
     "obrot_20s": 1009597223.0,
+    "sesji_zamrozonych": 0,
     "rynek_1s": 0.0115,
     "rynek_20s": 0.0161
    }
@@ -588,11 +572,14 @@
     "atr14": 2.4021,
     "atr20": 2.979,
     "obrot_20s": 144819872.0,
+    "sesji_zamrozonych": 0,
     "rynek_1s": 0.0115,
     "rynek_20s": 0.0161
    }
   }
  ],
- "bledy": [],
- "liczba_bledow": 0
+ "bledy": [
+  "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 47 sesji)"
+ ],
+ "liczba_bledow": 1
 }
