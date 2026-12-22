@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-21T06:21:07+00:00",
+ "wygenerowano": "2026-12-22T03:31:56+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -10,7 +10,7 @@
  "okno_glowne": 20,
  "kwota_na_sygnal_pln": 50.0,
  "podsumowanie": {
-  "sygnalow": 10,
+  "sygnalow": 12,
   "ocenionych_20": 0,
   "wystarczajaco": false,
   "min_sygnalow": 30,
@@ -88,11 +88,16 @@
    "cel": 1,
    "wyjscie": 0,
    "nic": 0,
-   "w_toku": 9
+   "w_toku": 11
   },
   "wg_wersji": {
    "v1": {
     "sygnalow": 10,
+    "ocenionych": 0,
+    "srednia_przewaga": null
+   },
+   "v2": {
+    "sygnalow": 2,
     "ocenionych": 0,
     "srednia_przewaga": null
    }
@@ -101,7 +106,7 @@
    "nowa": {
     "opis": "Nowa reguła",
     "zamknietych": 2,
-    "w_toku": 5,
+    "w_toku": 6,
     "bez_wejscia": 0,
     "srednia_przewaga": 0.020074,
     "mediana_przewagi": 0.020074,
@@ -117,7 +122,7 @@
    "stara": {
     "opis": "Stara reguła",
     "zamknietych": 1,
-    "w_toku": 6,
+    "w_toku": 7,
     "bez_wejscia": 0,
     "srednia_przewaga": -0.006143,
     "mediana_przewagi": -0.006143,
@@ -133,7 +138,7 @@
    "potwierdzenie": {
     "opis": "Wejście po potwierdzeniu",
     "zamknietych": 0,
-    "w_toku": 7,
+    "w_toku": 8,
     "bez_wejscia": 0,
     "srednia_przewaga": null,
     "mediana_przewagi": null,
@@ -217,6 +222,13 @@
      "h": 186.3,
      "l": 180.43,
      "c": 182.16
+    },
+    {
+     "d": "2026-12-21",
+     "o": 182.78,
+     "h": 186.99,
+     "l": 181.38,
+     "c": 181.63
     }
    ]
   },
@@ -258,6 +270,10 @@
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
+     "data_wejscia": "2026-12-21",
+     "cena_wejscia": 49.15,
+     "cel": 52.3536,
+     "stop": 41.7775,
      "wyjscie": "w_toku"
     }
    },
@@ -282,6 +298,13 @@
      "h": 49.73,
      "l": 48.73,
      "c": 48.97
+    },
+    {
+     "d": "2026-12-21",
+     "o": 49.15,
+     "h": 49.66,
+     "l": 48.61,
+     "c": 48.72
     }
    ]
   },
@@ -347,6 +370,13 @@
      "h": 160.45,
      "l": 156.46,
      "c": 157.66
+    },
+    {
+     "d": "2026-12-21",
+     "o": 159.71,
+     "h": 160.8,
+     "l": 155.0,
+     "c": 155.35
     }
    ]
   },
@@ -412,6 +442,13 @@
      "h": 47.08,
      "l": 46.28,
      "c": 46.99
+    },
+    {
+     "d": "2026-12-21",
+     "o": 46.75,
+     "h": 47.42,
+     "l": 46.47,
+     "c": 47.3
     }
    ]
   },
@@ -679,6 +716,64 @@
      "c": 1115.0
     }
    ]
+  },
+  {
+   "ticker": "EBAY",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-22",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "MCHP",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-22",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
   }
  ],
  "portfel_systemu": [
@@ -699,6 +794,12 @@
    "wplacone": 500.0,
    "system": 508.51,
    "spy": 520.56
+  },
+  {
+   "data": "2026-12-21",
+   "wplacone": 500.0,
+   "system": 509.33,
+   "spy": 523.14
   }
  ],
  "decyzje": {
@@ -726,9 +827,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": 0.029793,
-    "zwrot_spy": 0.037424,
-    "przewaga": -0.007631
+    "zwrot": 0.064534,
+    "zwrot_spy": 0.043257,
+    "przewaga": 0.021276
    },
    {
     "ticker": "ETN",
@@ -738,9 +839,9 @@
     "cena": 327.0,
     "sztuk": 0.0387,
     "otwarta": true,
-    "zwrot": 0.025505,
-    "zwrot_spy": 0.031891,
-    "przewaga": -0.006386
+    "zwrot": 0.030703,
+    "zwrot_spy": 0.037693,
+    "przewaga": -0.006989
    },
    {
     "ticker": "BG",
@@ -750,9 +851,9 @@
     "cena": 87.87,
     "sztuk": 0.1608,
     "otwarta": true,
-    "zwrot": -0.00956,
-    "zwrot_spy": 0.014533,
-    "przewaga": -0.024093
+    "zwrot": -0.004211,
+    "zwrot_spy": 0.020238,
+    "przewaga": -0.024449
    }
   ],
   "seria": [
@@ -779,6 +880,12 @@
     "wplacone": 50.76,
     "ty": 54.0001,
     "spy": 52.1292
+   },
+   {
+    "data": "2026-12-21",
+    "wplacone": 50.76,
+    "ty": 54.558,
+    "spy": 52.3531
    }
   ]
  },

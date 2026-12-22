@@ -4,8 +4,8 @@
  "warianty": {
   "z_rotacja": {
    "gotowka": {
-    "USD": 15.330884,
-    "PLN": 39.0
+    "USD": 0.009019814609704468,
+    "PLN": 2.4256548406791723
    },
    "pozycje": [
     {
@@ -15,17 +15,17 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 93.67,
+     "kurs": 96.83,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079640981.0,
+     "obrot_20s": 1051645940.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 3,
+      "wiek_sesji": 4,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (3/20 sesji)"
+      "powod": "sygnał C w oknie (4/20 sesji)"
      }
     },
     {
@@ -35,17 +35,59 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 335.34,
+     "kurs": 337.04,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 1009597223.0,
+     "obrot_20s": 969220772.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (1/126 sesji)"
+      "powod": "sygnał B w oknie (2/126 sesji)"
+     }
+    },
+    {
+     "ticker": "LYB",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "C",
+     "data_wejscia": "2026-12-21",
+     "cena": 47.3,
+     "kurs": 47.3,
+     "sztuk": 0.2555,
+     "sl": 39.82,
+     "tp": 49.54,
+     "wyjscie_czasowe": 20,
+     "obrot_20s": 333946108.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 0,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (0/20 sesji)"
+     }
+    },
+    {
+     "ticker": "EBAY",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "C",
+     "data_wejscia": "2026-12-21",
+     "cena": 99.05,
+     "kurs": 99.05,
+     "sztuk": 0.1215,
+     "sl": 83.43,
+     "tp": 103.93,
+     "wyjscie_czasowe": 20,
+     "obrot_20s": 596458334.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 0,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (0/20 sesji)"
      }
     }
    ],
@@ -57,13 +99,29 @@
      "cena": 502.77,
      "wynik_proc": 0.2243,
      "powod": "TP"
+    },
+    {
+     "data": "2026-12-21",
+     "akcja": "kupno",
+     "ticker": "LYB",
+     "cena": 47.3,
+     "sztuk": 0.2555,
+     "powod": "KUP z wolnej gotówki"
+    },
+    {
+     "data": "2026-12-21",
+     "akcja": "kupno",
+     "ticker": "EBAY",
+     "cena": 99.05,
+     "sztuk": 0.1215,
+     "powod": "KUP z wolnej gotówki"
     }
    ]
   },
   "bez_rotacji": {
    "gotowka": {
-    "USD": 15.330884,
-    "PLN": 39.0
+    "USD": 0.009019814609704468,
+    "PLN": 2.4256548406791723
    },
    "pozycje": [
     {
@@ -73,17 +131,17 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 93.67,
+     "kurs": 96.83,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1079640981.0,
+     "obrot_20s": 1051645940.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 3,
+      "wiek_sesji": 4,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (3/20 sesji)"
+      "powod": "sygnał C w oknie (4/20 sesji)"
      }
     },
     {
@@ -93,17 +151,59 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 335.34,
+     "kurs": 337.04,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 1009597223.0,
+     "obrot_20s": 969220772.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (1/126 sesji)"
+      "powod": "sygnał B w oknie (2/126 sesji)"
+     }
+    },
+    {
+     "ticker": "LYB",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "C",
+     "data_wejscia": "2026-12-21",
+     "cena": 47.3,
+     "kurs": 47.3,
+     "sztuk": 0.2555,
+     "sl": 39.82,
+     "tp": 49.54,
+     "wyjscie_czasowe": 20,
+     "obrot_20s": 333946108.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 0,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (0/20 sesji)"
+     }
+    },
+    {
+     "ticker": "EBAY",
+     "rynek": "USA",
+     "waluta": "USD",
+     "typ": "C",
+     "data_wejscia": "2026-12-21",
+     "cena": 99.05,
+     "kurs": 99.05,
+     "sztuk": 0.1215,
+     "sl": 83.43,
+     "tp": 103.93,
+     "wyjscie_czasowe": 20,
+     "obrot_20s": 596458334.0,
+     "stan": {
+      "typ": "C",
+      "wiek_sesji": 0,
+      "okno_sesji": 20,
+      "status": "w_oknie",
+      "powod": "sygnał C w oknie (0/20 sesji)"
      }
     }
    ],
@@ -115,6 +215,22 @@
      "cena": 502.77,
      "wynik_proc": 0.2243,
      "powod": "TP"
+    },
+    {
+     "data": "2026-12-21",
+     "akcja": "kupno",
+     "ticker": "LYB",
+     "cena": 47.3,
+     "sztuk": 0.2555,
+     "powod": "KUP z wolnej gotówki"
+    },
+    {
+     "data": "2026-12-21",
+     "akcja": "kupno",
+     "ticker": "EBAY",
+     "cena": 99.05,
+     "sztuk": 0.1215,
+     "powod": "KUP z wolnej gotówki"
     }
    ]
   }
@@ -160,11 +276,28 @@
     "zdarzenia": [],
     "wartosc_pln": 207.53
    }
+  },
+  {
+   "sesja": "2026-12-21",
+   "z_rotacja": {
+    "zdarzenia": [
+     "LYB: kupno z wolnej gotówki po 47.3",
+     "EBAY: kupno z wolnej gotówki po 99.05"
+    ],
+    "wartosc_pln": 208.97
+   },
+   "bez_rotacji": {
+    "zdarzenia": [
+     "LYB: kupno z wolnej gotówki po 47.3",
+     "EBAY: kupno z wolnej gotówki po 99.05"
+    ],
+    "wartosc_pln": 208.97
+   }
   }
  ],
  "wartosc_startowa_pln": 194.92,
- "poprzednia_sesja": "2026-12-17",
- "ostatnia_sesja": "2026-12-18",
+ "poprzednia_sesja": "2026-12-18",
+ "ostatnia_sesja": "2026-12-21",
  "warianty_przed": {
   "z_rotacja": {
    "gotowka": {
@@ -179,17 +312,17 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 92.87,
+     "kurs": 93.67,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1070199073.0,
+     "obrot_20s": 1079640981.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 2,
+      "wiek_sesji": 3,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (2/20 sesji)"
+      "powod": "sygnał C w oknie (3/20 sesji)"
      }
     },
     {
@@ -199,17 +332,17 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 331.68,
+     "kurs": 335.34,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 983201387.0,
+     "obrot_20s": 1009597223.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 0,
+      "wiek_sesji": 1,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (0/126 sesji)"
+      "powod": "sygnał B w oknie (1/126 sesji)"
      }
     }
    ],
@@ -237,17 +370,17 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 92.87,
+     "kurs": 93.67,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1070199073.0,
+     "obrot_20s": 1079640981.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 2,
+      "wiek_sesji": 3,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (2/20 sesji)"
+      "powod": "sygnał C w oknie (3/20 sesji)"
      }
     },
     {
@@ -257,17 +390,17 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 331.68,
+     "kurs": 335.34,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 983201387.0,
+     "obrot_20s": 1009597223.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 0,
+      "wiek_sesji": 1,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (0/126 sesji)"
+      "powod": "sygnał B w oknie (1/126 sesji)"
      }
     }
    ],
