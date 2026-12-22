@@ -19,3 +19,5 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 2026-12-18,BG,USA,kupno,87.87,0.1608,USD,B,kup,"zrealizowany limit 87,87 (XTB 18.12, zrzut 23:00); wyjście 83.60, cel 94.41 (TP ustawiony w XTB na 94,41, raport podawał 96,41)"
 2026-12-18,USD,-,gotowka,0.75,,USD,-,-,"wolne USD po kupnie BG (14,88 − 14,13), szacunek"
 2026-12-21,COIN,USA,werdykt,93.67,,USD,C,obserwuj,"TRZYMAJ; SL 83.40, TP 111.17 bez zmian; zamknąć przed wynikami Q4 (ok. 12.02.2027); unieważnienie: BTC trwale < 41 tys. USD lub kurs < 83.40; deep research 21.12"
+2026-12-22,LYB,USA,werdykt,47.30,,USD,C,kup,"KUP (warunkowo); limit 47.30, wyjście przy zamknięciu < 42.00 (zamiast 39.82), cel 49.54; zamknąć najpóźniej ok. 21.01.2027 przed wynikami 29.01; unieważnienie: zamknięcie < 42 lub S&P do BBB-; deep research 22.12"
+2026-12-22,EBAY,USA,werdykt,99.05,,USD,C,kup,"NIE KUPUJ (obniżone do obserwuj_ryzyko): spadek częściowo specyficzny (nawis ok. 10% akcji GameStop, uchodzi premia przejęciowa); powrót do rozważenia: kurs stabilny > 100 po teście 97; unieważnienie: zamknięcie < 97 lub sprzedaż akcji przez GameStop; deep research 22.12"
