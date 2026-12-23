@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-23T06:21:13+00:00",
+ "wygenerowano": "2026-12-23T11:54:42+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -34,8 +34,8 @@
    },
    "obserwuj": {
     "5": {
-     "ocenionych": 0,
-     "srednia_przewaga": null,
+     "ocenionych": 1,
+     "srednia_przewaga": -0.057266,
      "dodatnich": 0
     },
     "20": {
@@ -86,9 +86,9 @@
   },
   "widelki": {
    "cel": 1,
-   "wyjscie": 0,
+   "wyjscie": 1,
    "nic": 0,
-   "w_toku": 11
+   "w_toku": 10
   },
   "wg_wersji": {
    "v1": {
@@ -105,32 +105,32 @@
   "warianty": {
    "nowa": {
     "opis": "Nowa reguła",
-    "zamknietych": 2,
-    "w_toku": 6,
+    "zamknietych": 3,
+    "w_toku": 5,
     "bez_wejscia": 0,
-    "srednia_przewaga": 0.020074,
-    "mediana_przewagi": 0.020074,
+    "srednia_przewaga": -0.047846,
+    "mediana_przewagi": 0.006936,
     "lepszych_od_spy": 2,
-    "sredni_zwrot": 0.055814,
+    "sredni_zwrot": -0.014734,
     "wyjscia": {
      "cel": 2,
-     "stop": 0,
+     "stop": 1,
      "czas": 0,
      "wiadomosc": 0
     }
    },
    "stara": {
     "opis": "Stara reguła",
-    "zamknietych": 1,
-    "w_toku": 7,
+    "zamknietych": 2,
+    "w_toku": 6,
     "bez_wejscia": 0,
-    "srednia_przewaga": -0.006143,
-    "mediana_przewagi": -0.006143,
+    "srednia_przewaga": -0.096866,
+    "mediana_przewagi": -0.096866,
     "lepszych_od_spy": 0,
-    "sredni_zwrot": 0.0,
+    "sredni_zwrot": -0.079866,
     "wyjscia": {
      "cel": 1,
-     "stop": 0,
+     "stop": 1,
      "czas": 0,
      "wiadomosc": 0
     }
@@ -466,7 +466,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 73.68,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": 0.0,
+     "zwrot_spy": 0.057266,
+     "przewaga": -0.057266
+    },
     "20": null,
     "60": null
    },
@@ -476,7 +481,7 @@
     "sesji": 1,
     "cena": 73.68
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": false,
    "warianty": {
     "nowa": {
      "data_wejscia": "2026-12-16",
@@ -526,6 +531,13 @@
     },
     {
      "d": "2026-12-21",
+     "o": 73.68,
+     "h": 73.68,
+     "l": 73.68,
+     "c": 73.68
+    },
+    {
+     "d": "2026-12-22",
      "o": 73.68,
      "h": 73.68,
      "l": 73.68,
@@ -621,7 +633,10 @@
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "wyjscie",
+    "data": "2026-12-22",
+    "sesji": 4,
+    "cena": 7.39
    },
    "strefa_trafiona": true,
    "warianty": {
@@ -630,14 +645,26 @@
      "cena_wejscia": 8.8,
      "cel": 9.1201,
      "stop": 7.4287,
-     "wyjscie": "w_toku"
+     "wyjscie": "stop",
+     "sesji": 4,
+     "data_wyjscia": "2026-12-22",
+     "cena_wyjscia": 7.4287,
+     "zwrot": -0.15583,
+     "zwrot_spy": 0.027857,
+     "przewaga": -0.183687
     },
     "stara": {
      "data_wejscia": "2026-12-17",
      "cena_wejscia": 8.8,
      "cel": 9.6402,
      "stop": 7.3944,
-     "wyjscie": "w_toku"
+     "wyjscie": "stop",
+     "sesji": 4,
+     "data_wyjscia": "2026-12-22",
+     "cena_wyjscia": 7.3944,
+     "zwrot": -0.159733,
+     "zwrot_spy": 0.027857,
+     "przewaga": -0.18759
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
@@ -664,6 +691,13 @@
      "h": 8.0,
      "l": 7.54,
      "c": 7.6
+    },
+    {
+     "d": "2026-12-22",
+     "o": 7.58,
+     "h": 7.66,
+     "l": 7.28,
+     "c": 7.34
     }
    ]
   },
@@ -735,6 +769,13 @@
      "h": 1150.0,
      "l": 1120.0,
      "c": 1129.0
+    },
+    {
+     "d": "2026-12-22",
+     "o": 1129.0,
+     "h": 1154.0,
+     "l": 1122.0,
+     "c": 1136.0
     }
    ]
   },
@@ -820,6 +861,12 @@
    "data": "2026-12-21",
    "wplacone": 500.0,
    "system": 507.82,
+   "spy": 523.14
+  },
+  {
+   "data": "2026-12-22",
+   "wplacone": 500.0,
+   "system": 505.76,
    "spy": 523.14
   }
  ],

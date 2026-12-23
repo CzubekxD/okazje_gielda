@@ -1,7 +1,7 @@
 {
  "data": "2026-12-23",
  "wersja_regul": "v2",
- "wygenerowano": "2026-12-23T06:21:12+00:00",
+ "wygenerowano": "2026-12-23T11:54:41+00:00",
  "rynek": {
   "^VIX": {
    "data_notowania": "2026-12-21",
@@ -68,10 +68,10 @@
    "sesji_zamrozonych": 0
   }
  },
- "usdpln": 4.1583,
+ "usdpln": 4.1512,
  "kursy_walut": {
-  "USDPLN": 4.1583,
-  "EURPLN": 4.4395
+  "USDPLN": 4.1512,
+  "EURPLN": 4.4343
  },
  "aktualnosc": {
   "dane_aktualne": false,
@@ -80,18 +80,18 @@
    "GPW": "2026-12-22",
    "USA": "2026-12-22"
   },
-  "nieaktualne": 739,
+  "nieaktualne": 505,
   "przyklady": [
-   "11B (2026-12-21)",
-   "1AT (2026-12-21)",
    "A (2026-12-21)",
    "AAPL (2026-12-21)",
    "ABBV (2026-12-21)",
-   "ABE (2026-12-21)",
-   "ABI.BR (2026-12-21)",
    "ABNB (2026-12-21)",
-   "ABS (2026-12-21)",
-   "ABT (2026-12-21)"
+   "ABT (2026-12-21)",
+   "ACGL (2026-12-21)",
+   "ACN (2026-12-21)",
+   "ADBE (2026-12-21)",
+   "ADI (2026-12-21)",
+   "ADM (2026-12-21)"
   ]
  },
  "tapniecie_rynku": {
@@ -133,35 +133,35 @@
  "radar": {
   "GPW": [
    {
-    "ticker": "ALR",
-    "kurs": 124.4,
-    "zmiana_1s": 0.0134,
-    "zmiana_20s": -0.1346,
-    "ponad_rynek_1s": 0.0119,
-    "ponad_rynek_20s": -0.1414,
-    "bliskosc": 0.707,
-    "okno": "20s",
+    "ticker": "ASB",
+    "kurs": 154.1,
+    "zmiana_1s": -0.0632,
+    "zmiana_20s": 0.028,
+    "ponad_rynek_1s": -0.0647,
+    "ponad_rynek_20s": 0.0212,
+    "bliskosc": 0.647,
+    "okno": "1s",
     "bez_indeksu": false
    },
    {
     "ticker": "MBK",
-    "kurs": 1460.0,
-    "zmiana_1s": 0.047,
-    "zmiana_20s": -0.1234,
-    "ponad_rynek_1s": 0.0455,
-    "ponad_rynek_20s": -0.1302,
-    "bliskosc": 0.651,
+    "kurs": 1450.0,
+    "zmiana_1s": -0.0068,
+    "zmiana_20s": -0.1024,
+    "ponad_rynek_1s": -0.0083,
+    "ponad_rynek_20s": -0.1092,
+    "bliskosc": 0.546,
     "okno": "20s",
     "bez_indeksu": false
    },
    {
-    "ticker": "PEO",
-    "kurs": 232.0,
-    "zmiana_1s": 0.0009,
-    "zmiana_20s": -0.106,
-    "ponad_rynek_1s": -0.0006,
-    "ponad_rynek_20s": -0.1128,
-    "bliskosc": 0.564,
+    "ticker": "ALR",
+    "kurs": 123.95,
+    "zmiana_1s": -0.0036,
+    "zmiana_20s": -0.0966,
+    "ponad_rynek_1s": -0.0051,
+    "ponad_rynek_20s": -0.1034,
+    "bliskosc": 0.517,
     "okno": "20s",
     "bez_indeksu": false
    }
@@ -169,34 +169,34 @@
   "EU": [
    {
     "ticker": "KER.PA",
-    "kurs": 154.4,
-    "zmiana_1s": 0.0296,
-    "zmiana_20s": -0.1346,
-    "ponad_rynek_1s": 0.0231,
-    "ponad_rynek_20s": -0.1487,
-    "bliskosc": 0.743,
+    "kurs": 150.3,
+    "zmiana_1s": -0.0266,
+    "zmiana_20s": -0.1652,
+    "ponad_rynek_1s": -0.0331,
+    "ponad_rynek_20s": -0.1793,
+    "bliskosc": 0.897,
     "okno": "20s",
     "bez_indeksu": false
    },
    {
-    "ticker": "CBK.DE",
-    "kurs": 32.13,
-    "zmiana_1s": 0.0072,
-    "zmiana_20s": -0.1243,
-    "ponad_rynek_1s": 0.0007,
-    "ponad_rynek_20s": -0.1384,
-    "bliskosc": 0.692,
+    "ticker": "EL.PA",
+    "kurs": 157.7,
+    "zmiana_1s": 0.0093,
+    "zmiana_20s": -0.0996,
+    "ponad_rynek_1s": 0.0028,
+    "ponad_rynek_20s": -0.1137,
+    "bliskosc": 0.568,
     "okno": "20s",
     "bez_indeksu": false
    },
    {
-    "ticker": "STLAP.PA",
-    "kurs": 2.8325,
-    "zmiana_1s": 0.054,
-    "zmiana_20s": -0.1199,
-    "ponad_rynek_1s": 0.0475,
-    "ponad_rynek_20s": -0.134,
-    "bliskosc": 0.67,
+    "ticker": "ZAL.DE",
+    "kurs": 26.53,
+    "zmiana_1s": 0.0204,
+    "zmiana_20s": -0.0874,
+    "ponad_rynek_1s": 0.0139,
+    "ponad_rynek_20s": -0.1015,
+    "bliskosc": 0.507,
     "okno": "20s",
     "bez_indeksu": false
    }
@@ -204,7 +204,7 @@
  },
  "cien_plynnosci": [],
  "zamrozone": [
-  "PZU (GPW, kurs 73.68 od 48 sesji)"
+  "PZU (GPW, kurs 73.68 od 49 sesji)"
  ],
  "wezwania": [],
  "statystyki": {
@@ -287,8 +287,8 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.7905,
     "oplacalny": true,
-    "sztuk": 0.2566,
-    "wartosc_pln": 49.99,
+    "sztuk": 0.257,
+    "wartosc_pln": 49.98,
     "strata_przy_wyjsciu_pln": 8.46,
     "uwaga": ""
    },
@@ -351,8 +351,8 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.8173,
     "oplacalny": true,
-    "sztuk": 0.1225,
-    "wartosc_pln": 50.0,
+    "sztuk": 0.1227,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 8.42,
     "uwaga": ""
    },
@@ -798,8 +798,8 @@
   }
  ],
  "bledy": [
-  "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 48 sesji)",
-  "NIEAKTUALNE KURSY: 739 walorów bez sesji {'EU': '2026-12-22', 'GPW': '2026-12-22', 'USA': '2026-12-22'} (np. 11B (2026-12-21), 1AT (2026-12-21), A (2026-12-21)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe"
+  "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 49 sesji)",
+  "NIEAKTUALNE KURSY: 505 walorów bez sesji {'EU': '2026-12-22', 'GPW': '2026-12-22', 'USA': '2026-12-22'} (np. A (2026-12-21), AAPL (2026-12-21), ABBV (2026-12-21)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe"
  ],
  "liczba_bledow": 2
 }
