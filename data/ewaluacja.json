@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-23T11:54:42+00:00",
+ "wygenerowano": "2026-12-24T02:56:20+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -10,16 +10,16 @@
  "okno_glowne": 20,
  "kwota_na_sygnal_pln": 50.0,
  "podsumowanie": {
-  "sygnalow": 12,
+  "sygnalow": 13,
   "ocenionych_20": 0,
   "wystarczajaco": false,
   "min_sygnalow": 30,
   "wg_poziomu": {
    "kup": {
     "5": {
-     "ocenionych": 0,
-     "srednia_przewaga": null,
-     "dodatnich": 0
+     "ocenionych": 2,
+     "srednia_przewaga": -0.014124,
+     "dodatnich": 1
     },
     "20": {
      "ocenionych": 0,
@@ -34,9 +34,9 @@
    },
    "obserwuj": {
     "5": {
-     "ocenionych": 1,
-     "srednia_przewaga": -0.057266,
-     "dodatnich": 0
+     "ocenionych": 6,
+     "srednia_przewaga": -0.032035,
+     "dodatnich": 2
     },
     "20": {
      "ocenionych": 0,
@@ -97,7 +97,7 @@
     "srednia_przewaga": null
    },
    "v2": {
-    "sygnalow": 2,
+    "sygnalow": 3,
     "ocenionych": 0,
     "srednia_przewaga": null
    }
@@ -105,15 +105,15 @@
   "warianty": {
    "nowa": {
     "opis": "Nowa reguła",
-    "zamknietych": 3,
+    "zamknietych": 4,
     "w_toku": 5,
     "bez_wejscia": 0,
-    "srednia_przewaga": -0.047846,
-    "mediana_przewagi": 0.006936,
-    "lepszych_od_spy": 2,
-    "sredni_zwrot": -0.014734,
+    "srednia_przewaga": -0.029977,
+    "mediana_przewagi": 0.011656,
+    "lepszych_od_spy": 3,
+    "sredni_zwrot": 0.008414,
     "wyjscia": {
-     "cel": 2,
+     "cel": 3,
      "stop": 1,
      "czas": 0,
      "wiadomosc": 0
@@ -122,10 +122,10 @@
    "stara": {
     "opis": "Stara reguła",
     "zamknietych": 2,
-    "w_toku": 6,
+    "w_toku": 7,
     "bez_wejscia": 0,
-    "srednia_przewaga": -0.096866,
-    "mediana_przewagi": -0.096866,
+    "srednia_przewaga": -0.093239,
+    "mediana_przewagi": -0.093239,
     "lepszych_od_spy": 0,
     "sredni_zwrot": -0.079866,
     "wyjscia": {
@@ -138,7 +138,7 @@
    "potwierdzenie": {
     "opis": "Wejście po potwierdzeniu",
     "zamknietych": 0,
-    "w_toku": 8,
+    "w_toku": 9,
     "bez_wejscia": 0,
     "srednia_przewaga": null,
     "mediana_przewagi": null,
@@ -168,7 +168,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 175.15,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": 0.001484,
+     "zwrot_spy": 0.053187,
+     "przewaga": -0.051702
+    },
     "20": null,
     "60": null
    },
@@ -229,6 +234,20 @@
      "h": 186.99,
      "l": 181.38,
      "c": 181.63
+    },
+    {
+     "d": "2026-12-22",
+     "o": 181.16,
+     "h": 182.94,
+     "l": 174.97,
+     "c": 175.41
+    },
+    {
+     "d": "2026-12-23",
+     "o": 177.19,
+     "h": 179.55,
+     "l": 175.01,
+     "c": 177.42
     }
    ]
   },
@@ -246,7 +265,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 46.39,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": 0.060789,
+     "zwrot_spy": 0.053187,
+     "przewaga": 0.007602
+    },
     "20": null,
     "60": null
    },
@@ -260,7 +284,13 @@
      "cena_wejscia": 46.39,
      "cel": 50.0018,
      "stop": 39.1663,
-     "wyjscie": "w_toku"
+     "wyjscie": "cel",
+     "sesji": 6,
+     "data_wyjscia": "2026-12-23",
+     "cena_wyjscia": 50.0018,
+     "zwrot": 0.077858,
+     "zwrot_spy": 0.061483,
+     "przewaga": 0.016376
     },
     "stara": {
      "data_wejscia": "2026-12-16",
@@ -305,6 +335,20 @@
      "h": 49.66,
      "l": 48.61,
      "c": 48.72
+    },
+    {
+     "d": "2026-12-22",
+     "o": 49.22,
+     "h": 49.49,
+     "l": 48.61,
+     "c": 49.21
+    },
+    {
+     "d": "2026-12-23",
+     "o": 49.3,
+     "h": 50.8,
+     "l": 48.96,
+     "c": 50.58
     }
    ]
   },
@@ -322,7 +366,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 158.85,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": -0.026188,
+     "zwrot_spy": 0.053187,
+     "przewaga": -0.079375
+    },
     "20": null,
     "60": null
    },
@@ -377,6 +426,20 @@
      "h": 160.8,
      "l": 155.0,
      "c": 155.35
+    },
+    {
+     "d": "2026-12-22",
+     "o": 155.47,
+     "h": 156.44,
+     "l": 152.72,
+     "c": 154.69
+    },
+    {
+     "d": "2026-12-23",
+     "o": 154.8,
+     "h": 155.23,
+     "l": 153.1,
+     "c": 153.8
     }
    ]
   },
@@ -394,7 +457,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 46.52,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": 0.016552,
+     "zwrot_spy": 0.053187,
+     "przewaga": -0.036635
+    },
     "20": null,
     "60": null
    },
@@ -418,6 +486,10 @@
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
+     "data_wejscia": "2026-12-22",
+     "cena_wejscia": 47.29,
+     "cel": 50.0329,
+     "stop": 40.1965,
      "wyjscie": "w_toku"
     }
    },
@@ -449,6 +521,20 @@
      "h": 47.42,
      "l": 46.47,
      "c": 47.3
+    },
+    {
+     "d": "2026-12-22",
+     "o": 47.29,
+     "h": 47.78,
+     "l": 47.17,
+     "c": 47.29
+    },
+    {
+     "d": "2026-12-23",
+     "o": 46.97,
+     "h": 47.6,
+     "l": 46.57,
+     "c": 46.8
     }
    ]
   },
@@ -469,8 +555,8 @@
     "5": {
      "data": "2026-12-22",
      "zwrot": 0.0,
-     "zwrot_spy": 0.057266,
-     "przewaga": -0.057266
+     "zwrot_spy": 0.049803,
+     "przewaga": -0.049803
     },
     "20": null,
     "60": null
@@ -559,7 +645,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 85.87,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": 0.023175,
+     "zwrot_spy": 0.053187,
+     "przewaga": -0.030012
+    },
     "20": null,
     "60": null
    },
@@ -582,7 +673,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 312.28,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": 0.054951,
+     "zwrot_spy": 0.053187,
+     "przewaga": 0.001764
+    },
     "20": null,
     "60": null
    },
@@ -605,7 +701,12 @@
    "data_wejscia": "2026-12-16",
    "cena_wejscia": 68.7,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-22",
+     "zwrot": 0.070888,
+     "zwrot_spy": 0.053187,
+     "przewaga": 0.017701
+    },
     "20": null,
     "60": null
    },
@@ -650,8 +751,8 @@
      "data_wyjscia": "2026-12-22",
      "cena_wyjscia": 7.4287,
      "zwrot": -0.15583,
-     "zwrot_spy": 0.027857,
-     "przewaga": -0.183687
+     "zwrot_spy": 0.020602,
+     "przewaga": -0.176431
     },
     "stara": {
      "data_wejscia": "2026-12-17",
@@ -663,8 +764,8 @@
      "data_wyjscia": "2026-12-22",
      "cena_wyjscia": 7.3944,
      "zwrot": -0.159733,
-     "zwrot_spy": 0.027857,
-     "przewaga": -0.18759
+     "zwrot_spy": 0.020602,
+     "przewaga": -0.180335
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
@@ -789,6 +890,87 @@
     "C"
    ],
    "wersja_regul": "v2",
+   "status": "ocena",
+   "data_wejscia": "2026-12-22",
+   "cena_wejscia": 99.59,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": true,
+   "warianty": {
+    "nowa": {
+     "data_wejscia": "2026-12-22",
+     "cena_wejscia": 99.59,
+     "cel": 104.5637,
+     "stop": 84.6515,
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "data_wejscia": "2026-12-22",
+     "cena_wejscia": 99.59,
+     "cel": 107.3205,
+     "stop": 93.6436,
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": [
+    {
+     "d": "2026-12-22",
+     "o": 99.59,
+     "h": 102.11,
+     "l": 99.42,
+     "c": 101.13
+    },
+    {
+     "d": "2026-12-23",
+     "o": 100.42,
+     "h": 100.83,
+     "l": 98.29,
+     "c": 98.3
+    }
+   ]
+  },
+  {
+   "ticker": "MCHP",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-22",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "wersja_regul": "v2",
+   "status": "ocena",
+   "data_wejscia": "2026-12-22",
+   "cena_wejscia": 63.01,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "brak"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "KER.PA",
+   "rynek": "EU",
+   "waluta": "EUR",
+   "data": "2026-12-24",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "wersja_regul": "v2",
    "status": "czeka",
    "data_wejscia": null,
    "cena_wejscia": null,
@@ -813,29 +995,6 @@
     }
    },
    "sciezka": []
-  },
-  {
-   "ticker": "MCHP",
-   "rynek": "USA",
-   "waluta": "USD",
-   "data": "2026-12-22",
-   "poziom": "obserwuj",
-   "typy": [
-    "B"
-   ],
-   "wersja_regul": "v2",
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
-   "okna": {
-    "5": null,
-    "20": null,
-    "60": null
-   },
-   "widelki": {
-    "wynik": "w_toku"
-   },
-   "strefa_trafiona": null
   }
  ],
  "portfel_systemu": [
@@ -865,9 +1024,15 @@
   },
   {
    "data": "2026-12-22",
-   "wplacone": 500.0,
-   "system": 505.76,
-   "spy": 523.14
+   "wplacone": 600.0,
+   "system": 606.47,
+   "spy": 619.77
+  },
+  {
+   "data": "2026-12-23",
+   "wplacone": 600.0,
+   "system": 609.72,
+   "spy": 626.01
   }
  ],
  "decyzje": {
@@ -895,9 +1060,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": 0.064534,
-    "zwrot_spy": 0.043257,
-    "przewaga": 0.021276
+    "zwrot": 0.067282,
+    "zwrot_spy": 0.047479,
+    "przewaga": 0.019803
    },
    {
     "ticker": "ETN",
@@ -907,9 +1072,9 @@
     "cena": 327.0,
     "sztuk": 0.0387,
     "otwarta": true,
-    "zwrot": 0.030703,
-    "zwrot_spy": 0.037693,
-    "przewaga": -0.006989
+    "zwrot": 0.027187,
+    "zwrot_spy": 0.041892,
+    "przewaga": -0.014705
    },
    {
     "ticker": "BG",
@@ -919,9 +1084,9 @@
     "cena": 87.87,
     "sztuk": 0.1608,
     "otwarta": true,
-    "zwrot": -0.004211,
-    "zwrot_spy": 0.020238,
-    "przewaga": -0.024449
+    "zwrot": -0.005235,
+    "zwrot_spy": 0.024366,
+    "przewaga": -0.029601
    }
   ],
   "seria": [
@@ -954,6 +1119,18 @@
     "wplacone": 50.76,
     "ty": 54.558,
     "spy": 52.3531
+   },
+   {
+    "data": "2026-12-22",
+    "wplacone": 50.76,
+    "ty": 54.3547,
+    "spy": 52.2009
+   },
+   {
+    "data": "2026-12-23",
+    "wplacone": 50.76,
+    "ty": 54.532,
+    "spy": 52.5152
    }
   ]
  },

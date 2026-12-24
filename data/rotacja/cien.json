@@ -15,17 +15,17 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 96.83,
+     "kurs": 97.08,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1051772303.0,
+     "obrot_20s": 1029954908.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 5,
+      "wiek_sesji": 6,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (5/20 sesji)"
+      "powod": "sygnał C w oknie (6/20 sesji)"
      }
     },
     {
@@ -35,17 +35,17 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 337.04,
+     "kurs": 335.89,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 969220772.0,
+     "obrot_20s": 933525771.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 3,
+      "wiek_sesji": 4,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (3/126 sesji)"
+      "powod": "sygnał B w oknie (4/126 sesji)"
      }
     },
     {
@@ -55,18 +55,18 @@
      "typ": "C",
      "data_wejscia": "2026-12-21",
      "cena": 47.3,
-     "kurs": 47.3,
+     "kurs": 46.8,
      "sztuk": 0.2551,
      "sl": 39.82,
      "tp": 49.54,
      "wyjscie_czasowe": 20,
-     "obrot_20s": 333946108.0,
+     "obrot_20s": 312378510.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
+      "powod": "sygnał C w oknie (2/20 sesji)"
      }
     },
     {
@@ -76,18 +76,18 @@
      "typ": "C",
      "data_wejscia": "2026-12-21",
      "cena": 99.05,
-     "kurs": 99.05,
+     "kurs": 98.3,
      "sztuk": 0.1214,
      "sl": 83.43,
      "tp": 103.93,
      "wyjscie_czasowe": 20,
-     "obrot_20s": 596458334.0,
+     "obrot_20s": 579803522.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
+      "powod": "sygnał C w oknie (2/20 sesji)"
      }
     }
    ],
@@ -131,17 +131,17 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 96.83,
+     "kurs": 97.08,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1051772303.0,
+     "obrot_20s": 1029954908.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 5,
+      "wiek_sesji": 6,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (5/20 sesji)"
+      "powod": "sygnał C w oknie (6/20 sesji)"
      }
     },
     {
@@ -151,17 +151,17 @@
      "typ": "B",
      "data_wejscia": "2026-12-17",
      "cena": 315.15,
-     "kurs": 337.04,
+     "kurs": 335.89,
      "sztuk": 0.0387,
      "sl": 296.79,
      "tp": 352.14,
-     "obrot_20s": 969220772.0,
+     "obrot_20s": 933525771.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 3,
+      "wiek_sesji": 4,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (3/126 sesji)"
+      "powod": "sygnał B w oknie (4/126 sesji)"
      }
     },
     {
@@ -171,18 +171,18 @@
      "typ": "C",
      "data_wejscia": "2026-12-21",
      "cena": 47.3,
-     "kurs": 47.3,
+     "kurs": 46.8,
      "sztuk": 0.2551,
      "sl": 39.82,
      "tp": 49.54,
      "wyjscie_czasowe": 20,
-     "obrot_20s": 333946108.0,
+     "obrot_20s": 312378510.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
+      "powod": "sygnał C w oknie (2/20 sesji)"
      }
     },
     {
@@ -192,18 +192,18 @@
      "typ": "C",
      "data_wejscia": "2026-12-21",
      "cena": 99.05,
-     "kurs": 99.05,
+     "kurs": 98.3,
      "sztuk": 0.1214,
      "sl": 83.43,
      "tp": 103.93,
      "wyjscie_czasowe": 20,
-     "obrot_20s": 596458334.0,
+     "obrot_20s": 579803522.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 1,
+      "wiek_sesji": 2,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (1/20 sesji)"
+      "powod": "sygnał C w oknie (2/20 sesji)"
      }
     }
    ],
@@ -304,11 +304,26 @@
     "zdarzenia": [],
     "wartosc_pln": 209.66
    }
+  },
+  {
+   "sesja": "2026-12-23",
+   "z_rotacja": {
+    "zdarzenia": [
+     "bez rotacji: KER.PA: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 6/20, ETN 4/126, LYB 2/20, EBAY 2/20)"
+    ],
+    "wartosc_pln": 208.3
+   },
+   "bez_rotacji": {
+    "zdarzenia": [
+     "KER.PA: brak gotówki, czeka"
+    ],
+    "wartosc_pln": 208.3
+   }
   }
  ],
  "wartosc_startowa_pln": 194.92,
- "poprzednia_sesja": "2026-12-21",
- "ostatnia_sesja": "2026-12-22",
+ "poprzednia_sesja": "2026-12-22",
+ "ostatnia_sesja": "2026-12-23",
  "warianty_przed": {
   "z_rotacja": {
    "gotowka": {
@@ -327,13 +342,13 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1051645940.0,
+     "obrot_20s": 1051772303.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 4,
+      "wiek_sesji": 5,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (4/20 sesji)"
+      "powod": "sygnał C w oknie (5/20 sesji)"
      }
     },
     {
@@ -350,10 +365,10 @@
      "obrot_20s": 969220772.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 2,
+      "wiek_sesji": 3,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (2/126 sesji)"
+      "powod": "sygnał B w oknie (3/126 sesji)"
      }
     },
     {
@@ -371,10 +386,10 @@
      "obrot_20s": 333946108.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 0,
+      "wiek_sesji": 1,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (0/20 sesji)"
+      "powod": "sygnał C w oknie (1/20 sesji)"
      }
     },
     {
@@ -392,10 +407,10 @@
      "obrot_20s": 596458334.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 0,
+      "wiek_sesji": 1,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (0/20 sesji)"
+      "powod": "sygnał C w oknie (1/20 sesji)"
      }
     }
    ],
@@ -443,13 +458,13 @@
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1051645940.0,
+     "obrot_20s": 1051772303.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 4,
+      "wiek_sesji": 5,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (4/20 sesji)"
+      "powod": "sygnał C w oknie (5/20 sesji)"
      }
     },
     {
@@ -466,10 +481,10 @@
      "obrot_20s": 969220772.0,
      "stan": {
       "typ": "B",
-      "wiek_sesji": 2,
+      "wiek_sesji": 3,
       "okno_sesji": 126,
       "status": "w_oknie",
-      "powod": "sygnał B w oknie (2/126 sesji)"
+      "powod": "sygnał B w oknie (3/126 sesji)"
      }
     },
     {
@@ -487,10 +502,10 @@
      "obrot_20s": 333946108.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 0,
+      "wiek_sesji": 1,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (0/20 sesji)"
+      "powod": "sygnał C w oknie (1/20 sesji)"
      }
     },
     {
@@ -508,10 +523,10 @@
      "obrot_20s": 596458334.0,
      "stan": {
       "typ": "C",
-      "wiek_sesji": 0,
+      "wiek_sesji": 1,
       "okno_sesji": 20,
       "status": "w_oknie",
-      "powod": "sygnał C w oknie (0/20 sesji)"
+      "powod": "sygnał C w oknie (1/20 sesji)"
      }
     }
    ],
