@@ -1,7 +1,7 @@
 {
  "data": "2026-12-24",
  "wersja_regul": "v2",
- "wygenerowano": "2026-12-24T02:56:20+00:00",
+ "wygenerowano": "2026-12-24T12:00:33+00:00",
  "rynek": {
   "^VIX": {
    "data_notowania": "2026-12-23",
@@ -68,31 +68,20 @@
    "sesji_zamrozonych": 0
   }
  },
- "usdpln": 4.1431,
+ "usdpln": 4.1418,
  "kursy_walut": {
-  "USDPLN": 4.1431,
-  "EURPLN": 4.4282
+  "USDPLN": 4.1418,
+  "EURPLN": 4.428
  },
  "aktualnosc": {
-  "dane_aktualne": false,
+  "dane_aktualne": true,
   "oczekiwana_sesja": {
    "EU": "2026-12-23",
    "GPW": "2026-12-23",
    "USA": "2026-12-23"
   },
-  "nieaktualne": 308,
-  "przyklady": [
-   "11B (2026-12-22)",
-   "1AT (2026-12-22)",
-   "ABBV (2026-12-22)",
-   "ABE (2026-12-22)",
-   "ABI.BR (2026-12-22)",
-   "ABNB (2026-12-22)",
-   "ABS (2026-12-22)",
-   "AC.PA (2026-12-22)",
-   "ACA.PA (2026-12-22)",
-   "ACP (2026-12-22)"
-  ]
+  "nieaktualne": 0,
+  "przyklady": []
  },
  "tapniecie_rynku": {
   "aktywne": false,
@@ -126,70 +115,70 @@
  "radar": {
   "GPW": [
    {
-    "ticker": "ASB",
-    "kurs": 154.1,
-    "zmiana_1s": -0.0632,
-    "zmiana_20s": 0.028,
-    "ponad_rynek_1s": -0.0731,
-    "ponad_rynek_20s": -0.009,
-    "bliskosc": 0.731,
-    "okno": "1s",
-    "bez_indeksu": false
-   },
-   {
-    "ticker": "MBK",
-    "kurs": 1450.0,
-    "zmiana_1s": -0.0068,
-    "zmiana_20s": -0.1024,
-    "ponad_rynek_1s": -0.0167,
-    "ponad_rynek_20s": -0.1394,
-    "bliskosc": 0.697,
+    "ticker": "ALR",
+    "kurs": 124.0,
+    "zmiana_1s": 0.0004,
+    "zmiana_20s": -0.0801,
+    "ponad_rynek_1s": -0.0095,
+    "ponad_rynek_20s": -0.1171,
+    "bliskosc": 0.586,
     "okno": "20s",
     "bez_indeksu": false
    },
    {
-    "ticker": "ALR",
-    "kurs": 123.95,
-    "zmiana_1s": -0.0036,
-    "zmiana_20s": -0.0966,
-    "ponad_rynek_1s": -0.0135,
-    "ponad_rynek_20s": -0.1336,
-    "bliskosc": 0.668,
+    "ticker": "MBK",
+    "kurs": 1465.5,
+    "zmiana_1s": 0.0107,
+    "zmiana_20s": -0.0669,
+    "ponad_rynek_1s": 0.0008,
+    "ponad_rynek_20s": -0.1039,
+    "bliskosc": 0.519,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "DIA",
+    "kurs": 143.5,
+    "zmiana_1s": 0.0007,
+    "zmiana_20s": -0.0559,
+    "ponad_rynek_1s": -0.0092,
+    "ponad_rynek_20s": -0.0929,
+    "bliskosc": 0.464,
     "okno": "20s",
     "bez_indeksu": false
    }
   ],
   "EU": [
    {
-    "ticker": "EL.PA",
-    "kurs": 157.7,
-    "zmiana_1s": 0.0093,
-    "zmiana_20s": -0.0996,
-    "ponad_rynek_1s": -0.0018,
-    "ponad_rynek_20s": -0.1585,
-    "bliskosc": 0.792,
-    "okno": "20s",
-    "bez_indeksu": false
-   },
-   {
-    "ticker": "ZAL.DE",
-    "kurs": 26.53,
-    "zmiana_1s": 0.0204,
-    "zmiana_20s": -0.0874,
-    "ponad_rynek_1s": 0.0093,
-    "ponad_rynek_20s": -0.1463,
-    "bliskosc": 0.732,
-    "okno": "20s",
-    "bez_indeksu": false
-   },
-   {
     "ticker": "STLAP.PA",
-    "kurs": 2.851,
-    "zmiana_1s": 0.0065,
-    "zmiana_20s": -0.0862,
-    "ponad_rynek_1s": -0.0046,
-    "ponad_rynek_20s": -0.1451,
-    "bliskosc": 0.726,
+    "kurs": 2.934,
+    "zmiana_1s": 0.0291,
+    "zmiana_20s": -0.0936,
+    "ponad_rynek_1s": 0.018,
+    "ponad_rynek_20s": -0.1525,
+    "bliskosc": 0.762,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "EL.PA",
+    "kurs": 158.7,
+    "zmiana_1s": 0.0063,
+    "zmiana_20s": -0.0827,
+    "ponad_rynek_1s": -0.0048,
+    "ponad_rynek_20s": -0.1416,
+    "bliskosc": 0.708,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "BEI.DE",
+    "kurs": 76.26,
+    "zmiana_1s": 0.0021,
+    "zmiana_20s": -0.0752,
+    "ponad_rynek_1s": -0.009,
+    "ponad_rynek_20s": -0.1341,
+    "bliskosc": 0.67,
     "okno": "20s",
     "bez_indeksu": false
    }
@@ -197,7 +186,7 @@
  },
  "cien_plynnosci": [],
  "zamrozone": [
-  "PZU (GPW, kurs 73.68 od 49 sesji)"
+  "PZU (GPW, kurs 73.68 od 50 sesji)"
  ],
  "wezwania": [],
  "statystyki": {
@@ -234,55 +223,55 @@
    "rynek": "EU",
    "waluta": "EUR",
    "fakty": {
-    "data_notowania": "2026-12-22",
-    "kurs": 150.3,
-    "zmiana_1s": -0.0266,
-    "zmiana_5s": -0.0773,
-    "zmiana_20s": -0.1652,
-    "od_szczytu_52t": -0.5265,
+    "data_notowania": "2026-12-23",
+    "kurs": 150.0,
+    "zmiana_1s": -0.002,
+    "zmiana_5s": -0.0179,
+    "zmiana_20s": -0.1511,
+    "od_szczytu_52t": -0.5274,
     "szczyt_52t": 317.4,
-    "dolek_20s": 149.6,
-    "minimum_sesji": 150.3,
-    "maksimum_sesji": 156.3,
-    "atr14": 4.8914,
-    "atr20": 5.171,
-    "obrot_20s": 87688291.0,
+    "dolek_20s": 148.78,
+    "minimum_sesji": 148.78,
+    "maksimum_sesji": 151.14,
+    "atr14": 4.7071,
+    "atr20": 4.837,
+    "obrot_20s": 86295316.0,
     "sesji_zamrozonych": 0,
     "rynek_1s": 0.0111,
     "rynek_20s": 0.0589,
     "rodzaj_przeceny": "20s",
-    "spadek": -0.1652,
-    "spadek_ponad_rynek": -0.2241
+    "spadek": -0.1511,
+    "spadek_ponad_rynek": -0.21
    },
    "sygnaly": [
     "C"
    ],
    "powody": [
-    "spadek -16.5% w 20 sesjach, -22.4% ponad rynek (indeks +5.9%)"
+    "spadek -15.1% w 20 sesjach, -21.0% ponad rynek (indeks +5.9%)"
    ],
    "flagi": [],
    "insiderzy": [],
    "poziom": "kup",
    "widelki": {
-    "strefa_od": 147.85,
-    "strefa_do": 150.3,
-    "wyjscie_ze_strata": 126.72,
-    "cel": 156.83,
+    "strefa_od": 147.65,
+    "strefa_do": 150.0,
+    "wyjscie_ze_strata": 126.5,
+    "cel": 156.08,
     "waznosc_sesji": 5,
     "wyjscie_czasowe_sesji": 20,
     "horyzont_dni": 28
    },
    "pozycja": {
-    "zysk_brutto_proc": 0.052,
+    "zysk_brutto_proc": 0.0487,
     "koszty_proc": 0.001,
-    "zysk_netto_proc": 0.0413,
-    "zysk_netto_pln": 2.07,
+    "zysk_netto_proc": 0.0387,
+    "zysk_netto_pln": 1.93,
     "horyzont_dni": 28,
-    "zysk_netto_roczny_proc": 0.6954,
+    "zysk_netto_roczny_proc": 0.64,
     "oplacalny": true,
-    "sztuk": 0.0757,
-    "wartosc_pln": 49.97,
-    "strata_przy_wyjsciu_pln": 8.31,
+    "sztuk": 0.0758,
+    "wartosc_pln": 49.95,
+    "strata_przy_wyjsciu_pln": 8.28,
     "uwaga": ""
    },
    "zrodla": [],
@@ -528,19 +517,19 @@
    "transze": 1,
    "data_pierwszego_kupna": "2026-12-15",
    "fakty": {
-    "data_notowania": "2026-12-22",
-    "kurs": 97.08,
-    "zmiana_1s": 0.0026,
-    "zmiana_5s": 0.0751,
-    "zmiana_20s": -0.1076,
-    "od_szczytu_52t": -0.6206,
+    "data_notowania": "2026-12-23",
+    "kurs": 98.23,
+    "zmiana_1s": 0.0118,
+    "zmiana_5s": 0.1347,
+    "zmiana_20s": -0.0403,
+    "od_szczytu_52t": -0.6161,
     "szczyt_52t": 255.86,
     "dolek_20s": 84.7,
-    "minimum_sesji": 92.7,
-    "maksimum_sesji": 97.31,
-    "atr14": 6.9571,
-    "atr20": 6.934,
-    "obrot_20s": 1029954908.0,
+    "minimum_sesji": 95.19,
+    "maksimum_sesji": 98.44,
+    "atr14": 6.2843,
+    "atr20": 6.753,
+    "obrot_20s": 1020898022.0,
     "sesji_zamrozonych": 0,
     "rynek_1s": 0.0079,
     "rynek_20s": 0.0218
@@ -612,8 +601,7 @@
   }
  ],
  "bledy": [
-  "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 49 sesji)",
-  "NIEAKTUALNE KURSY: 308 walorów bez sesji {'EU': '2026-12-23', 'GPW': '2026-12-23', 'USA': '2026-12-23'} (np. 11B (2026-12-22), 1AT (2026-12-22), ABBV (2026-12-22)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe"
+  "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 50 sesji)"
  ],
- "liczba_bledow": 2
+ "liczba_bledow": 1
 }

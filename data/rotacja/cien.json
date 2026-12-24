@@ -15,11 +15,11 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 97.08,
+     "kurs": 98.23,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1029954908.0,
+     "obrot_20s": 1020898022.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 6,
@@ -131,11 +131,11 @@
      "typ": "C",
      "data_wejscia": "2026-12-15",
      "cena": 90.96,
-     "kurs": 97.08,
+     "kurs": 98.23,
      "sztuk": 0.1318,
      "sl": 83.4,
      "tp": 111.17,
-     "obrot_20s": 1029954908.0,
+     "obrot_20s": 1020898022.0,
      "stan": {
       "typ": "C",
       "wiek_sesji": 6,
@@ -311,13 +311,13 @@
     "zdarzenia": [
      "bez rotacji: KER.PA: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 6/20, ETN 4/126, LYB 2/20, EBAY 2/20)"
     ],
-    "wartosc_pln": 208.3
+    "wartosc_pln": 208.86
    },
    "bez_rotacji": {
     "zdarzenia": [
      "KER.PA: brak gotówki, czeka"
     ],
-    "wartosc_pln": 208.3
+    "wartosc_pln": 208.86
    }
   }
  ],

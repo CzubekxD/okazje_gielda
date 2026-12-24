@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-24T02:56:20+00:00",
+ "wygenerowano": "2026-12-24T12:00:34+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -34,9 +34,9 @@
    },
    "obserwuj": {
     "5": {
-     "ocenionych": 6,
-     "srednia_przewaga": -0.032035,
-     "dodatnich": 2
+     "ocenionych": 8,
+     "srednia_przewaga": -0.031967,
+     "dodatnich": 3
     },
     "20": {
      "ocenionych": 0,
@@ -85,10 +85,10 @@
    }
   },
   "widelki": {
-   "cel": 1,
+   "cel": 2,
    "wyjscie": 1,
    "nic": 0,
-   "w_toku": 10
+   "w_toku": 9
   },
   "wg_wersji": {
    "v1": {
@@ -121,15 +121,15 @@
    },
    "stara": {
     "opis": "Stara reguła",
-    "zamknietych": 2,
-    "w_toku": 7,
+    "zamknietych": 3,
+    "w_toku": 6,
     "bez_wejscia": 0,
-    "srednia_przewaga": -0.093239,
-    "mediana_przewagi": -0.093239,
-    "lepszych_od_spy": 0,
-    "sredni_zwrot": -0.079866,
+    "srednia_przewaga": -0.045652,
+    "mediana_przewagi": -0.006143,
+    "lepszych_od_spy": 1,
+    "sredni_zwrot": -0.025778,
     "wyjscia": {
-     "cel": 1,
+     "cel": 2,
      "stop": 1,
      "czas": 0,
      "wiadomosc": 0
@@ -628,6 +628,13 @@
      "h": 73.68,
      "l": 73.68,
      "c": 73.68
+    },
+    {
+     "d": "2026-12-23",
+     "o": 73.68,
+     "h": 73.68,
+     "l": 73.68,
+     "c": 73.68
     }
    ]
   },
@@ -729,7 +736,12 @@
    "data_wejscia": "2026-12-17",
    "cena_wejscia": 8.8,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-23",
+     "zwrot": -0.065909,
+     "zwrot_spy": 0.032879,
+     "przewaga": -0.098788
+    },
     "20": null,
     "60": null
    },
@@ -799,6 +811,13 @@
      "h": 7.66,
      "l": 7.28,
      "c": 7.34
+    },
+    {
+     "d": "2026-12-23",
+     "o": 7.36,
+     "h": 8.24,
+     "l": 7.36,
+     "c": 8.22
     }
    ]
   },
@@ -816,12 +835,20 @@
    "data_wejscia": "2026-12-17",
    "cena_wejscia": 1086.0,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-23",
+     "zwrot": 0.06814,
+     "zwrot_spy": 0.032879,
+     "przewaga": 0.035261
+    },
     "20": null,
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "cel",
+    "data": "2026-12-23",
+    "sesji": 5,
+    "cena": 1175.49
    },
    "strefa_trafiona": true,
    "warianty": {
@@ -843,7 +870,13 @@
      "cena_wejscia": 1086.0,
      "cel": 1175.4859,
      "stop": 1019.9286,
-     "wyjscie": "w_toku"
+     "wyjscie": "cel",
+     "sesji": 5,
+     "data_wyjscia": "2026-12-23",
+     "cena_wyjscia": 1175.4859,
+     "zwrot": 0.0824,
+     "zwrot_spy": 0.032879,
+     "przewaga": 0.049521
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
@@ -877,6 +910,13 @@
      "h": 1154.0,
      "l": 1122.0,
      "c": 1136.0
+    },
+    {
+     "d": "2026-12-23",
+     "o": 1152.0,
+     "h": 1179.0,
+     "l": 1146.0,
+     "c": 1160.0
     }
    ]
   },
@@ -1031,7 +1071,7 @@
   {
    "data": "2026-12-23",
    "wplacone": 600.0,
-   "system": 609.72,
+   "system": 611.54,
    "spy": 626.01
   }
  ],
@@ -1060,9 +1100,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": 0.067282,
+    "zwrot": 0.079925,
     "zwrot_spy": 0.047479,
-    "przewaga": 0.019803
+    "przewaga": 0.032446
    },
    {
     "ticker": "ETN",
@@ -1129,7 +1169,7 @@
    {
     "data": "2026-12-23",
     "wplacone": 50.76,
-    "ty": 54.532,
+    "ty": 54.6835,
     "spy": 52.5152
    }
   ]
