@@ -15,12 +15,25 @@ from .wskazniki import podsumuj
 
 log = logging.getLogger(__name__)
 WIKI_SP500 = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+WIKI_SP400 = "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies"
+
+
+def _sklad_z_wikipedii(url: str, minimum: int) -> list[str]:
+    html = requests.get(url, headers={"User-Agent": "Mozilla/5.0 okazje-gieldowe"}, timeout=30).text
+    tabela = next(t for t in pd.read_html(io.StringIO(html)) if "Symbol" in t.columns)
+    sklad = [s.replace(".", "-") for s in tabela["Symbol"].astype(str)]
+    if len(sklad) < minimum:  # zmieniony układ strony: lepiej błąd w raporcie niż po cichu mniej spółek
+        raise ValueError(f"tylko {len(sklad)} spółek w tabeli {url}")
+    return sklad
 
 
 def sklad_sp500() -> list[str]:
-    html = requests.get(WIKI_SP500, headers={"User-Agent": "Mozilla/5.0 okazje-gieldowe"}, timeout=30).text
-    tabela = pd.read_html(io.StringIO(html))[0]
-    return [s.replace(".", "-") for s in tabela["Symbol"].astype(str)]
+    return _sklad_z_wikipedii(WIKI_SP500, 450)
+
+
+def sklad_sp400() -> list[str]:
+    """S&P MidCap 400: średnie spółki z USA."""
+    return _sklad_z_wikipedii(WIKI_SP400, 350)
 
 
 # Waluta notowań na rynku. "EU" = giełdy strefy euro (tickery z sufiksem Yahoo, np. SAP.DE).

@@ -30,6 +30,11 @@ def zbuduj_uniwersum(cfg: dict, bledy: list[str]) -> list[tuple[str, str]]:
             usa = ceny.sklad_sp500()
         except Exception as e:  # noqa: BLE001
             bledy.append(f"skład S&P 500: {e}")
+    if u.get("usa_srednie") == "sp400":
+        try:
+            usa += ceny.sklad_sp400()
+        except Exception as e:  # noqa: BLE001
+            bledy.append(f"skład S&P MidCap 400: {e}")
     usa += [t.upper() for t in u.get("usa_dodatkowe") or []]
     lista = [(t, "USA") for t in dict.fromkeys(usa)]
     lista += [(str(t).upper(), "GPW") for t in dict.fromkeys(u.get("gpw") or [])]

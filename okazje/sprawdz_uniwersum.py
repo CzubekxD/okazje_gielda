@@ -15,7 +15,7 @@ from .sygnaly import plynny
 def main() -> int:
     logging.basicConfig(level=logging.WARNING)
     cfg = konfig.wczytaj(KATALOG)
-    cfg["uniwersum"] = {**cfg["uniwersum"], "usa": None, "usa_dodatkowe": []}
+    cfg["uniwersum"] = {**cfg["uniwersum"], "usa": None, "usa_srednie": None, "usa_dodatkowe": []}
     cfg["lista_obserwacyjna"] = []
     lista = zbuduj_uniwersum(cfg, [])
     podsum, bledy = ceny.pobierz(lista)
