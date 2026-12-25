@@ -37,6 +37,7 @@ OKNO_GLOWNE = 20
 PRZERWA = 20             # tyle raportów bez waloru, żeby jego powrót był nowym sygnałem
 MIN_SYGNALOW = 30        # przed tym progiem liczby to szum, nie werdykt
 OD_PROBY_PLYNNOSCI = "2026-12-21"  # próba A/B progu płynności GPW (1 mln zł vs 300 tys.–1 mln zł)
+OD_PROBY_SREDNICH = "2026-12-26"   # próba na żywo: S&P MidCap 400 w cieniu vs S&P 500
 KWOTA_PLN = 50.0         # hipotetyczna kwota na każdy sygnał w portfelu systemu
 WIDELKI_SESJI = 60
 
@@ -213,9 +214,9 @@ def podsumuj(wyniki: list[dict], min_sygnalow: int = MIN_SYGNALOW) -> dict:
             "warianty": podsumuj_warianty(wyniki)}
 
 
-def sygnaly_cienia(raporty: list[dict], od: str = OD_PROBY_PLYNNOSCI) -> list[dict]:
-    """Sygnały z próby progu płynności (pole cien_plynnosci raportów dziennych)."""
-    return sygnaly_z_raportow([{**r, "kandydaci": r.get("cien_plynnosci") or []} for r in raporty], od)
+def sygnaly_cienia(raporty: list[dict], od: str = OD_PROBY_PLYNNOSCI, pole: str = "cien_plynnosci") -> list[dict]:
+    """Sygnały z próby w cieniu (pole cien_plynnosci albo cien_srednich raportów dziennych)."""
+    return sygnaly_z_raportow([{**r, "kandydaci": r.get(pole) or []} for r in raporty], od)
 
 
 def _grupa_plynnosci(wyniki: list[dict]) -> dict:
@@ -245,6 +246,13 @@ def proba_plynnosci(wyniki_glowne: list[dict], wyniki_cienia: list[dict], od: st
     a = [w for w in wyniki_glowne if w["rynek"] == "GPW" and w["data"] >= od and "C" in (w.get("typy") or [])]
     return {"od": od, "A_prog_1mln": _grupa_plynnosci(a), "B_300tys_1mln": _grupa_plynnosci(wyniki_cienia),
             "uwaga": "zwroty przed kosztami; szacowany spread A ok. 0,8%, B ok. 2%"}
+
+
+def proba_srednich(wyniki_glowne: list[dict], wyniki_cienia: list[dict], od: str = OD_PROBY_SREDNICH) -> dict:
+    """A = przeceny z USA w raporcie (S&P 500), B = przeceny średnich spółek z USA (w cieniu)."""
+    a = [w for w in wyniki_glowne if w["rynek"] == "USA" and w["data"] >= od and "C" in (w.get("typy") or [])]
+    return {"od": od, "A_sp500": _grupa_plynnosci(a), "B_sp400": _grupa_plynnosci(wyniki_cienia),
+            "uwaga": "zwroty przed kosztami; w próbie na historii (data/proba/rynki.json) S&P 400 było słabsze"}
 
 
 # --- portfel systemu: KWOTA_PLN na każdy sygnał ------------------------------------------------------
@@ -426,9 +434,10 @@ def main(teraz: datetime | None = None) -> dict:
     transze = _transze(wiersze)
 
     cien = sygnaly_cienia(raporty)
-    walory = ({(s["ticker"], s["rynek"]) for s in sygnaly + cien}
+    cien_srednich = sygnaly_cienia(raporty, OD_PROBY_SREDNICH, "cien_srednich")
+    walory = ({(s["ticker"], s["rynek"]) for s in sygnaly + cien + cien_srednich}
               | {(t["ticker"], t["rynek"]) for t in transze})
-    daty = [s["data_notowania"] for s in sygnaly + cien] + [t["data"] for t in transze] or [OD]
+    daty = [s["data_notowania"] for s in sygnaly + cien + cien_srednich] + [t["data"] for t in transze] or [OD]
     start = (date.fromisoformat(min(daty)[:10]) - timedelta(days=10)).isoformat()
     koniec = (teraz + timedelta(days=1)).date().isoformat()
 
@@ -471,8 +480,9 @@ def main(teraz: datetime | None = None) -> dict:
                                       wyniki_spolek[klucz])
         w["sciezka"] = sciezka(cena, s["data_notowania"])
     wyniki = [w for _, w in pary]
-    wyniki_cienia = [oce_sygnal(s, ceny.get((s["ticker"], s["rynek"])),
-                                benchmark_w_walucie(spy, kursy.get(s["waluta"]))) for s in cien]
+    wyniki_cienia, wyniki_srednich = (
+        [oce_sygnal(s, ceny.get((s["ticker"], s["rynek"])), benchmark_w_walucie(spy, kursy.get(s["waluta"])))
+         for s in lista] for lista in (cien, cien_srednich))
     wplaty = sorted(r.get("data", "") for r in wiersze if (r.get("akcja") or "").strip().lower() in ("wplata", "wpłata"))
     braki = sorted({w["ticker"] for w in wyniki if w["status"] == "brak_notowan"})
     if braki:
@@ -489,6 +499,7 @@ def main(teraz: datetime | None = None) -> dict:
         "tapniecia": ocen_tapniecia(tapniecia_z_raportow([r for r in raporty if r.get("data", "") >= OD]),
                                     spy, wplaty),
         "proba_plynnosci": proba_plynnosci(wyniki, wyniki_cienia),
+        "proba_srednich": proba_srednich(wyniki, wyniki_srednich),
         "bledy": bledy,
     })
     (KATALOG / "data" / "ewaluacja.json").write_text(json.dumps(wynik, ensure_ascii=False, indent=1),

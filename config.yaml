@@ -43,6 +43,7 @@ progi:
 uniwersum:
   usa: sp500
   usa_srednie: sp400           # S&P MidCap 400 (średnie spółki); puste = bez nich
+  usa_srednie_tryb: cien       # cien = liczone poza raportem (latest.json -> cien_srednich); raport = zwykli kandydaci
   usa_dodatkowe: []            # np. [KLAR, UPBD]
   # GPW: WIG20 + mWIG40 + sWIG80 (skład z 12.2026; tickery bez .WA). Na GPW XTB ma całe akcje,
   # więc drogie walory dostają uwagę „1 akcja kosztuje więcej niż kwota na pomysł”.

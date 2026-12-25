@@ -46,6 +46,19 @@ def zbuduj_uniwersum(cfg: dict, bledy: list[str]) -> list[tuple[str, str]]:
     return lista
 
 
+def srednie_w_cieniu(cfg: dict, uniwersum: list[tuple[str, str]]) -> set[tuple[str, str]]:
+    """Średnie spółki z USA (S&P MidCap 400) liczone w cieniu: poza raportem, tylko do porównania z S&P 500.
+
+    Puste, gdy usa_srednie_tryb to „raport”. Spółki z S&P 500, usa_dodatkowe i listy obserwacyjnej
+    zostają zwykłymi kandydatami.
+    """
+    u = cfg["uniwersum"]
+    if u.get("usa_srednie") != "sp400" or u.get("usa_srednie_tryb", "cien") != "cien":
+        return set()
+    zwykle = zbuduj_uniwersum({**cfg, "uniwersum": {**u, "usa_srednie": None}}, [])
+    return set(uniwersum) - set(zwykle)
+
+
 def _ticker_rynek(wiersz: dict) -> tuple[str, str]:
     """(ticker, rynek) wiersza dziennika; bez kolumny rynek zgaduje po sufiksie (.WA, .DE, ...)."""
     t, r = ceny.rynek_z_symbolu(wiersz["ticker"])
@@ -59,7 +72,8 @@ def main(dzis: date | None = None) -> dict:
     progi, bledy = cfg["progi"], []
 
     uniwersum = zbuduj_uniwersum(cfg, bledy)
-    log.info("Uniwersum: %d walorów", len(uniwersum))
+    srednie_cien = srednie_w_cieniu(cfg, uniwersum)
+    log.info("Uniwersum: %d walorów (w tym %d średnich z USA w cieniu)", len(uniwersum), len(srednie_cien))
     podsum, b = ceny.pobierz(uniwersum)
     bledy += b
     kursy = {"PLN": 1.0}
@@ -113,12 +127,14 @@ def main(dzis: date | None = None) -> dict:
             for (t, r), k in kandydaci.items():
                 if r != "USA" or t not in mapa:
                     continue
+                if (t, r) in srednie_cien and "C" not in k.sygnaly:
+                    continue  # w cieniu potrzebna tylko bramka 8-K dla przecen
                 try:
                     a = ed.analizuj(mapa[t], dzis, progi["insider_okno_dni"], progi["flagi_okno_dni"])
                 except Exception as e:  # noqa: BLE001
                     bledy.append(f"EDGAR {t}: {e}")
                     continue
-                if plynny(k.fakty, k.waluta, progi):
+                if plynny(k.fakty, k.waluta, progi) and (t, r) not in srednie_cien:
                     sygnal_insiderzy(k, a["zakupy"], progi)
                 k.flagi += [f"{x['flaga']}, {x['data']}" for x in a["flagi"]]
                 wiadomosci_8k[(t, r)] = a.get("wiadomosci_8k", [])
@@ -144,24 +160,25 @@ def main(dzis: date | None = None) -> dict:
         dane_kontekstu[klucz] = d
         powod = bramka_wiadomosci(k, d["wyniki_przeszle"], wiadomosci_8k.get(klucz, []))
         powod = powod or flagi_nozy(k, d["finanse"], progi)
-        if powod and not plynny(k.fakty, k.waluta, progi):
-            continue  # próba progu płynności: odrzucone w cieniu nie idą do raportu
+        if powod and (klucz in srednie_cien or not plynny(k.fakty, k.waluta, progi)):
+            continue  # odrzucone w cieniu (próba płynności, średnie z USA) nie idą do raportu
         if powod:
             odrzucone.append({"ticker": k.ticker, "rynek": k.rynek, "powod": powod,
                               "zmiana_1s": k.fakty["zmiana_1s"], "zmiana_20s": k.fakty["zmiana_20s"]})
 
-    wybrani, cien_plynnosci = [], []
+    wybrani, cien_plynnosci, cien_srednich = [], [], []
     for k in kandydaci.values():
         if not k.sygnaly:
             continue
-        if "C" in k.sygnaly and w_cieniu_plynnosci(k.fakty, k.rynek, progi):
-            # próba A/B progu płynności: liczone jak kandydat, ale poza raportem
+        srednia = (k.ticker, k.rynek) in srednie_cien
+        if "C" in k.sygnaly and (srednia or w_cieniu_plynnosci(k.fakty, k.rynek, progi)):
+            # próby w cieniu (próg płynności GPW, średnie z USA): liczone jak kandydat, ale poza raportem
             ustal_poziom(k, progi)
             policz_widelki(k)
             wielkosc_pozycji(k, cfg["kapital"], kursy[k.waluta])
             if k.poziom == "kup" and k.pozycja and not k.pozycja["oplacalny"]:
                 k.poziom = "obserwuj"
-            cien_plynnosci.append(k)
+            (cien_srednich if srednia else cien_plynnosci).append(k)
             continue
         if not plynny(k.fakty, k.waluta, progi) and "D" not in k.sygnaly:
             continue
@@ -230,6 +247,7 @@ def main(dzis: date | None = None) -> dict:
         "odrzucone_przeceny": odrzucone,
         "radar": radar(kandydaci.values(), progi),
         "cien_plynnosci": [asdict(k) for k in cien_plynnosci],
+        "cien_srednich": [asdict(k) for k in cien_srednich],
         "zamrozone": zamrozone,
         "wezwania": oceny_wezwan,
         "statystyki": {"uniwersum": len(uniwersum), "z_notowaniami": len(podsum),

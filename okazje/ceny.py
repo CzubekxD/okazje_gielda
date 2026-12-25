@@ -5,6 +5,7 @@ import io
 import logging
 import time
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 
 import pandas as pd
 import requests
@@ -18,22 +19,23 @@ WIKI_SP500 = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 WIKI_SP400 = "https://en.wikipedia.org/wiki/List_of_S%26P_400_companies"
 
 
-def _sklad_z_wikipedii(url: str, minimum: int) -> list[str]:
+@lru_cache  # skład pobrany raz jest ten sam w całym przebiegu (run dzieli po nim spółki na raport i cień)
+def _sklad_z_wikipedii(url: str, minimum: int) -> tuple[str, ...]:
     html = requests.get(url, headers={"User-Agent": "Mozilla/5.0 okazje-gieldowe"}, timeout=30).text
     tabela = next(t for t in pd.read_html(io.StringIO(html)) if "Symbol" in t.columns)
     sklad = [s.replace(".", "-") for s in tabela["Symbol"].astype(str)]
     if len(sklad) < minimum:  # zmieniony układ strony: lepiej błąd w raporcie niż po cichu mniej spółek
         raise ValueError(f"tylko {len(sklad)} spółek w tabeli {url}")
-    return sklad
+    return tuple(sklad)
 
 
 def sklad_sp500() -> list[str]:
-    return _sklad_z_wikipedii(WIKI_SP500, 450)
+    return list(_sklad_z_wikipedii(WIKI_SP500, 450))
 
 
 def sklad_sp400() -> list[str]:
     """S&P MidCap 400: średnie spółki z USA."""
-    return _sklad_z_wikipedii(WIKI_SP400, 350)
+    return list(_sklad_z_wikipedii(WIKI_SP400, 350))
 
 
 # Waluta notowań na rynku. "EU" = giełdy strefy euro (tickery z sufiksem Yahoo, np. SAP.DE).
