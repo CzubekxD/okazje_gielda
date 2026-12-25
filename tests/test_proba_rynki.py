@@ -57,3 +57,22 @@ def test_uniwersum_z_mid_cap(monkeypatch):
     monkeypatch.setattr(ceny, "sklad_sp400", awaria)
     bledy = []
     assert len(zbuduj_uniwersum(cfg, bledy)) == 2 and "MidCap" in bledy[0]
+
+
+def test_daty_wynikow_ponawia_po_pustej_odpowiedzi(monkeypatch):
+    import yfinance as yf
+    proby = {}
+
+    class Ticker:
+        def __init__(self, s):
+            self.s = s
+
+        def get_earnings_dates(self, limit):
+            proby[self.s] = proby.get(self.s, 0) + 1
+            if self.s == "NIE" or proby[self.s] < 2:
+                return None
+            return pd.DataFrame({"x": [1]}, index=pd.DatetimeIndex(["2025-02-03 16:00"], tz="America/New_York"))
+
+    monkeypatch.setattr(yf, "Ticker", Ticker)
+    assert pr._daty_wynikow(["AAA", "NIE"], przerwa=0, odpoczynek=0) == {"AAA": [pd.Timestamp("2025-02-03")], "NIE": []}
+    assert proby["NIE"] == 3  # kończy, gdy kolejne podejście nic nie dodało

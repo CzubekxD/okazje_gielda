@@ -15,7 +15,7 @@ jobs:
   proba:
     if: github.repository != 'CzubekxD/okazje_gielda_szablon'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

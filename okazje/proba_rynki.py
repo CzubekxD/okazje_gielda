@@ -16,7 +16,6 @@ from __future__ import annotations
 import json
 import logging
 import time
-from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -120,16 +119,33 @@ def _pobierz(symbole: list[str]) -> dict:
     return wynik
 
 
-def _daty_wynikow(symbol: str) -> list[pd.Timestamp]:
+def _daty_wynikow(symbole: list[str], podejscia: int = 6, przerwa: float = 0.5, odpoczynek: float = 90) -> dict:
+    """{symbol: daty wyników}. Po serii zapytań Yahoo oddaje pustą stronę bez błędu, więc brak dat
+    traktujemy jak chwilową odmowę: pytamy pojedynczo i wracamy do brakujących po przerwie."""
     import yfinance as yf
-    for proba_nr in range(3):
-        try:
-            df = yf.Ticker(symbol).get_earnings_dates(limit=60)
-            return [pd.Timestamp(str(x)[:10]) for x in df.index] if df is not None else []
-        except Exception as e:  # noqa: BLE001
-            log.info("daty wyników %s: %s", symbol, e)
-            time.sleep(3 * (proba_nr + 1))
-    return []
+    daty: dict[str, list[pd.Timestamp]] = {}
+    for podejscie in range(podejscia):
+        brak = [s for s in symbole if s not in daty]
+        seria = 0
+        for s in brak:
+            try:
+                df = yf.Ticker(s).get_earnings_dates(limit=60)
+            except Exception as e:  # noqa: BLE001
+                log.info("daty wyników %s: %s", s, e)
+                df = None
+            if df is not None and len(df):
+                daty[s], seria = [pd.Timestamp(str(x)[:10]) for x in df.index], 0
+            else:
+                seria += 1
+            time.sleep(przerwa)
+            if seria >= 8:  # odmowa, nie brak danych
+                time.sleep(odpoczynek)
+                seria = 0
+        log.info("Daty wyników, podejście %d: %d z %d", podejscie + 1, len(daty), len(symbole))
+        if len(daty) == len(symbole) or (podejscie and len(brak) - len([s for s in symbole if s not in daty]) == 0):
+            break
+        time.sleep(odpoczynek)
+    return {s: daty.get(s, []) for s in symbole}
 
 
 def main() -> dict:
@@ -147,8 +163,7 @@ def main() -> dict:
     s = pd.DataFrame(wiersze)
     tickery = sorted(s["ticker"].unique())
     log.info("Sygnałów %d, daty wyników dla %d walorów", len(s), len(tickery))
-    with ThreadPoolExecutor(4) as pula:
-        daty = dict(zip(tickery, pula.map(_daty_wynikow, tickery)))
+    daty = _daty_wynikow(tickery)
 
     def bramka(w) -> str:
         d = daty[w["ticker"]]
@@ -169,7 +184,8 @@ def main() -> dict:
         "wygenerowano": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "okres": {"od": str(spy.index[21].date()), "do": str(spy.index[-1].date()), "tygodni": round(tygodni, 1)},
         "walorow": {g: {"na_liscie": len(ts), "z_historia": sum(t in hist for t in ts)} for g, ts in grupy.items()},
-        "bez_dat_wynikow": sum(not v for v in daty.values()), "sprawdzonych_pod_wyniki": len(daty),
+        "daty_wynikow": {g: {"sprawdzonych": len(x), "bez_dat": sum(not daty[t] for t in x)}
+                         for g, x in s.groupby("grupa")["ticker"].unique().items()},
         "bramka": {k: g["bramka"].value_counts().to_dict() for k, g in s.groupby("segment")},
         "przed_bramka": {k: tabela(g, tygodni) for k, g in s.groupby("segment")},
         "po_bramce": {k: tabela(g, tygodni) for k, g in przyjete.groupby("segment")},
