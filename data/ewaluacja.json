@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-25T02:47:13+00:00",
+ "wygenerowano": "2026-12-25T11:51:58+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -1046,9 +1046,9 @@
     "C"
    ],
    "wersja_regul": "v2",
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-24",
+   "cena_wejscia": 149.08,
    "okna": {
     "5": null,
     "20": null,
@@ -1057,19 +1057,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-24",
+     "cena_wejscia": 149.08,
+     "cel": 156.3355,
+     "stop": 126.718,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-24",
+     "cena_wejscia": 149.08,
+     "cel": 163.3496,
+     "stop": 142.9394,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-24",
+     "o": 149.08,
+     "h": 151.14,
+     "l": 148.7,
+     "c": 151.14
+    }
+   ]
   },
   {
    "ticker": "NVR",
@@ -1146,9 +1162,9 @@
   },
   {
    "data": "2026-12-24",
-   "wplacone": 600.0,
-   "system": 614.3,
-   "spy": 629.94
+   "wplacone": 650.0,
+   "system": 664.99,
+   "spy": 680.18
   }
  ],
  "decyzje": {

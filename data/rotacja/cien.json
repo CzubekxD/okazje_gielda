@@ -326,13 +326,13 @@
     "zdarzenia": [
      "bez rotacji: NVR: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)"
     ],
-    "wartosc_pln": 210.27
+    "wartosc_pln": 210.18
    },
    "bez_rotacji": {
     "zdarzenia": [
      "NVR: brak gotówki, czeka"
     ],
-    "wartosc_pln": 210.27
+    "wartosc_pln": 210.18
    }
   }
  ],
