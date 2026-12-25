@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-25T22:19:02+00:00",
+ "wygenerowano": "2026-12-25T09:23:32+00:00",
  "okres": {
   "od": "2018-02-01",
   "do": "2026-12-24",
@@ -37,7 +37,7 @@
    "bez_dat": 0
   },
   "STOXX nowe": {
-   "sprawdzonych": 421,
+   "sprawdzonych": 420,
    "bez_dat": 2
   }
  },
@@ -64,7 +64,7 @@
   },
   "STOXX nowe inne waluty": {
    "przyjety": 412,
-   "nieznana": 366,
+   "nieznana": 365,
    "odrzucony": 187
   }
  },
@@ -110,13 +110,13 @@
    "stopow": 0.125
   },
   "STOXX nowe inne waluty": {
-   "sygnalow": 965,
+   "sygnalow": 964,
    "na_tydzien": 2.08,
-   "sredni_brutto": 0.0126,
-   "sredni_netto": -0.0026,
+   "sredni_brutto": 0.0122,
+   "sredni_netto": -0.0029,
    "mediana_netto": 0.0178,
-   "przewaga_netto_vs_spy": -0.0094,
-   "zyskownych": 0.645,
+   "przewaga_netto_vs_spy": -0.0095,
+   "zyskownych": 0.643,
    "stopow": 0.089
   }
  },
@@ -207,9 +207,9 @@
    "sygnalow": 161,
    "na_tydzien": 0.35,
    "sredni_brutto": -0.001,
-   "sredni_netto": -0.0052,
+   "sredni_netto": -0.0051,
    "mediana_netto": 0.0332,
-   "przewaga_netto_vs_spy": -0.0076,
+   "przewaga_netto_vs_spy": -0.0077,
    "zyskownych": 0.658,
    "stopow": 0.118
   },
