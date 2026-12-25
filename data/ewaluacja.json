@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-24T12:00:34+00:00",
+ "wygenerowano": "2026-12-25T02:47:13+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -10,7 +10,7 @@
  "okno_glowne": 20,
  "kwota_na_sygnal_pln": 50.0,
  "podsumowanie": {
-  "sygnalow": 13,
+  "sygnalow": 14,
   "ocenionych_20": 0,
   "wystarczajaco": false,
   "min_sygnalow": 30,
@@ -88,7 +88,7 @@
    "cel": 2,
    "wyjscie": 1,
    "nic": 0,
-   "w_toku": 9
+   "w_toku": 10
   },
   "wg_wersji": {
    "v1": {
@@ -97,7 +97,7 @@
     "srednia_przewaga": null
    },
    "v2": {
-    "sygnalow": 3,
+    "sygnalow": 4,
     "ocenionych": 0,
     "srednia_przewaga": null
    }
@@ -106,7 +106,7 @@
    "nowa": {
     "opis": "Nowa reguła",
     "zamknietych": 4,
-    "w_toku": 5,
+    "w_toku": 6,
     "bez_wejscia": 0,
     "srednia_przewaga": -0.029977,
     "mediana_przewagi": 0.011656,
@@ -122,7 +122,7 @@
    "stara": {
     "opis": "Stara reguła",
     "zamknietych": 3,
-    "w_toku": 6,
+    "w_toku": 7,
     "bez_wejscia": 0,
     "srednia_przewaga": -0.045652,
     "mediana_przewagi": -0.006143,
@@ -138,7 +138,7 @@
    "potwierdzenie": {
     "opis": "Wejście po potwierdzeniu",
     "zamknietych": 0,
-    "w_toku": 9,
+    "w_toku": 10,
     "bez_wejscia": 0,
     "srednia_przewaga": null,
     "mediana_przewagi": null,
@@ -248,6 +248,13 @@
      "h": 179.55,
      "l": 175.01,
      "c": 177.42
+    },
+    {
+     "d": "2026-12-24",
+     "o": 177.76,
+     "h": 179.68,
+     "l": 176.69,
+     "c": 177.08
     }
    ]
   },
@@ -349,6 +356,13 @@
      "h": 50.8,
      "l": 48.96,
      "c": 50.58
+    },
+    {
+     "d": "2026-12-24",
+     "o": 50.71,
+     "h": 51.07,
+     "l": 50.3,
+     "c": 50.65
     }
    ]
   },
@@ -440,6 +454,13 @@
      "h": 155.23,
      "l": 153.1,
      "c": 153.8
+    },
+    {
+     "d": "2026-12-24",
+     "o": 154.57,
+     "h": 157.03,
+     "l": 154.45,
+     "c": 156.67
     }
    ]
   },
@@ -535,6 +556,13 @@
      "h": 47.6,
      "l": 46.57,
      "c": 46.8
+    },
+    {
+     "d": "2026-12-24",
+     "o": 46.84,
+     "h": 47.3,
+     "l": 46.84,
+     "c": 47.13
     }
    ]
   },
@@ -975,6 +1003,13 @@
      "h": 100.83,
      "l": 98.29,
      "c": 98.3
+    },
+    {
+     "d": "2026-12-24",
+     "o": 98.7,
+     "h": 99.53,
+     "l": 98.04,
+     "c": 98.54
     }
    ]
   },
@@ -1006,6 +1041,41 @@
    "rynek": "EU",
    "waluta": "EUR",
    "data": "2026-12-24",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "NVR",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-25",
    "poziom": "kup",
    "typy": [
     "C"
@@ -1073,6 +1143,12 @@
    "wplacone": 600.0,
    "system": 611.54,
    "spy": 626.01
+  },
+  {
+   "data": "2026-12-24",
+   "wplacone": 600.0,
+   "system": 614.3,
+   "spy": 629.94
   }
  ],
  "decyzje": {
@@ -1100,9 +1176,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": 0.079925,
-    "zwrot_spy": 0.047479,
-    "przewaga": 0.032446
+    "zwrot": 0.118294,
+    "zwrot_spy": 0.055737,
+    "przewaga": 0.062557
    },
    {
     "ticker": "ETN",
@@ -1112,9 +1188,9 @@
     "cena": 327.0,
     "sztuk": 0.0387,
     "otwarta": true,
-    "zwrot": 0.027187,
-    "zwrot_spy": 0.041892,
-    "przewaga": -0.014705
+    "zwrot": 0.025321,
+    "zwrot_spy": 0.050106,
+    "przewaga": -0.024785
    },
    {
     "ticker": "BG",
@@ -1124,9 +1200,9 @@
     "cena": 87.87,
     "sztuk": 0.1608,
     "otwarta": true,
-    "zwrot": -0.005235,
-    "zwrot_spy": 0.024366,
-    "przewaga": -0.029601
+    "zwrot": -0.000683,
+    "zwrot_spy": 0.032442,
+    "przewaga": -0.033125
    }
   ],
   "seria": [
@@ -1171,6 +1247,12 @@
     "wplacone": 50.76,
     "ty": 54.6835,
     "spy": 52.5152
+   },
+   {
+    "data": "2026-12-24",
+    "wplacone": 50.76,
+    "ty": 55.1842,
+    "spy": 52.8322
    }
   ]
  },
