@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-25T08:45:14+00:00",
+ "wygenerowano": "2026-12-25T09:23:32+00:00",
  "okres": {
   "od": "2018-02-01",
   "do": "2026-12-24",
@@ -23,33 +23,49 @@
    "z_historia": 485
   }
  },
- "bez_dat_wynikow": 820,
- "sprawdzonych_pod_wyniki": 1329,
- "bramka": {
+ "daty_wynikow": {
   "Europa dziś": {
-   "nieznana": 133,
-   "przyjety": 61,
-   "odrzucony": 28
+   "sprawdzonych": 74,
+   "bez_dat": 0
   },
   "S&P 400": {
-   "nieznana": 1530,
-   "przyjety": 558,
-   "odrzucony": 477
+   "sprawdzonych": 385,
+   "bez_dat": 0
   },
   "S&P 500": {
-   "nieznana": 1222,
-   "przyjety": 463,
-   "odrzucony": 420
+   "sprawdzonych": 449,
+   "bez_dat": 0
+  },
+  "STOXX nowe": {
+   "sprawdzonych": 420,
+   "bez_dat": 2
+  }
+ },
+ "bramka": {
+  "Europa dziś": {
+   "przyjety": 128,
+   "odrzucony": 61,
+   "nieznana": 33
+  },
+  "S&P 400": {
+   "przyjety": 1368,
+   "odrzucony": 1164,
+   "nieznana": 33
+  },
+  "S&P 500": {
+   "przyjety": 1077,
+   "odrzucony": 1001,
+   "nieznana": 27
   },
   "STOXX nowe EUR": {
-   "nieznana": 559,
-   "przyjety": 175,
-   "odrzucony": 51
+   "przyjety": 456,
+   "nieznana": 168,
+   "odrzucony": 161
   },
   "STOXX nowe inne waluty": {
-   "nieznana": 772,
-   "przyjety": 141,
-   "odrzucony": 52
+   "przyjety": 412,
+   "nieznana": 365,
+   "odrzucony": 187
   }
  },
  "przed_bramka": {
@@ -94,427 +110,427 @@
    "stopow": 0.125
   },
   "STOXX nowe inne waluty": {
-   "sygnalow": 965,
+   "sygnalow": 964,
    "na_tydzien": 2.08,
-   "sredni_brutto": 0.0128,
-   "sredni_netto": -0.0024,
-   "mediana_netto": 0.0179,
-   "przewaga_netto_vs_spy": -0.0091,
-   "zyskownych": 0.646,
+   "sredni_brutto": 0.0122,
+   "sredni_netto": -0.0029,
+   "mediana_netto": 0.0178,
+   "przewaga_netto_vs_spy": -0.0095,
+   "zyskownych": 0.643,
    "stopow": 0.089
   }
  },
  "po_bramce": {
   "Europa dziś": {
-   "sygnalow": 61,
-   "na_tydzien": 0.13,
-   "sredni_brutto": 0.0218,
-   "sredni_netto": 0.019,
-   "mediana_netto": 0.0365,
-   "przewaga_netto_vs_spy": 0.0062,
-   "zyskownych": 0.721,
-   "stopow": 0.082
+   "sygnalow": 128,
+   "na_tydzien": 0.28,
+   "sredni_brutto": 0.0167,
+   "sredni_netto": 0.014,
+   "mediana_netto": 0.0352,
+   "przewaga_netto_vs_spy": 0.0054,
+   "zyskownych": 0.742,
+   "stopow": 0.094
   },
   "S&P 400": {
-   "sygnalow": 558,
-   "na_tydzien": 1.2,
-   "sredni_brutto": 0.0097,
-   "sredni_netto": 0.008,
-   "mediana_netto": 0.0467,
-   "przewaga_netto_vs_spy": 0.0017,
-   "zyskownych": 0.706,
-   "stopow": 0.159
+   "sygnalow": 1368,
+   "na_tydzien": 2.95,
+   "sredni_brutto": 0.012,
+   "sredni_netto": 0.0102,
+   "mediana_netto": 0.0473,
+   "przewaga_netto_vs_spy": 0.0039,
+   "zyskownych": 0.718,
+   "stopow": 0.162
   },
   "S&P 500": {
-   "sygnalow": 463,
-   "na_tydzien": 1.0,
-   "sredni_brutto": 0.0174,
-   "sredni_netto": 0.0163,
-   "mediana_netto": 0.0425,
-   "przewaga_netto_vs_spy": 0.0105,
-   "zyskownych": 0.756,
-   "stopow": 0.138
+   "sygnalow": 1077,
+   "na_tydzien": 2.32,
+   "sredni_brutto": 0.0176,
+   "sredni_netto": 0.0166,
+   "mediana_netto": 0.0457,
+   "przewaga_netto_vs_spy": 0.0107,
+   "zyskownych": 0.757,
+   "stopow": 0.14
   },
   "STOXX nowe EUR": {
-   "sygnalow": 175,
-   "na_tydzien": 0.38,
-   "sredni_brutto": 0.0071,
-   "sredni_netto": 0.0023,
-   "mediana_netto": 0.0326,
-   "przewaga_netto_vs_spy": -0.0052,
-   "zyskownych": 0.669,
-   "stopow": 0.131
+   "sygnalow": 456,
+   "na_tydzien": 0.98,
+   "sredni_brutto": 0.0101,
+   "sredni_netto": 0.0054,
+   "mediana_netto": 0.0342,
+   "przewaga_netto_vs_spy": -0.0017,
+   "zyskownych": 0.704,
+   "stopow": 0.121
   },
   "STOXX nowe inne waluty": {
-   "sygnalow": 141,
-   "na_tydzien": 0.3,
-   "sredni_brutto": 0.0159,
-   "sredni_netto": 0.0013,
-   "mediana_netto": 0.0243,
-   "przewaga_netto_vs_spy": -0.0036,
-   "zyskownych": 0.695,
-   "stopow": 0.085
+   "sygnalow": 412,
+   "na_tydzien": 0.89,
+   "sredni_brutto": 0.0167,
+   "sredni_netto": 0.0025,
+   "mediana_netto": 0.0231,
+   "przewaga_netto_vs_spy": -0.0065,
+   "zyskownych": 0.684,
+   "stopow": 0.083
   }
  },
  "odrzucone_przez_bramke": {
   "Europa dziś": {
-   "sygnalow": 28,
-   "na_tydzien": 0.06,
-   "sredni_brutto": -0.0097,
-   "sredni_netto": -0.0119,
-   "mediana_netto": 0.0054,
-   "przewaga_netto_vs_spy": -0.0086,
-   "zyskownych": 0.536,
-   "stopow": 0.071
+   "sygnalow": 61,
+   "na_tydzien": 0.13,
+   "sredni_brutto": -0.0089,
+   "sredni_netto": -0.0117,
+   "mediana_netto": 0.0069,
+   "przewaga_netto_vs_spy": -0.007,
+   "zyskownych": 0.574,
+   "stopow": 0.098
   },
   "S&P 400": {
-   "sygnalow": 477,
-   "na_tydzien": 1.03,
-   "sredni_brutto": 0.0147,
-   "sredni_netto": 0.013,
-   "mediana_netto": 0.044,
-   "przewaga_netto_vs_spy": 0.0092,
-   "zyskownych": 0.715,
-   "stopow": 0.096
+   "sygnalow": 1164,
+   "na_tydzien": 2.51,
+   "sredni_brutto": 0.0121,
+   "sredni_netto": 0.0104,
+   "mediana_netto": 0.0412,
+   "przewaga_netto_vs_spy": 0.0059,
+   "zyskownych": 0.702,
+   "stopow": 0.106
   },
   "S&P 500": {
-   "sygnalow": 420,
-   "na_tydzien": 0.91,
-   "sredni_brutto": 0.0133,
-   "sredni_netto": 0.0123,
-   "mediana_netto": 0.041,
-   "przewaga_netto_vs_spy": 0.0068,
-   "zyskownych": 0.719,
-   "stopow": 0.079
+   "sygnalow": 1001,
+   "na_tydzien": 2.16,
+   "sredni_brutto": 0.0108,
+   "sredni_netto": 0.0098,
+   "mediana_netto": 0.0401,
+   "przewaga_netto_vs_spy": 0.0048,
+   "zyskownych": 0.692,
+   "stopow": 0.081
   },
   "STOXX nowe EUR": {
-   "sygnalow": 51,
-   "na_tydzien": 0.11,
-   "sredni_brutto": 0.0029,
-   "sredni_netto": -0.0012,
-   "mediana_netto": 0.0445,
-   "przewaga_netto_vs_spy": -0.0083,
-   "zyskownych": 0.608,
-   "stopow": 0.137
+   "sygnalow": 161,
+   "na_tydzien": 0.35,
+   "sredni_brutto": -0.001,
+   "sredni_netto": -0.0051,
+   "mediana_netto": 0.0332,
+   "przewaga_netto_vs_spy": -0.0077,
+   "zyskownych": 0.658,
+   "stopow": 0.118
   },
   "STOXX nowe inne waluty": {
-   "sygnalow": 52,
-   "na_tydzien": 0.11,
-   "sredni_brutto": 0.004,
-   "sredni_netto": -0.0084,
-   "mediana_netto": 0.0108,
-   "przewaga_netto_vs_spy": -0.0168,
-   "zyskownych": 0.596,
-   "stopow": 0.077
+   "sygnalow": 187,
+   "na_tydzien": 0.4,
+   "sredni_brutto": 0.0076,
+   "sredni_netto": -0.0043,
+   "mediana_netto": 0.0176,
+   "przewaga_netto_vs_spy": -0.0107,
+   "zyskownych": 0.626,
+   "stopow": 0.075
   }
  },
  "po_bramce_wg_waluty": {
   "CHF": {
-   "sygnalow": 16,
-   "na_tydzien": 0.03,
-   "sredni_brutto": 0.0072,
-   "sredni_netto": -0.0062,
-   "mediana_netto": 0.0281,
-   "przewaga_netto_vs_spy": -0.0032,
-   "zyskownych": 0.688,
-   "stopow": 0.125
+   "sygnalow": 55,
+   "na_tydzien": 0.12,
+   "sredni_brutto": 0.0176,
+   "sredni_netto": 0.0049,
+   "mediana_netto": 0.0263,
+   "przewaga_netto_vs_spy": -0.0021,
+   "zyskownych": 0.691,
+   "stopow": 0.109
   },
   "DKK": {
-   "sygnalow": 15,
-   "na_tydzien": 0.03,
-   "sredni_brutto": 0.0386,
-   "sredni_netto": 0.0275,
-   "mediana_netto": 0.0338,
-   "przewaga_netto_vs_spy": 0.0152,
-   "zyskownych": 0.733,
-   "stopow": 0.0
-  },
-  "EUR": {
-   "sygnalow": 236,
-   "na_tydzien": 0.51,
-   "sredni_brutto": 0.0109,
-   "sredni_netto": 0.0066,
-   "mediana_netto": 0.0355,
-   "przewaga_netto_vs_spy": -0.0022,
-   "zyskownych": 0.682,
-   "stopow": 0.119
-  },
-  "GBP": {
    "sygnalow": 65,
    "na_tydzien": 0.14,
-   "sredni_brutto": 0.0227,
-   "sredni_netto": 0.0045,
-   "mediana_netto": 0.0243,
-   "przewaga_netto_vs_spy": -0.0023,
-   "zyskownych": 0.677,
-   "stopow": 0.062
+   "sredni_brutto": 0.0246,
+   "sredni_netto": 0.0134,
+   "mediana_netto": 0.0434,
+   "przewaga_netto_vs_spy": 0.0022,
+   "zyskownych": 0.708,
+   "stopow": 0.092
+  },
+  "EUR": {
+   "sygnalow": 584,
+   "na_tydzien": 1.26,
+   "sredni_brutto": 0.0116,
+   "sredni_netto": 0.0073,
+   "mediana_netto": 0.0348,
+   "przewaga_netto_vs_spy": -0.0002,
+   "zyskownych": 0.712,
+   "stopow": 0.115
+  },
+  "GBP": {
+   "sygnalow": 150,
+   "na_tydzien": 0.32,
+   "sredni_brutto": 0.0231,
+   "sredni_netto": 0.0042,
+   "mediana_netto": 0.0153,
+   "przewaga_netto_vs_spy": -0.0085,
+   "zyskownych": 0.673,
+   "stopow": 0.053
   },
   "NOK": {
-   "sygnalow": 20,
-   "na_tydzien": 0.04,
-   "sredni_brutto": -0.0099,
-   "sredni_netto": -0.0211,
-   "mediana_netto": 0.0102,
-   "przewaga_netto_vs_spy": -0.0161,
-   "zyskownych": 0.7,
-   "stopow": 0.15
+   "sygnalow": 67,
+   "na_tydzien": 0.14,
+   "sredni_brutto": -0.0104,
+   "sredni_netto": -0.0218,
+   "mediana_netto": 0.0101,
+   "przewaga_netto_vs_spy": -0.0211,
+   "zyskownych": 0.597,
+   "stopow": 0.104
   },
   "SEK": {
-   "sygnalow": 25,
-   "na_tydzien": 0.05,
-   "sredni_brutto": 0.0109,
-   "sredni_netto": -0.0001,
-   "mediana_netto": 0.0281,
-   "przewaga_netto_vs_spy": -0.0084,
-   "zyskownych": 0.72,
-   "stopow": 0.12
+   "sygnalow": 75,
+   "na_tydzien": 0.16,
+   "sredni_brutto": 0.0208,
+   "sredni_netto": 0.0094,
+   "mediana_netto": 0.03,
+   "przewaga_netto_vs_spy": -0.0004,
+   "zyskownych": 0.76,
+   "stopow": 0.093
   },
   "USD": {
-   "sygnalow": 1021,
-   "na_tydzien": 2.2,
-   "sredni_brutto": 0.0132,
-   "sredni_netto": 0.0118,
-   "mediana_netto": 0.0442,
-   "przewaga_netto_vs_spy": 0.0057,
-   "zyskownych": 0.729,
-   "stopow": 0.15
+   "sygnalow": 2445,
+   "na_tydzien": 5.27,
+   "sredni_brutto": 0.0145,
+   "sredni_netto": 0.013,
+   "mediana_netto": 0.0468,
+   "przewaga_netto_vs_spy": 0.0069,
+   "zyskownych": 0.735,
+   "stopow": 0.153
   }
  },
  "po_bramce_wg_okresu": {
   "2018-2021": {
    "Europa dziś": {
-    "sygnalow": 23,
-    "na_tydzien": 0.05,
-    "sredni_brutto": 0.0291,
-    "sredni_netto": 0.0256,
-    "mediana_netto": 0.0356,
-    "przewaga_netto_vs_spy": 0.0093,
-    "zyskownych": 0.783,
-    "stopow": 0.043
+    "sygnalow": 51,
+    "na_tydzien": 0.11,
+    "sredni_brutto": 0.0259,
+    "sredni_netto": 0.0226,
+    "mediana_netto": 0.0352,
+    "przewaga_netto_vs_spy": 0.0138,
+    "zyskownych": 0.824,
+    "stopow": 0.059
    },
    "S&P 400": {
-    "sygnalow": 253,
-    "na_tydzien": 0.55,
-    "sredni_brutto": 0.0111,
-    "sredni_netto": 0.009,
-    "mediana_netto": 0.0406,
-    "przewaga_netto_vs_spy": 0.004,
-    "zyskownych": 0.731,
-    "stopow": 0.166
+    "sygnalow": 602,
+    "na_tydzien": 1.3,
+    "sredni_brutto": 0.0154,
+    "sredni_netto": 0.0133,
+    "mediana_netto": 0.0469,
+    "przewaga_netto_vs_spy": 0.006,
+    "zyskownych": 0.743,
+    "stopow": 0.168
    },
    "S&P 500": {
-    "sygnalow": 165,
-    "na_tydzien": 0.36,
-    "sredni_brutto": 0.0187,
-    "sredni_netto": 0.0176,
-    "mediana_netto": 0.0382,
-    "przewaga_netto_vs_spy": 0.0118,
-    "zyskownych": 0.758,
-    "stopow": 0.139
+    "sygnalow": 411,
+    "na_tydzien": 0.89,
+    "sredni_brutto": 0.0134,
+    "sredni_netto": 0.0123,
+    "mediana_netto": 0.0419,
+    "przewaga_netto_vs_spy": 0.008,
+    "zyskownych": 0.745,
+    "stopow": 0.156
    },
    "STOXX nowe EUR": {
-    "sygnalow": 70,
-    "na_tydzien": 0.15,
-    "sredni_brutto": 0.0094,
-    "sredni_netto": 0.0039,
-    "mediana_netto": 0.0239,
-    "przewaga_netto_vs_spy": -0.0049,
-    "zyskownych": 0.657,
-    "stopow": 0.114
+    "sygnalow": 194,
+    "na_tydzien": 0.42,
+    "sredni_brutto": 0.0218,
+    "sredni_netto": 0.0163,
+    "mediana_netto": 0.0339,
+    "przewaga_netto_vs_spy": 0.0059,
+    "zyskownych": 0.753,
+    "stopow": 0.088
    },
    "STOXX nowe inne waluty": {
-    "sygnalow": 55,
-    "na_tydzien": 0.12,
-    "sredni_brutto": 0.0138,
-    "sredni_netto": -0.0007,
-    "mediana_netto": 0.0205,
-    "przewaga_netto_vs_spy": -0.0067,
-    "zyskownych": 0.673,
-    "stopow": 0.109
+    "sygnalow": 164,
+    "na_tydzien": 0.35,
+    "sredni_brutto": 0.0174,
+    "sredni_netto": 0.003,
+    "mediana_netto": 0.0193,
+    "przewaga_netto_vs_spy": -0.0101,
+    "zyskownych": 0.689,
+    "stopow": 0.091
    }
   },
   "2022-2024": {
    "Europa dziś": {
-    "sygnalow": 25,
-    "na_tydzien": 0.05,
-    "sredni_brutto": 0.0154,
-    "sredni_netto": 0.0129,
-    "mediana_netto": 0.0414,
-    "przewaga_netto_vs_spy": 0.0009,
-    "zyskownych": 0.64,
-    "stopow": 0.12
+    "sygnalow": 44,
+    "na_tydzien": 0.09,
+    "sredni_brutto": 0.0091,
+    "sredni_netto": 0.0067,
+    "mediana_netto": 0.0356,
+    "przewaga_netto_vs_spy": -0.0063,
+    "zyskownych": 0.682,
+    "stopow": 0.136
    },
    "S&P 400": {
-    "sygnalow": 149,
-    "na_tydzien": 0.32,
-    "sredni_brutto": 0.0251,
-    "sredni_netto": 0.0235,
-    "mediana_netto": 0.0537,
-    "przewaga_netto_vs_spy": 0.0138,
-    "zyskownych": 0.752,
-    "stopow": 0.101
+    "sygnalow": 379,
+    "na_tydzien": 0.82,
+    "sredni_brutto": 0.0178,
+    "sredni_netto": 0.0162,
+    "mediana_netto": 0.0496,
+    "przewaga_netto_vs_spy": 0.009,
+    "zyskownych": 0.715,
+    "stopow": 0.127
    },
    "S&P 500": {
-    "sygnalow": 119,
-    "na_tydzien": 0.26,
-    "sredni_brutto": 0.0196,
-    "sredni_netto": 0.0184,
-    "mediana_netto": 0.056,
-    "przewaga_netto_vs_spy": 0.0115,
-    "zyskownych": 0.756,
-    "stopow": 0.151
+    "sygnalow": 276,
+    "na_tydzien": 0.59,
+    "sredni_brutto": 0.022,
+    "sredni_netto": 0.0208,
+    "mediana_netto": 0.053,
+    "przewaga_netto_vs_spy": 0.0131,
+    "zyskownych": 0.757,
+    "stopow": 0.127
    },
    "STOXX nowe EUR": {
-    "sygnalow": 57,
-    "na_tydzien": 0.12,
-    "sredni_brutto": 0.0184,
-    "sredni_netto": 0.0132,
-    "mediana_netto": 0.0408,
-    "przewaga_netto_vs_spy": 0.0011,
-    "zyskownych": 0.702,
-    "stopow": 0.123
+    "sygnalow": 154,
+    "na_tydzien": 0.33,
+    "sredni_brutto": 0.0031,
+    "sredni_netto": -0.0014,
+    "mediana_netto": 0.0307,
+    "przewaga_netto_vs_spy": -0.0085,
+    "zyskownych": 0.669,
+    "stopow": 0.156
    },
    "STOXX nowe inne waluty": {
-    "sygnalow": 52,
-    "na_tydzien": 0.11,
-    "sredni_brutto": 0.0169,
-    "sredni_netto": 0.0021,
-    "mediana_netto": 0.0237,
-    "przewaga_netto_vs_spy": -0.0043,
-    "zyskownych": 0.731,
-    "stopow": 0.077
+    "sygnalow": 144,
+    "na_tydzien": 0.31,
+    "sredni_brutto": 0.0139,
+    "sredni_netto": -0.0004,
+    "mediana_netto": 0.0217,
+    "przewaga_netto_vs_spy": -0.0089,
+    "zyskownych": 0.653,
+    "stopow": 0.069
    }
   },
   "2025-2026": {
    "Europa dziś": {
-    "sygnalow": 13,
-    "na_tydzien": 0.03,
-    "sredni_brutto": 0.0209,
-    "sredni_netto": 0.0192,
-    "mediana_netto": 0.0446,
-    "przewaga_netto_vs_spy": 0.0111,
-    "zyskownych": 0.769,
-    "stopow": 0.077
+    "sygnalow": 33,
+    "na_tydzien": 0.07,
+    "sredni_brutto": 0.0127,
+    "sredni_netto": 0.0103,
+    "mediana_netto": 0.0353,
+    "przewaga_netto_vs_spy": 0.0082,
+    "zyskownych": 0.697,
+    "stopow": 0.091
    },
    "S&P 400": {
-    "sygnalow": 156,
-    "na_tydzien": 0.34,
-    "sredni_brutto": -0.0073,
-    "sredni_netto": -0.0084,
-    "mediana_netto": 0.0421,
-    "przewaga_netto_vs_spy": -0.0136,
-    "zyskownych": 0.622,
-    "stopow": 0.205
+    "sygnalow": 387,
+    "na_tydzien": 0.83,
+    "sredni_brutto": 0.0008,
+    "sredni_netto": -0.0003,
+    "mediana_netto": 0.0462,
+    "przewaga_netto_vs_spy": -0.0043,
+    "zyskownych": 0.682,
+    "stopow": 0.189
    },
    "S&P 500": {
-    "sygnalow": 179,
-    "na_tydzien": 0.39,
-    "sredni_brutto": 0.0147,
-    "sredni_netto": 0.0137,
-    "mediana_netto": 0.0394,
-    "przewaga_netto_vs_spy": 0.0087,
-    "zyskownych": 0.754,
-    "stopow": 0.128
+    "sygnalow": 390,
+    "na_tydzien": 0.84,
+    "sredni_brutto": 0.0191,
+    "sredni_netto": 0.0181,
+    "mediana_netto": 0.0441,
+    "przewaga_netto_vs_spy": 0.0117,
+    "zyskownych": 0.769,
+    "stopow": 0.133
    },
    "STOXX nowe EUR": {
-    "sygnalow": 48,
-    "na_tydzien": 0.1,
-    "sredni_brutto": -0.0097,
-    "sredni_netto": -0.0131,
-    "mediana_netto": 0.0336,
-    "przewaga_netto_vs_spy": -0.013,
-    "zyskownych": 0.646,
-    "stopow": 0.167
+    "sygnalow": 108,
+    "na_tydzien": 0.23,
+    "sredni_brutto": -0.001,
+    "sredni_netto": -0.0044,
+    "mediana_netto": 0.0364,
+    "przewaga_netto_vs_spy": -0.0058,
+    "zyskownych": 0.667,
+    "stopow": 0.13
    },
    "STOXX nowe inne waluty": {
-    "sygnalow": 34,
-    "na_tydzien": 0.07,
-    "sredni_brutto": 0.0177,
-    "sredni_netto": 0.0032,
-    "mediana_netto": 0.0291,
-    "przewaga_netto_vs_spy": 0.0026,
-    "zyskownych": 0.676,
-    "stopow": 0.059
+    "sygnalow": 104,
+    "na_tydzien": 0.22,
+    "sredni_brutto": 0.0197,
+    "sredni_netto": 0.0056,
+    "mediana_netto": 0.0296,
+    "przewaga_netto_vs_spy": 0.0023,
+    "zyskownych": 0.721,
+    "stopow": 0.087
    }
   }
  },
  "po_bramce_bez_krachu_02_03_2020": {
   "Europa dziś": {
-   "sygnalow": 57,
-   "na_tydzien": 0.12,
-   "sredni_brutto": 0.0171,
-   "sredni_netto": 0.0145,
-   "mediana_netto": 0.0356,
-   "przewaga_netto_vs_spy": 0.0056,
-   "zyskownych": 0.702,
-   "stopow": 0.088
+   "sygnalow": 120,
+   "na_tydzien": 0.26,
+   "sredni_brutto": 0.0152,
+   "sredni_netto": 0.0125,
+   "mediana_netto": 0.0351,
+   "przewaga_netto_vs_spy": 0.0045,
+   "zyskownych": 0.742,
+   "stopow": 0.092
   },
   "S&P 400": {
-   "sygnalow": 492,
-   "na_tydzien": 1.06,
-   "sredni_brutto": 0.0125,
-   "sredni_netto": 0.0109,
-   "mediana_netto": 0.045,
-   "przewaga_netto_vs_spy": 0.0028,
-   "zyskownych": 0.711,
-   "stopow": 0.136
+   "sygnalow": 1192,
+   "na_tydzien": 2.57,
+   "sredni_brutto": 0.0135,
+   "sredni_netto": 0.0118,
+   "mediana_netto": 0.0452,
+   "przewaga_netto_vs_spy": 0.0049,
+   "zyskownych": 0.719,
+   "stopow": 0.143
   },
   "S&P 500": {
-   "sygnalow": 415,
-   "na_tydzien": 0.89,
-   "sredni_brutto": 0.0187,
-   "sredni_netto": 0.0176,
-   "mediana_netto": 0.0418,
-   "przewaga_netto_vs_spy": 0.0104,
-   "zyskownych": 0.761,
-   "stopow": 0.12
+   "sygnalow": 937,
+   "na_tydzien": 2.02,
+   "sredni_brutto": 0.0227,
+   "sredni_netto": 0.0216,
+   "mediana_netto": 0.0454,
+   "przewaga_netto_vs_spy": 0.0135,
+   "zyskownych": 0.769,
+   "stopow": 0.112
   },
   "STOXX nowe EUR": {
-   "sygnalow": 158,
-   "na_tydzien": 0.34,
-   "sredni_brutto": 0.0051,
-   "sredni_netto": 0.0002,
-   "mediana_netto": 0.0319,
-   "przewaga_netto_vs_spy": -0.0067,
-   "zyskownych": 0.658,
-   "stopow": 0.127
+   "sygnalow": 408,
+   "na_tydzien": 0.88,
+   "sredni_brutto": 0.0061,
+   "sredni_netto": 0.0014,
+   "mediana_netto": 0.0332,
+   "przewaga_netto_vs_spy": -0.005,
+   "zyskownych": 0.689,
+   "stopow": 0.125
   },
   "STOXX nowe inne waluty": {
-   "sygnalow": 130,
-   "na_tydzien": 0.28,
-   "sredni_brutto": 0.0223,
-   "sredni_netto": 0.0077,
-   "mediana_netto": 0.0253,
-   "przewaga_netto_vs_spy": 0.0012,
-   "zyskownych": 0.708,
-   "stopow": 0.054
+   "sygnalow": 380,
+   "na_tydzien": 0.82,
+   "sredni_brutto": 0.0164,
+   "sredni_netto": 0.0022,
+   "mediana_netto": 0.0213,
+   "przewaga_netto_vs_spy": -0.006,
+   "zyskownych": 0.679,
+   "stopow": 0.068
   }
  },
  "przedzialy_netto": {
   "Europa dziś": {
    "srednia": [
-    -0.0056,
-    0.0403
+    -0.0017,
+    0.0266
    ],
    "roznica_vs_sp500": [
-    -0.0236,
-    0.0262
+    -0.0223,
+    0.0134
    ]
   },
   "S&P 400": {
    "srednia": [
-    -0.0017,
-    0.0183
+    0.0025,
+    0.0191
    ],
    "roznica_vs_sp500": [
-    -0.0185,
-    0.0016
+    -0.0163,
+    0.0024
    ]
   },
   "S&P 500": {
    "srednia": [
-    0.0078,
-    0.0247
+    0.0063,
+    0.0275
    ],
    "roznica_vs_sp500": [
     0.0,
@@ -523,50 +539,50 @@
   },
   "STOXX nowe EUR": {
    "srednia": [
-    -0.0156,
-    0.0201
+    -0.0082,
+    0.0173
    ],
    "roznica_vs_sp500": [
-    -0.0336,
-    0.0048
+    -0.0309,
+    0.0081
    ]
   },
   "STOXX nowe inne waluty": {
    "srednia": [
-    -0.0144,
-    0.0168
+    -0.0051,
+    0.0093
    ],
    "roznica_vs_sp500": [
-    -0.0298,
-    0.0013
+    -0.0267,
+    -0.0022
    ]
   }
  },
  "przedzialy_przewagi": {
   "Europa dziś": {
    "srednia": [
-    -0.0158,
-    0.0256
+    -0.0086,
+    0.0169
    ],
    "roznica_vs_sp500": [
-    -0.027,
-    0.016
+    -0.0213,
+    0.0078
    ]
   },
   "S&P 400": {
    "srednia": [
-    -0.0069,
-    0.01
+    -0.0032,
+    0.0117
    ],
    "roznica_vs_sp500": [
-    -0.0184,
-    0.0003
+    -0.0157,
+    0.0008
    ]
   },
   "S&P 500": {
    "srednia": [
-    0.0037,
-    0.0174
+    0.0038,
+    0.0189
    ],
    "roznica_vs_sp500": [
     0.0,
@@ -575,22 +591,22 @@
   },
   "STOXX nowe EUR": {
    "srednia": [
-    -0.0187,
-    0.0083
+    -0.0122,
+    0.0071
    ],
    "roznica_vs_sp500": [
-    -0.0307,
-    -0.0013
+    -0.0266,
+    0.0007
    ]
   },
   "STOXX nowe inne waluty": {
    "srednia": [
-    -0.0161,
-    0.0102
+    -0.0134,
+    0.0006
    ],
    "roznica_vs_sp500": [
-    -0.0289,
-    0.0017
+    -0.0269,
+    -0.0083
    ]
   }
  }
