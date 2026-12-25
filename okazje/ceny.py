@@ -38,9 +38,32 @@ def sklad_sp400() -> list[str]:
     return list(_sklad_z_wikipedii(WIKI_SP400, 350))
 
 
-# Waluta notowań na rynku. "EU" = giełdy strefy euro (tickery z sufiksem Yahoo, np. SAP.DE).
+# Waluta notowań na rynku. "EU" = giełdy europejskie (tickery z sufiksem Yahoo, np. SAP.DE); poza strefą euro
+# walutę daje sufiks (WALUTA_SUFIKSU).
 WALUTA_RYNKU = {"USA": "USD", "GPW": "PLN", "EU": "EUR"}
-SUFIKSY_EU = (".DE", ".PA", ".AS", ".MI", ".MC", ".BR", ".HE", ".LS", ".VI", ".IR")
+SUFIKSY_EU = (".DE", ".PA", ".AS", ".MI", ".MC", ".BR", ".HE", ".LS", ".VI", ".IR",
+              ".L", ".SW", ".ST", ".CO", ".OL")
+WALUTA_SUFIKSU = {".L": "GBP", ".SW": "CHF", ".ST": "SEK", ".CO": "DKK", ".OL": "NOK"}
+# Kurs przyjmowany, gdy Yahoo nie odda bieżącego (grudzień 2026)
+KURS_ZAPASOWY_PLN = {"USD": 4.0, "EUR": 4.25, "GBP": 5.3, "CHF": 4.8, "SEK": 0.39, "DKK": 0.59, "NOK": 0.41}
+
+
+def sufiks(ticker: str) -> str:
+    return "." + ticker.rsplit(".", 1)[1] if "." in ticker else ""
+
+
+def waluta_waloru(ticker: str, rynek: str) -> str:
+    if rynek != "EU":
+        return WALUTA_RYNKU[rynek]
+    return WALUTA_SUFIKSU.get(sufiks(ticker), "EUR")
+
+
+def w_funtach(ticker: str, df: pd.DataFrame) -> pd.DataFrame:
+    """Londyn notuje w pensach; dalej wszystko liczymy w funtach."""
+    if sufiks(ticker) != ".L":
+        return df
+    kolumny = [k for k in ("Open", "High", "Low", "Close", "Adj Close") if k in df.columns]
+    return df.assign(**{k: df[k] / 100 for k in kolumny})
 
 
 def symbol_yahoo(ticker: str, rynek: str) -> str:
@@ -77,7 +100,7 @@ def _pobierz_paczki(lista: list[str], bledy: list[str], **parametry) -> dict:
             continue
         for sym in paczka:
             try:
-                wynik[sym] = (dane[sym] if len(paczka) > 1 else dane).dropna(subset=["Close"])
+                wynik[sym] = w_funtach(sym, (dane[sym] if len(paczka) > 1 else dane).dropna(subset=["Close"]))
             except Exception as e:  # noqa: BLE001
                 bledy.append(f"{sym}: {e}")
     return wynik

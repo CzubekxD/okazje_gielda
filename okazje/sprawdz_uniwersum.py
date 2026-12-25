@@ -23,7 +23,7 @@ def main() -> int:
     for r in ("GPW", "EU"):
         wsz = [x for x in lista if x[1] == r]
         ok = [x for x in wsz if x in podsum]
-        pl = [x for x in ok if plynny(podsum[x], ceny.WALUTA_RYNKU[r], cfg["progi"])]
+        pl = [x for x in ok if plynny(podsum[x], ceny.waluta_waloru(*x), cfg["progi"])]
         print(f"{r}: na liście {len(wsz)}, z notowaniami {len(ok)}, płynnych {len(pl)}")
         niepl = sorted(f"{t} ({podsum[(t, r)]['obrot_20s']:,.0f})" for t, r in set(ok) - set(pl))
         print(f"  niepłynne: {niepl}")

@@ -32,13 +32,14 @@ def zbuduj_uniwersum(cfg: dict, bledy: list[str]) -> list[tuple[str, str]]:
             bledy.append(f"skład S&P 500: {e}")
     if u.get("usa_srednie") == "sp400":
         try:
-            usa += ceny.sklad_sp400()
+            poza_xtb = set(u.get("usa_poza_xtb") or [])
+            usa += [t for t in ceny.sklad_sp400() if t not in poza_xtb]
         except Exception as e:  # noqa: BLE001
             bledy.append(f"skład S&P MidCap 400: {e}")
     usa += [t.upper() for t in u.get("usa_dodatkowe") or []]
     lista = [(t, "USA") for t in dict.fromkeys(usa)]
     lista += [(str(t).upper(), "GPW") for t in dict.fromkeys(u.get("gpw") or [])]
-    lista += [(str(t).upper(), "EU") for t in dict.fromkeys(u.get("europa") or [])]
+    lista += [(str(t).upper(), "EU") for t in dict.fromkeys((u.get("europa") or []) + (u.get("stoxx") or []))]
     for p in cfg.get("lista_obserwacyjna") or []:
         para = ceny.rynek_z_symbolu(p["ticker"])
         if para not in lista:
@@ -46,17 +47,23 @@ def zbuduj_uniwersum(cfg: dict, bledy: list[str]) -> list[tuple[str, str]]:
     return lista
 
 
-def srednie_w_cieniu(cfg: dict, uniwersum: list[tuple[str, str]]) -> set[tuple[str, str]]:
-    """Średnie spółki z USA (S&P MidCap 400) liczone w cieniu: poza raportem, tylko do porównania z S&P 500.
+def grupy_walorow(cfg: dict) -> dict[tuple[str, str], str]:
+    """Skąd pochodzi walor: „S&P 400” i „STOXX 600” (nowe od 26.12.2026); reszta to „S&P 500”, „GPW”, „Europa”.
 
-    Puste, gdy usa_srednie_tryb to „raport”. Spółki z S&P 500, usa_dodatkowe i listy obserwacyjnej
-    zostają zwykłymi kandydatami.
+    Raport pokazuje grupę przy kandydacie, a ewaluacja liczy grupy osobno (w próbie na historii nowe były słabsze).
     """
     u = cfg["uniwersum"]
-    if u.get("usa_srednie") != "sp400" or u.get("usa_srednie_tryb", "cien") != "cien":
-        return set()
-    zwykle = zbuduj_uniwersum({**cfg, "uniwersum": {**u, "usa_srednie": None}}, [])
-    return set(uniwersum) - set(zwykle)
+    grupy = {(str(t).upper(), "EU"): "STOXX 600" for t in u.get("stoxx") or []}
+    if u.get("usa_srednie") == "sp400":
+        try:
+            grupy |= {(t, "USA"): "S&P 400" for t in ceny.sklad_sp400()}
+            grupy |= {(t, "USA"): "S&P 500" for t in ceny.sklad_sp500()} if u.get("usa") == "sp500" else {}
+        except Exception as e:  # noqa: BLE001
+            log.warning("grupy walorów: %s", e)  # ten sam błąd jest już w bledy z zbuduj_uniwersum
+    return grupy
+
+
+GRUPA_RYNKU = {"USA": "S&P 500", "GPW": "GPW", "EU": "Europa"}
 
 
 def _ticker_rynek(wiersz: dict) -> tuple[str, str]:
@@ -72,12 +79,13 @@ def main(dzis: date | None = None) -> dict:
     progi, bledy = cfg["progi"], []
 
     uniwersum = zbuduj_uniwersum(cfg, bledy)
-    srednie_cien = srednie_w_cieniu(cfg, uniwersum)
-    log.info("Uniwersum: %d walorów (w tym %d średnich z USA w cieniu)", len(uniwersum), len(srednie_cien))
+    grupy = grupy_walorow(cfg)
+    cale_akcje = {str(t).upper() for t in cfg["uniwersum"].get("tylko_cale_akcje") or []}
+    log.info("Uniwersum: %d walorów", len(uniwersum))
     podsum, b = ceny.pobierz(uniwersum)
     bledy += b
     kursy = {"PLN": 1.0}
-    for waluta, zapas in (("USD", 4.0), ("EUR", 4.25)):
+    for waluta, zapas in ceny.KURS_ZAPASOWY_PLN.items():
         try:
             kursy[waluta] = ceny.kurs_pln(waluta)
         except Exception as e:  # noqa: BLE001
@@ -101,12 +109,17 @@ def main(dzis: date | None = None) -> dict:
 
     kandydaci: dict[tuple, Kandydat] = {}
     for (t, r), f in podsum.items():
-        waluta = ceny.WALUTA_RYNKU[r]
+        waluta = ceny.waluta_waloru(t, r)
+        if waluta not in ("USD", "PLN", "EUR"):
+            # próg płynności i szacunek spreadu są w EUR: 1 mln SEK to nie to samo co 1 mln EUR
+            f["obrot_20s"] = round(f["obrot_20s"] * kursy[waluta] / kursy["EUR"])
         indeks = rynek.get(INDEKS_RYNKU[r])
         if indeks:
             f["rynek_1s"], f["rynek_20s"] = indeks["zmiana_1s"], indeks["zmiana_20s"]
-        k = Kandydat(ticker=t, rynek=r, waluta=waluta, fakty=f)
-        if plynny(f, waluta, progi) or w_cieniu_plynnosci(f, r, progi):
+        k = Kandydat(ticker=t, rynek=r, waluta=waluta, fakty=f, grupa=grupy.get((t, r), GRUPA_RYNKU[r]))
+        if min(f["zmiana_1s"], f["zmiana_20s"]) <= -0.75:
+            bledy.append(f"{t}: spadek o ponad 75% wygląda na błąd danych (np. funty zamiast pensów), pominięto")
+        elif plynny(f, waluta, progi) or w_cieniu_plynnosci(f, r, progi):
             sygnal_przecena(k, progi)
         kandydaci[(t, r)] = k
 
@@ -127,14 +140,12 @@ def main(dzis: date | None = None) -> dict:
             for (t, r), k in kandydaci.items():
                 if r != "USA" or t not in mapa:
                     continue
-                if (t, r) in srednie_cien and "C" not in k.sygnaly:
-                    continue  # w cieniu potrzebna tylko bramka 8-K dla przecen
                 try:
                     a = ed.analizuj(mapa[t], dzis, progi["insider_okno_dni"], progi["flagi_okno_dni"])
                 except Exception as e:  # noqa: BLE001
                     bledy.append(f"EDGAR {t}: {e}")
                     continue
-                if plynny(k.fakty, k.waluta, progi) and (t, r) not in srednie_cien:
+                if plynny(k.fakty, k.waluta, progi):
                     sygnal_insiderzy(k, a["zakupy"], progi)
                 k.flagi += [f"{x['flaga']}, {x['data']}" for x in a["flagi"]]
                 wiadomosci_8k[(t, r)] = a.get("wiadomosci_8k", [])
@@ -160,31 +171,30 @@ def main(dzis: date | None = None) -> dict:
         dane_kontekstu[klucz] = d
         powod = bramka_wiadomosci(k, d["wyniki_przeszle"], wiadomosci_8k.get(klucz, []))
         powod = powod or flagi_nozy(k, d["finanse"], progi)
-        if powod and (klucz in srednie_cien or not plynny(k.fakty, k.waluta, progi)):
-            continue  # odrzucone w cieniu (próba płynności, średnie z USA) nie idą do raportu
+        if powod and not plynny(k.fakty, k.waluta, progi):
+            continue  # próba progu płynności: odrzucone w cieniu nie idą do raportu
         if powod:
             odrzucone.append({"ticker": k.ticker, "rynek": k.rynek, "powod": powod,
                               "zmiana_1s": k.fakty["zmiana_1s"], "zmiana_20s": k.fakty["zmiana_20s"]})
 
-    wybrani, cien_plynnosci, cien_srednich = [], [], []
+    wybrani, cien_plynnosci = [], []
     for k in kandydaci.values():
         if not k.sygnaly:
             continue
-        srednia = (k.ticker, k.rynek) in srednie_cien
-        if "C" in k.sygnaly and (srednia or w_cieniu_plynnosci(k.fakty, k.rynek, progi)):
-            # próby w cieniu (próg płynności GPW, średnie z USA): liczone jak kandydat, ale poza raportem
+        if "C" in k.sygnaly and w_cieniu_plynnosci(k.fakty, k.rynek, progi):
+            # próba A/B progu płynności: liczone jak kandydat, ale poza raportem
             ustal_poziom(k, progi)
             policz_widelki(k)
             wielkosc_pozycji(k, cfg["kapital"], kursy[k.waluta])
             if k.poziom == "kup" and k.pozycja and not k.pozycja["oplacalny"]:
                 k.poziom = "obserwuj"
-            (cien_srednich if srednia else cien_plynnosci).append(k)
+            cien_plynnosci.append(k)
             continue
         if not plynny(k.fakty, k.waluta, progi) and "D" not in k.sygnaly:
             continue
         ustal_poziom(k, progi)
         policz_widelki(k)
-        wielkosc_pozycji(k, cfg["kapital"], kursy[k.waluta])
+        wielkosc_pozycji(k, cfg["kapital"], kursy[k.waluta], k.ticker in cale_akcje)
         if k.poziom == "kup" and k.pozycja and not k.pozycja["oplacalny"]:
             k.poziom = "obserwuj"
             k.powody.append("po kosztach i podatku zysk przy celu poniżej progu: nieopłacalne")
@@ -247,7 +257,6 @@ def main(dzis: date | None = None) -> dict:
         "odrzucone_przeceny": odrzucone,
         "radar": radar(kandydaci.values(), progi),
         "cien_plynnosci": [asdict(k) for k in cien_plynnosci],
-        "cien_srednich": [asdict(k) for k in cien_srednich],
         "zamrozone": zamrozone,
         "wezwania": oceny_wezwan,
         "statystyki": {"uniwersum": len(uniwersum), "z_notowaniami": len(podsum),

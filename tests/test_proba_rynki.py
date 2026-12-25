@@ -78,51 +78,102 @@ def test_daty_wynikow_ponawia_po_pustej_odpowiedzi(monkeypatch):
     assert proby["NIE"] == 3  # kończy, gdy kolejne podejście nic nie dodało
 
 
-def test_srednie_w_cieniu_bez_spolek_z_raportu(monkeypatch):
-    from okazje.run import srednie_w_cieniu, zbuduj_uniwersum
+def test_nowe_rynki_w_uniwersum_i_grupy(monkeypatch):
+    from okazje.run import grupy_walorow, zbuduj_uniwersum
     monkeypatch.setattr(ceny, "sklad_sp500", lambda: ["AAA", "BBB"])
-    monkeypatch.setattr(ceny, "sklad_sp400", lambda: ["BBB", "CCC", "DDD", "EEE"])
-    cfg = {"uniwersum": {"usa": "sp500", "usa_srednie": "sp400", "usa_dodatkowe": ["DDD"]},
-           "lista_obserwacyjna": [{"ticker": "EEE", "cena": 1}]}
-    assert srednie_w_cieniu(cfg, zbuduj_uniwersum(cfg, [])) == {("CCC", "USA")}
-    cfg["uniwersum"]["usa_srednie_tryb"] = "raport"
-    assert srednie_w_cieniu(cfg, zbuduj_uniwersum(cfg, [])) == set()
+    monkeypatch.setattr(ceny, "sklad_sp400", lambda: ["BBB", "CCC", "DDD"])
+    cfg = {"uniwersum": {"usa": "sp500", "usa_srednie": "sp400", "usa_poza_xtb": ["DDD"],
+                         "europa": ["SAP.DE"], "stoxx": ["VOD.L"]}}
+    assert zbuduj_uniwersum(cfg, []) == [("AAA", "USA"), ("BBB", "USA"), ("CCC", "USA"), ("SAP.DE", "EU"), ("VOD.L", "EU")]
+    g = grupy_walorow(cfg)
+    assert g[("CCC", "USA")] == "S&P 400" and g[("BBB", "USA")] == "S&P 500" and g[("VOD.L", "EU")] == "STOXX 600"
 
 
-def test_run_srednie_tylko_w_cieniu(monkeypatch, tmp_path):
-    """Przecena średniej spółki trafia do cien_srednich, a nie do kandydatów ani odrzuconych."""
+def test_config_stoxx_spojny():
+    import yaml
+    from pathlib import Path
+    u = yaml.safe_load((Path(__file__).resolve().parent.parent / "config.yaml").read_text())["uniwersum"]
+    assert len(u["stoxx"]) == len(set(u["stoxx"])) and not set(u["stoxx"]) & set(u["europa"])
+    assert all(t.endswith(ceny.SUFIKSY_EU) for t in u["stoxx"])
+    assert {t for t in u["tylko_cale_akcje"] if "." in t} <= set(u["stoxx"])
+
+
+def test_waluty_i_pensy():
+    assert [ceny.waluta_waloru(t, "EU") for t in ("VOD.L", "NESN.SW", "VOLV-B.ST", "DSV.CO", "EQNR.OL", "SAP.DE")] == [
+        "GBP", "CHF", "SEK", "DKK", "NOK", "EUR"]
+    assert ceny.waluta_waloru("CDR", "GPW") == "PLN" and ceny.waluta_waloru("L", "USA") == "USD"
+    df = _losowe(1)
+    assert ceny.w_funtach("VOD.L", df)["Close"].iloc[0] == pytest.approx(df["Close"].iloc[0] / 100)
+    assert ceny.w_funtach("VOD.L", df)["Volume"].equals(df["Volume"]) and ceny.w_funtach("SAP.DE", df) is df
+
+
+KAPITAL = {"waluta": "PLN", "kwota_na_pomysl": 50, "ulamkowe_poza_gpw": True, "koszt_przewalutowania": 0.005,
+           "subkonta_walutowe": ["USD", "EUR"], "min_zysk_netto": 0.02, "minimum_zakupu": {"DKK": 100, "SEK": 100}}
+
+
+def _pozycja(ticker, waluta, kurs, cale=False):
+    from okazje.sygnaly import Kandydat, wielkosc_pozycji
+    k = Kandydat(ticker=ticker, rynek="EU", waluta=waluta, fakty={"obrot_20s": 1e8})
+    k.widelki = {"strefa_od": 0.99, "strefa_do": 1.01, "wyjscie_ze_strata": 0.85, "cel": 1.06}
+    wielkosc_pozycji(k, KAPITAL, kurs, cale)
+    return k.pozycja
+
+
+def test_koszty_pozycji_podatek_i_przewalutowanie():
+    assert _pozycja("VOD.L", "GBP", 5.3)["koszty_proc"] == pytest.approx(0.001 + 0.01 + 0.005)
+    assert _pozycja("MC.PA", "EUR", 4.25)["koszty_proc"] == pytest.approx(0.001 + 0.004)
+    assert _pozycja("AIR.PA", "EUR", 4.25)["koszty_proc"] == pytest.approx(0.001)  # siedziba w Holandii
+    assert _pozycja("VOD.L", "GBP", 5.3)["zysk_netto_proc"] == pytest.approx((0.06 - 0.016) * 0.81, abs=1e-4)
+
+
+def test_minimum_zakupu_i_cale_akcje():
+    p = _pozycja("DSV.CO", "DKK", 0.59)
+    assert p["sztuk"] == 0 and "100 DKK" in p["uwaga"]      # 59 zł > 50 zł
+    assert _pozycja("VOLV-B.ST", "SEK", 0.39)["sztuk"] > 0  # 39 zł
+    assert _pozycja("ITV.L", "GBP", 5.3, cale=True)["sztuk"] == 9  # 50 / (5,30 * 1,01)
+
+
+def test_widelki_tanich_akcji_w_funtach_nie_gubia_dokladnosci():
+    from okazje.sygnaly import Kandydat, policz_widelki
+    k = Kandydat(ticker="VOD.L", rynek="EU", waluta="GBP", sygnaly=["C"], fakty={
+        "kurs": 0.8123, "zmiana_1s": -0.12, "zmiana_20s": -0.1, "atr14": 0.011, "atr20": 0.011})
+    policz_widelki(k)
+    assert k.widelki["strefa_do"] == 0.8123 and k.widelki["strefa_od"] == 0.8068
+
+
+def test_run_nowe_rynki_w_raporcie(monkeypatch, tmp_path):
     from okazje import kontekst, run
-    fakty = {"kurs": 80.0, "zmiana_1s": -0.15, "zmiana_20s": -0.1, "obrot_20s": 5e7, "atr14": 2.0, "atr20": 2.0,
+    fakty = {"kurs": 80.0, "zmiana_1s": -0.15, "zmiana_20s": -0.1, "obrot_20s": 9e6, "atr14": 2.0, "atr20": 2.0,
              "data_notowania": "2026-12-24", "od_szczytu_52t": -0.2}
     spokoj = {**fakty, "zmiana_1s": 0.0, "zmiana_20s": 0.0}
     monkeypatch.delenv("SEC_USER_AGENT", raising=False)
     monkeypatch.setattr(run, "KATALOG", tmp_path)
     monkeypatch.setattr(run.konfig, "wczytaj", lambda _: {
-        "kapital": {"waluta": "PLN", "kwota_na_pomysl": 50, "ulamkowe_poza_gpw": True, "koszt_przewalutowania": 0.005,
-                    "subkonta_walutowe": ["USD"], "min_zysk_netto": 0.02},
+        "kapital": KAPITAL,
         "progi": {"przecena_1_sesja": -0.1, "przecena_20_sesji": -0.2, "plynnosc_min_usd": 1e6,
-                  "insider_okno_dni": 30, "flagi_okno_dni": 90},
-        "uniwersum": {"usa": "sp500", "usa_srednie": "sp400"}})
+                  "plynnosc_min_pln": 1e6, "plynnosc_min_eur": 1e6, "insider_okno_dni": 30, "flagi_okno_dni": 90},
+        "uniwersum": {"usa": "sp500", "usa_srednie": "sp400", "stoxx": ["VOLV-B.ST", "VOD.L"]}})
     monkeypatch.setattr(ceny, "sklad_sp500", lambda: ["DUZA"])
-    monkeypatch.setattr(ceny, "sklad_sp400", lambda: ["SREDNIA", "WYNIKI"])
-    monkeypatch.setattr(ceny, "kurs_pln", lambda _: 4.0)
+    monkeypatch.setattr(ceny, "sklad_sp400", lambda: ["SREDNIA"])
+    monkeypatch.setattr(ceny, "kurs_pln", lambda w: ceny.KURS_ZAPASOWY_PLN[w])
     monkeypatch.setattr(ceny, "pobierz", lambda lista, **_: (
-        {x: dict(fakty if x[0] in ("DUZA", "SREDNIA", "WYNIKI") else spokoj) for x in lista}, []))
+        {x: dict(spokoj if x[0] in ("SPY", "^VIX", "^STOXX50E", "ETFBW20TR") else fakty) for x in lista}, []))
     monkeypatch.setattr(kontekst, "dane_spolki", lambda s, z_historia=False: {
-        "sektor": "", "branza": "", "data_wynikow": "", "finanse": {},
-        "wyniki_przeszle": ["2026-12-24"] if s == "WYNIKI" else []})
+        "sektor": "", "branza": "", "data_wynikow": "", "finanse": {}, "wyniki_przeszle": []})
     w = run.main()
-    assert [k["ticker"] for k in w["kandydaci"]] == ["DUZA"]
-    assert [(k["ticker"], k["poziom"]) for k in w["cien_srednich"]] == [("SREDNIA", "kup")]
-    assert w["odrzucone_przeceny"] == [] and w["cien_plynnosci"] == []
+    grupy = {k["ticker"]: (k["grupa"], k["waluta"]) for k in w["kandydaci"]}
+    # 9 mln SEK dziennego obrotu to tylko 0,83 mln EUR: poniżej progu
+    assert grupy == {"DUZA": ("S&P 500", "USD"), "SREDNIA": ("S&P 400", "USD"), "VOD.L": ("STOXX 600", "GBP")}
+    assert w["kursy_walut"]["GBPPLN"] == 5.3
 
 
-def test_proba_srednich_porownuje_z_przecenami_z_usa():
-    from okazje.ewaluacja import proba_srednich
+def test_przeceny_wg_grupy():
+    from okazje.ewaluacja import przeceny_wg_grupy
 
-    def w(t, r, data, typy=("C",)):
-        return {"ticker": t, "rynek": r, "data": data, "poziom": "kup", "typy": list(typy), "status": "ocena",
-                "okna": {"5": {"zwrot": 0.01, "przewaga": 0.0}, "20": None, "60": None}, "widelki": {"wynik": "w_toku"}}
-    p = proba_srednich([w("LYB", "USA", "2026-12-29"), w("KTY", "GPW", "2026-12-29"), w("BG", "USA", "2026-12-29", ("B",)),
-                        w("NVR", "USA", "2026-12-24")], [w("GAP", "USA", "2026-12-29")])
-    assert p["A_sp500"]["sygnalow"] == 1 and p["B_sp400"]["sygnalow"] == 1
+    def w(grupa, data, typy=("C",)):
+        return {"ticker": "X", "rynek": "USA", "grupa": grupa, "data": data, "poziom": "kup", "typy": list(typy),
+                "status": "ocena", "okna": {"5": {"zwrot": 0.01, "przewaga": 0.0}, "20": None, "60": None},
+                "widelki": {"wynik": "w_toku"}}
+    g = przeceny_wg_grupy([w("S&P 500", "2026-12-29"), w("S&P 400", "2026-12-29"), w("S&P 400", "2026-12-30"),
+                           w("S&P 500", "2026-12-29", ("B",)), w("S&P 500", "2026-12-24")])["grupy"]
+    assert {k: v["sygnalow"] for k, v in g.items()} == {"S&P 400": 2, "S&P 500": 1}
