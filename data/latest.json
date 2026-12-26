@@ -1,7 +1,7 @@
 {
  "data": "2026-12-26",
  "wersja_regul": "v2",
- "wygenerowano": "2026-12-26T02:43:44+00:00",
+ "wygenerowano": "2026-12-26T11:23:52+00:00",
  "rynek": {
   "^VIX": {
    "data_notowania": "2026-12-24",
@@ -68,9 +68,9 @@
    "sesji_zamrozonych": 0
   }
  },
- "usdpln": 4.1478,
+ "usdpln": 4.1227,
  "kursy_walut": {
-  "USDPLN": 4.1478,
+  "USDPLN": 4.1227,
   "EURPLN": 4.4278,
   "GBPPLN": 5.2894,
   "CHFPLN": 4.7932,
@@ -348,7 +348,7 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 1.4275,
     "oplacalny": true,
-    "sztuk": 0.9019,
+    "sztuk": 0.9074,
     "wartosc_pln": 50.0,
     "strata_przy_wyjsciu_pln": 10.16,
     "uwaga": ""
@@ -409,12 +409,12 @@
     "zysk_brutto_proc": 0.0819,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.0655,
-    "zysk_netto_pln": 3.28,
+    "zysk_netto_pln": 3.27,
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 1.2869,
     "oplacalny": true,
-    "sztuk": 0.0758,
-    "wartosc_pln": 49.99,
+    "sztuk": 0.0762,
+    "wartosc_pln": 49.95,
     "strata_przy_wyjsciu_pln": 9.43,
     "uwaga": ""
    },
@@ -474,13 +474,13 @@
     "zysk_brutto_proc": 0.0518,
     "koszty_proc": 0.001,
     "zysk_netto_proc": 0.0411,
-    "zysk_netto_pln": 2.05,
+    "zysk_netto_pln": 2.04,
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.6908,
     "oplacalny": true,
     "sztuk": 0.0025,
-    "wartosc_pln": 49.92,
-    "strata_przy_wyjsciu_pln": 8.39,
+    "wartosc_pln": 49.61,
+    "strata_przy_wyjsciu_pln": 8.34,
     "uwaga": ""
    },
    "zrodla": [],
@@ -677,8 +677,8 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.8743,
     "oplacalny": true,
-    "sztuk": 0.6356,
-    "wartosc_pln": 50.0,
+    "sztuk": 0.6394,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 8.48,
     "uwaga": ""
    },
@@ -742,8 +742,8 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.7879,
     "oplacalny": true,
-    "sztuk": 0.1824,
-    "wartosc_pln": 50.0,
+    "sztuk": 0.1835,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 8.52,
     "uwaga": ""
    },
@@ -809,7 +809,7 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.6694,
     "oplacalny": true,
-    "sztuk": 0.2579,
+    "sztuk": 0.2595,
     "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 8.36,
     "uwaga": ""
@@ -874,8 +874,8 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.7379,
     "oplacalny": true,
-    "sztuk": 0.2343,
-    "wartosc_pln": 50.0,
+    "sztuk": 0.2357,
+    "wartosc_pln": 49.99,
     "strata_przy_wyjsciu_pln": 8.44,
     "uwaga": ""
    },
@@ -939,8 +939,8 @@
     "horyzont_dni": 28,
     "zysk_netto_roczny_proc": 0.913,
     "oplacalny": true,
-    "sztuk": 0.6825,
-    "wartosc_pln": 49.99,
+    "sztuk": 0.6867,
+    "wartosc_pln": 50.0,
     "strata_przy_wyjsciu_pln": 8.46,
     "uwaga": ""
    },

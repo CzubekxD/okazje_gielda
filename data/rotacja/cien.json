@@ -334,7 +334,7 @@
      "bez rotacji: SMG: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
      "bez rotacji: VFC: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)"
     ],
-    "wartosc_pln": 211.44
+    "wartosc_pln": 210.18
    },
    "bez_rotacji": {
     "zdarzenia": [
@@ -348,7 +348,7 @@
      "SMG: brak gotówki, czeka",
      "VFC: brak gotówki, czeka"
     ],
-    "wartosc_pln": 211.44
+    "wartosc_pln": 210.18
    }
   }
  ],
