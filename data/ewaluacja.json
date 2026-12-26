@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-25T11:51:58+00:00",
+ "wygenerowano": "2026-12-26T02:43:45+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -10,7 +10,7 @@
  "okno_glowne": 20,
  "kwota_na_sygnal_pln": 50.0,
  "podsumowanie": {
-  "sygnalow": 14,
+  "sygnalow": 28,
   "ocenionych_20": 0,
   "wystarczajaco": false,
   "min_sygnalow": 30,
@@ -88,7 +88,7 @@
    "cel": 2,
    "wyjscie": 1,
    "nic": 0,
-   "w_toku": 10
+   "w_toku": 24
   },
   "wg_wersji": {
    "v1": {
@@ -97,7 +97,7 @@
     "srednia_przewaga": null
    },
    "v2": {
-    "sygnalow": 4,
+    "sygnalow": 18,
     "ocenionych": 0,
     "srednia_przewaga": null
    }
@@ -106,7 +106,7 @@
    "nowa": {
     "opis": "Nowa reguła",
     "zamknietych": 4,
-    "w_toku": 6,
+    "w_toku": 15,
     "bez_wejscia": 0,
     "srednia_przewaga": -0.029977,
     "mediana_przewagi": 0.011656,
@@ -122,7 +122,7 @@
    "stara": {
     "opis": "Stara reguła",
     "zamknietych": 3,
-    "w_toku": 7,
+    "w_toku": 16,
     "bez_wejscia": 0,
     "srednia_przewaga": -0.045652,
     "mediana_przewagi": -0.006143,
@@ -138,7 +138,7 @@
    "potwierdzenie": {
     "opis": "Wejście po potwierdzeniu",
     "zamknietych": 0,
-    "w_toku": 10,
+    "w_toku": 19,
     "bez_wejscia": 0,
     "srednia_przewaga": null,
     "mediana_przewagi": null,
@@ -163,6 +163,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -267,6 +268,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -375,6 +377,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -473,6 +476,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -575,6 +579,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -675,6 +680,7 @@
    "typy": [
     "B"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -703,6 +709,7 @@
    "typy": [
     "B"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -731,6 +738,7 @@
    "typy": [
     "B"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-16",
@@ -759,6 +767,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-17",
@@ -858,6 +867,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v1",
    "status": "ocena",
    "data_wejscia": "2026-12-17",
@@ -957,6 +967,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v2",
    "status": "ocena",
    "data_wejscia": "2026-12-22",
@@ -1022,6 +1033,7 @@
    "typy": [
     "B"
    ],
+   "grupa": "",
    "wersja_regul": "v2",
    "status": "ocena",
    "data_wejscia": "2026-12-22",
@@ -1045,6 +1057,7 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
    "wersja_regul": "v2",
    "status": "ocena",
    "data_wejscia": "2026-12-24",
@@ -1096,6 +1109,451 @@
    "typy": [
     "C"
    ],
+   "grupa": "",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "BBWI",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "HUBS",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "BC.MI",
+   "rynek": "EU",
+   "waluta": "EUR",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "STOXX 600",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "BRBY.L",
+   "rynek": "EU",
+   "waluta": "GBP",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "STOXX 600",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "GAP",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "COLM",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "SMG",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "VFC",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "AVTR",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "MTDR",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "SF",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "IESC",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "CLF",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-26",
+   "poziom": "obserwuj",
+   "typy": [
+    "B"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null
+  },
+  {
+   "ticker": "PUM.DE",
+   "rynek": "EU",
+   "waluta": "EUR",
+   "data": "2026-12-26",
+   "poziom": "obserwuj_ryzyko",
+   "typy": [
+    "C"
+   ],
+   "grupa": "STOXX 600",
    "wersja_regul": "v2",
    "status": "czeka",
    "data_wejscia": null,
@@ -1320,6 +1778,56 @@
    }
   },
   "uwaga": "zwroty przed kosztami; szacowany spread A ok. 0,8%, B ok. 2%"
+ },
+ "przeceny_wg_grupy": {
+  "od": "2026-12-26",
+  "grupy": {
+   "S&P 400": {
+    "sygnalow": 6,
+    "kup": 6,
+    "weszlo": 0,
+    "okno_5": {
+     "ocenionych": 0,
+     "sredni_zwrot": null,
+     "srednia_przewaga": null
+    },
+    "okno_20": {
+     "ocenionych": 0,
+     "sredni_zwrot": null,
+     "srednia_przewaga": null
+    },
+    "widelki": {
+     "cel": 0,
+     "wyjscie": 0,
+     "nic": 0,
+     "w_toku": 6,
+     "brak": 0
+    }
+   },
+   "STOXX 600": {
+    "sygnalow": 3,
+    "kup": 2,
+    "weszlo": 0,
+    "okno_5": {
+     "ocenionych": 0,
+     "sredni_zwrot": null,
+     "srednia_przewaga": null
+    },
+    "okno_20": {
+     "ocenionych": 0,
+     "sredni_zwrot": null,
+     "srednia_przewaga": null
+    },
+    "widelki": {
+     "cel": 0,
+     "wyjscie": 0,
+     "nic": 0,
+     "w_toku": 3,
+     "brak": 0
+    }
+   }
+  },
+  "uwaga": "zwroty przed kosztami (UK, Szwajcaria i Skandynawia mają je wyższe o 1–1,5%)"
  },
  "bledy": []
 }

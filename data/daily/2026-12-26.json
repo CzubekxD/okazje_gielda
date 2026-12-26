@@ -1,0 +1,1999 @@
+{
+ "data": "2026-12-26",
+ "wersja_regul": "v2",
+ "wygenerowano": "2026-12-26T02:43:44+00:00",
+ "rynek": {
+  "^VIX": {
+   "data_notowania": "2026-12-24",
+   "kurs": 14.82,
+   "zmiana_1s": -0.0548,
+   "zmiana_5s": -0.2728,
+   "zmiana_20s": -0.447,
+   "od_szczytu_52t": -0.5871,
+   "szczyt_52t": 35.89,
+   "dolek_20s": 14.69,
+   "minimum_sesji": 14.69,
+   "maksimum_sesji": 15.69,
+   "atr14": 2.9679,
+   "atr20": 3.011,
+   "obrot_20s": 0.0,
+   "sesji_zamrozonych": 0
+  },
+  "SPY": {
+   "data_notowania": "2026-12-24",
+   "kurs": 740.23,
+   "zmiana_1s": 0.0079,
+   "zmiana_5s": 0.0293,
+   "zmiana_20s": 0.0328,
+   "od_szczytu_52t": -0.0499,
+   "szczyt_52t": 779.09,
+   "dolek_20s": 687.76,
+   "minimum_sesji": 736.27,
+   "maksimum_sesji": 740.47,
+   "atr14": 11.6814,
+   "atr20": 10.8285,
+   "obrot_20s": 37590799330.0,
+   "sesji_zamrozonych": 0
+  },
+  "ETFBW20TR": {
+   "data_notowania": "2026-12-23",
+   "kurs": 85.55,
+   "zmiana_1s": 0.0099,
+   "zmiana_5s": 0.051,
+   "zmiana_20s": 0.037,
+   "od_szczytu_52t": -0.0413,
+   "szczyt_52t": 89.24,
+   "dolek_20s": 81.16,
+   "minimum_sesji": 84.76,
+   "maksimum_sesji": 85.69,
+   "atr14": 1.53,
+   "atr20": 1.5695,
+   "obrot_20s": 2367155.0,
+   "sesji_zamrozonych": 0
+  },
+  "^STOXX50E": {
+   "data_notowania": "2026-12-24",
+   "kurs": 6257.1899,
+   "zmiana_1s": 0.0025,
+   "zmiana_5s": 0.034,
+   "zmiana_20s": 0.0403,
+   "od_szczytu_52t": -0.0449,
+   "szczyt_52t": 6551.2202,
+   "dolek_20s": 0.0,
+   "minimum_sesji": 0.0,
+   "maksimum_sesji": 0.0,
+   "atr14": 517.3492,
+   "atr20": 382.0659,
+   "obrot_20s": 129035076152.0,
+   "sesji_zamrozonych": 0
+  }
+ },
+ "usdpln": 4.1478,
+ "kursy_walut": {
+  "USDPLN": 4.1478,
+  "EURPLN": 4.4278,
+  "GBPPLN": 5.2894,
+  "CHFPLN": 4.7932,
+  "SEKPLN": 0.3878,
+  "DKKPLN": 0.5923,
+  "NOKPLN": 0.4142
+ },
+ "aktualnosc": {
+  "dane_aktualne": false,
+  "oczekiwana_sesja": {
+   "EU": "2026-12-25",
+   "GPW": "2026-12-25",
+   "USA": "2026-12-25"
+  },
+  "nieaktualne": 1537,
+  "przyklady": [
+   "11B (2026-12-23)",
+   "1AT (2026-12-23)",
+   "A (2026-12-24)",
+   "A2A.MI (2026-12-23)",
+   "AA (2026-12-24)",
+   "AAF.L (2026-12-24)",
+   "AAL (2026-12-24)",
+   "AAL.L (2026-12-24)",
+   "AALB.AS (2026-12-24)",
+   "AAON (2026-12-24)"
+  ]
+ },
+ "tapniecie_rynku": {
+  "aktywne": false,
+  "powody": [],
+  "spy_od_szczytu_52t": -0.0499,
+  "vix": 14.82
+ },
+ "odrzucone_przeceny": [
+  {
+   "ticker": "HRL",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-03",
+   "zmiana_1s": 0.0124,
+   "zmiana_20s": -0.1888
+  },
+  {
+   "ticker": "LEN",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-16",
+   "zmiana_1s": -0.0025,
+   "zmiana_20s": -0.2723
+  },
+  {
+   "ticker": "CRM",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-02",
+   "zmiana_1s": 0.0187,
+   "zmiana_20s": -0.2056
+  },
+  {
+   "ticker": "BHF",
+   "rynek": "USA",
+   "powod": "raport 8-K 2026-12-16 (pkt 1.01, 2.03, 7.01)",
+   "zmiana_1s": 0.0121,
+   "zmiana_20s": -0.3164
+  },
+  {
+   "ticker": "DKS",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-11-24",
+   "zmiana_1s": 0.0011,
+   "zmiana_20s": -0.1977
+  },
+  {
+   "ticker": "FIVE",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-02",
+   "zmiana_1s": -0.0273,
+   "zmiana_20s": -0.2143
+  },
+  {
+   "ticker": "GME",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-08",
+   "zmiana_1s": 0.0383,
+   "zmiana_20s": -0.1761
+  },
+  {
+   "ticker": "KBH",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-22",
+   "zmiana_1s": 0.0078,
+   "zmiana_20s": -0.201
+  },
+  {
+   "ticker": "M",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-02",
+   "zmiana_1s": -0.0126,
+   "zmiana_20s": -0.2533
+  },
+  {
+   "ticker": "PATH",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-03",
+   "zmiana_1s": 0.0323,
+   "zmiana_20s": -0.2528
+  },
+  {
+   "ticker": "RH",
+   "rynek": "USA",
+   "powod": "wyniki kwartalne 2026-12-10",
+   "zmiana_1s": 0.0064,
+   "zmiana_20s": -0.494
+  },
+  {
+   "ticker": "XRAY",
+   "rynek": "USA",
+   "powod": "raport 8-K 2026-12-04 (pkt 5.02)",
+   "zmiana_1s": 0.0013,
+   "zmiana_20s": -0.2027
+  }
+ ],
+ "radar": {
+  "GPW": [
+   {
+    "ticker": "ALR",
+    "kurs": 124.0,
+    "zmiana_1s": 0.0004,
+    "zmiana_20s": -0.0801,
+    "ponad_rynek_1s": -0.0095,
+    "ponad_rynek_20s": -0.1171,
+    "bliskosc": 0.586,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "MBK",
+    "kurs": 1465.5,
+    "zmiana_1s": 0.0107,
+    "zmiana_20s": -0.0669,
+    "ponad_rynek_1s": 0.0008,
+    "ponad_rynek_20s": -0.1039,
+    "bliskosc": 0.519,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "DIA",
+    "kurs": 143.5,
+    "zmiana_1s": 0.0007,
+    "zmiana_20s": -0.0559,
+    "ponad_rynek_1s": -0.0092,
+    "ponad_rynek_20s": -0.0929,
+    "bliskosc": 0.464,
+    "okno": "20s",
+    "bez_indeksu": false
+   }
+  ],
+  "EU": [
+   {
+    "ticker": "STLAP.PA",
+    "kurs": 2.9765,
+    "zmiana_1s": 0.0145,
+    "zmiana_20s": -0.1557,
+    "ponad_rynek_1s": 0.012,
+    "ponad_rynek_20s": -0.196,
+    "bliskosc": 0.98,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "BKG.L",
+    "kurs": 29.34,
+    "zmiana_1s": 0.0041,
+    "zmiana_20s": -0.1554,
+    "ponad_rynek_1s": 0.0016,
+    "ponad_rynek_20s": -0.1957,
+    "bliskosc": 0.979,
+    "okno": "20s",
+    "bez_indeksu": false
+   },
+   {
+    "ticker": "KER.PA",
+    "kurs": 151.14,
+    "zmiana_1s": 0.0076,
+    "zmiana_20s": -0.1504,
+    "ponad_rynek_1s": 0.0051,
+    "ponad_rynek_20s": -0.1907,
+    "bliskosc": 0.954,
+    "okno": "20s",
+    "bez_indeksu": false
+   }
+  ]
+ },
+ "cien_plynnosci": [],
+ "zamrozone": [
+  "PZU (GPW, kurs 73.68 od 50 sesji)"
+ ],
+ "wezwania": [],
+ "statystyki": {
+  "uniwersum": 1534,
+  "z_notowaniami": 1533,
+  "wg_rynku": {
+   "USA": {
+    "uniwersum": 893,
+    "z_notowaniami": 893,
+    "kandydaci": 15
+   },
+   "GPW": {
+    "uniwersum": 138,
+    "z_notowaniami": 138,
+    "kandydaci": 0
+   },
+   "EU": {
+    "uniwersum": 503,
+    "z_notowaniami": 502,
+    "kandydaci": 3
+   }
+  },
+  "kandydaci": 18,
+  "wg_poziomu": {
+   "kup": 10,
+   "obserwuj": 7,
+   "obserwuj_ryzyko": 1,
+   "budzik": 0
+  }
+ },
+ "kandydaci": [
+  {
+   "ticker": "BBWI",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 13.55,
+    "zmiana_1s": -0.016,
+    "zmiana_5s": -0.0571,
+    "zmiana_20s": -0.3101,
+    "od_szczytu_52t": -0.4507,
+    "szczyt_52t": 24.67,
+    "dolek_20s": 13.35,
+    "minimum_sesji": 13.51,
+    "maksimum_sesji": 13.84,
+    "atr14": 0.74,
+    "atr20": 0.7815,
+    "obrot_20s": 123104301.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.3101,
+    "spadek_ponad_rynek": -0.3429
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -31.0% w 20 sesjach, -34.3% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 13.18,
+    "strefa_do": 13.55,
+    "wyjscie_ze_strata": 11.02,
+    "cel": 14.54,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0879,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.0704,
+    "zysk_netto_pln": 3.52,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 1.4275,
+    "oplacalny": true,
+    "sztuk": 0.9019,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 10.16,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Consumer Cyclical",
+   "branza": "Specialty Retail",
+   "data_wynikow": "2027-03-03",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "HUBS",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 160.99,
+    "zmiana_1s": 0.026,
+    "zmiana_5s": -0.0097,
+    "zmiana_20s": -0.2341,
+    "od_szczytu_52t": -0.6033,
+    "szczyt_52t": 405.83,
+    "dolek_20s": 155.51,
+    "minimum_sesji": 158.11,
+    "maksimum_sesji": 161.975,
+    "atr14": 7.9236,
+    "atr20": 8.6807,
+    "obrot_20s": 200679381.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.2341,
+    "spadek_ponad_rynek": -0.2669
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -23.4% w 20 sesjach, -26.7% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 157.03,
+    "strefa_do": 160.99,
+    "wyjscie_ze_strata": 132.97,
+    "cel": 172.03,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0819,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.0655,
+    "zysk_netto_pln": 3.28,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 1.2869,
+    "oplacalny": true,
+    "sztuk": 0.0758,
+    "wartosc_pln": 49.99,
+    "strata_przy_wyjsciu_pln": 9.43,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Technology",
+   "branza": "Software - Application",
+   "data_wynikow": "2027-02-10",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "NVR",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 4857.21,
+    "zmiana_1s": 0.0059,
+    "zmiana_5s": -0.0316,
+    "zmiana_20s": -0.1927,
+    "od_szczytu_52t": -0.4001,
+    "szczyt_52t": 8097.25,
+    "dolek_20s": 4741.7402,
+    "minimum_sesji": 4789.0,
+    "maksimum_sesji": 4888.0,
+    "atr14": 174.2107,
+    "atr20": 166.0881,
+    "obrot_20s": 205719052.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1927,
+    "spadek_ponad_rynek": -0.2255
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -19.3% w 20 sesjach, -22.6% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 4770.1,
+    "strefa_do": 4857.21,
+    "wyjscie_ze_strata": 4091.61,
+    "cel": 5062.79,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0518,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.0411,
+    "zysk_netto_pln": 2.05,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.6908,
+    "oplacalny": true,
+    "sztuk": 0.0025,
+    "wartosc_pln": 49.92,
+    "strata_przy_wyjsciu_pln": 8.39,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Consumer Cyclical",
+   "branza": "Residential Construction",
+   "data_wynikow": "2027-01-27",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 500"
+  },
+  {
+   "ticker": "BC.MI",
+   "rynek": "EU",
+   "waluta": "EUR",
+   "fakty": {
+    "data_notowania": "2026-12-23",
+    "kurs": 71.46,
+    "zmiana_1s": 0.0209,
+    "zmiana_5s": -0.0075,
+    "zmiana_20s": -0.1874,
+    "od_szczytu_52t": -0.2812,
+    "szczyt_52t": 99.42,
+    "dolek_20s": 69.14,
+    "minimum_sesji": 70.0,
+    "maksimum_sesji": 71.72,
+    "atr14": 2.4729,
+    "atr20": 2.245,
+    "obrot_20s": 28863700.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0025,
+    "rynek_20s": 0.0403,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1874,
+    "spadek_ponad_rynek": -0.2277
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -18.7% w 20 sesjach, -22.8% ponad rynek (indeks +4.0%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 70.22,
+    "strefa_do": 71.46,
+    "wyjscie_ze_strata": 60.22,
+    "cel": 74.21,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0476,
+    "koszty_proc": 0.004,
+    "zysk_netto_proc": 0.0353,
+    "zysk_netto_pln": 1.76,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.5717,
+    "oplacalny": true,
+    "sztuk": 0.1592,
+    "wartosc_pln": 49.99,
+    "strata_przy_wyjsciu_pln": 8.41,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [
+    "ta sama branża (Luxury Goods) co inny pomysł dziś: BRBY.L; wybierz jeden"
+   ],
+   "sektor": "Consumer Cyclical",
+   "branza": "Luxury Goods",
+   "data_wynikow": "2027-02-22",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "STOXX 600"
+  },
+  {
+   "ticker": "BRBY.L",
+   "rynek": "EU",
+   "waluta": "GBP",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 9.84,
+    "zmiana_1s": 0.0024,
+    "zmiana_5s": -0.015,
+    "zmiana_20s": -0.1793,
+    "od_szczytu_52t": -0.2765,
+    "szczyt_52t": 13.6,
+    "dolek_20s": 9.7343,
+    "minimum_sesji": 9.8149,
+    "maksimum_sesji": 9.916,
+    "atr14": 0.3273,
+    "atr20": 0.3023,
+    "obrot_20s": 26152598,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0025,
+    "rynek_20s": 0.0403,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1793,
+    "spadek_ponad_rynek": -0.2196
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -17.9% w 20 sesjach, -22.0% ponad rynek (indeks +4.0%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 9.6763,
+    "strefa_do": 9.84,
+    "wyjscie_ze_strata": 8.2944,
+    "cel": 10.2116,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0465,
+    "koszty_proc": 0.018,
+    "zysk_netto_proc": 0.0231,
+    "zysk_netto_pln": 1.15,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.3461,
+    "oplacalny": true,
+    "sztuk": 0.9591,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 9.0,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [
+    "ta sama branża (Luxury Goods) co inny pomysł dziś: BC.MI; wybierz jeden"
+   ],
+   "sektor": "Consumer Cyclical",
+   "branza": "Luxury Goods",
+   "data_wynikow": "2027-05-13",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "STOXX 600"
+  },
+  {
+   "ticker": "GAP",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 19.15,
+    "zmiana_1s": -0.0057,
+    "zmiana_5s": -0.0309,
+    "zmiana_20s": -0.1749,
+    "od_szczytu_52t": -0.3426,
+    "szczyt_52t": 29.13,
+    "dolek_20s": 18.74,
+    "minimum_sesji": 19.08,
+    "maksimum_sesji": 19.57,
+    "atr14": 0.7421,
+    "atr20": 0.7825,
+    "obrot_20s": 129248573.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1749,
+    "spadek_ponad_rynek": -0.2077
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -17.5% w 20 sesjach, -20.8% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 18.78,
+    "strefa_do": 19.15,
+    "wyjscie_ze_strata": 16.12,
+    "cel": 20.14,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.062,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.0494,
+    "zysk_netto_pln": 2.47,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.8743,
+    "oplacalny": true,
+    "sztuk": 0.6356,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 8.48,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Consumer Cyclical",
+   "branza": "Apparel Retail",
+   "data_wynikow": "2027-03-04",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "COLM",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 66.76,
+    "zmiana_1s": 0.0109,
+    "zmiana_5s": 0.0033,
+    "zmiana_20s": -0.1733,
+    "od_szczytu_52t": -0.1758,
+    "szczyt_52t": 81.0,
+    "dolek_20s": 64.05,
+    "minimum_sesji": 65.65,
+    "maksimum_sesji": 67.15,
+    "atr14": 2.6943,
+    "atr20": 2.5235,
+    "obrot_20s": 50133786.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1733,
+    "spadek_ponad_rynek": -0.2061
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -17.3% w 20 sesjach, -20.6% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 65.41,
+    "strefa_do": 66.76,
+    "wyjscie_ze_strata": 56.17,
+    "cel": 69.87,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0573,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.0456,
+    "zysk_netto_pln": 2.28,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.7879,
+    "oplacalny": true,
+    "sztuk": 0.1824,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 8.52,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [
+    "ta sama branża (Apparel Manufacturing) co inny pomysł dziś: VFC; wybierz jeden"
+   ],
+   "sektor": "Consumer Cyclical",
+   "branza": "Apparel Manufacturing",
+   "data_wynikow": "2027-02-02",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "LYB",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 47.13,
+    "zmiana_1s": 0.0071,
+    "zmiana_5s": 0.0135,
+    "zmiana_20s": -0.1726,
+    "od_szczytu_52t": -0.4279,
+    "szczyt_52t": 82.38,
+    "dolek_20s": 44.39,
+    "minimum_sesji": 46.84,
+    "maksimum_sesji": 47.3,
+    "atr14": 1.6071,
+    "atr20": 1.576,
+    "obrot_20s": 307940467.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1726,
+    "spadek_ponad_rynek": -0.2054
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -17.3% w 20 sesjach, -20.5% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 46.33,
+    "strefa_do": 47.13,
+    "wyjscie_ze_strata": 39.72,
+    "cel": 49.09,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0505,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.0401,
+    "zysk_netto_pln": 2.0,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.6694,
+    "oplacalny": true,
+    "sztuk": 0.2579,
+    "wartosc_pln": 49.99,
+    "strata_przy_wyjsciu_pln": 8.36,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Basic Materials",
+   "branza": "Specialty Chemicals",
+   "data_wynikow": "2027-01-29",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 500"
+  },
+  {
+   "ticker": "SMG",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 51.93,
+    "zmiana_1s": 0.0139,
+    "zmiana_5s": 0.0204,
+    "zmiana_20s": -0.1699,
+    "od_szczytu_52t": -0.2932,
+    "szczyt_52t": 73.47,
+    "dolek_20s": 50.38,
+    "minimum_sesji": 51.2,
+    "maksimum_sesji": 52.16,
+    "atr14": 1.9421,
+    "atr20": 1.935,
+    "obrot_20s": 47851002.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1699,
+    "spadek_ponad_rynek": -0.2027
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -17.0% w 20 sesjach, -20.3% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 50.96,
+    "strefa_do": 51.93,
+    "wyjscie_ze_strata": 43.73,
+    "cel": 54.35,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0565,
+    "koszty_proc": 0.003,
+    "zysk_netto_proc": 0.0433,
+    "zysk_netto_pln": 2.17,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.7379,
+    "oplacalny": true,
+    "sztuk": 0.2343,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 8.44,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Basic Materials",
+   "branza": "Agricultural Inputs",
+   "data_wynikow": "2027-01-27",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "VFC",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 17.83,
+    "zmiana_1s": 0.0119,
+    "zmiana_5s": -0.01,
+    "zmiana_20s": -0.1695,
+    "od_szczytu_52t": -0.1987,
+    "szczyt_52t": 22.25,
+    "dolek_20s": 17.18,
+    "minimum_sesji": 17.58,
+    "maksimum_sesji": 17.95,
+    "atr14": 0.6771,
+    "atr20": 0.7505,
+    "obrot_20s": 153317808.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1695,
+    "spadek_ponad_rynek": -0.2023
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -17.0% w 20 sesjach, -20.2% ponad rynek (indeks +3.3%)"
+   ],
+   "flagi": [],
+   "insiderzy": [],
+   "poziom": "kup",
+   "widelki": {
+    "strefa_od": 17.49,
+    "strefa_do": 17.83,
+    "wyjscie_ze_strata": 15.01,
+    "cel": 18.79,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.064,
+    "koszty_proc": 0.001,
+    "zysk_netto_proc": 0.051,
+    "zysk_netto_pln": 2.55,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.913,
+    "oplacalny": true,
+    "sztuk": 0.6825,
+    "wartosc_pln": 49.99,
+    "strata_przy_wyjsciu_pln": 8.46,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [
+    "ta sama branża (Apparel Manufacturing) co inny pomysł dziś: COLM; wybierz jeden"
+   ],
+   "sektor": "Consumer Cyclical",
+   "branza": "Apparel Manufacturing",
+   "data_wynikow": "2027-01-27",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "AVTR",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 14.1,
+    "zmiana_1s": 0.0064,
+    "zmiana_5s": 0.0352,
+    "zmiana_20s": -0.0556,
+    "od_szczytu_52t": -0.1845,
+    "szczyt_52t": 17.29,
+    "dolek_20s": 12.94,
+    "minimum_sesji": 13.935,
+    "maksimum_sesji": 14.129,
+    "atr14": 0.4367,
+    "atr20": 0.4392,
+    "obrot_20s": 114752356.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   },
+   "sygnaly": [
+    "B"
+   ],
+   "powody": [
+    "2 insiderów kupił(o) akcje za 2 964 094 USD w 30 dni"
+   ],
+   "flagi": [],
+   "insiderzy": [
+    {
+     "osoba": "MEHRA SANJEEV K",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-08",
+     "kod": "P",
+     "akcje": 102047.0,
+     "cena": 14.25,
+     "wartosc_usd": 1454169.75,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-09",
+     "link": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/wk-form4_1796854217.xml"
+    },
+    {
+     "osoba": "MEHRA SANJEEV K",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-09",
+     "kod": "P",
+     "akcje": 97953.0,
+     "cena": 13.96,
+     "wartosc_usd": 1367423.88,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-09",
+     "link": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/wk-form4_1796854217.xml"
+    },
+    {
+     "osoba": "LUCIER GREGORY T",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-08",
+     "kod": "P",
+     "akcje": 10000.0,
+     "cena": 14.25,
+     "wartosc_usd": 142500.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-09",
+     "link": "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000003/wk-form4_1796853952.xml"
+    }
+   ],
+   "poziom": "obserwuj",
+   "widelki": {},
+   "pozycja": {},
+   "zrodla": [
+    "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000003/wk-form4_1796853952.xml",
+    "https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/wk-form4_1796854217.xml"
+   ],
+   "ostrzezenia": [],
+   "sektor": "Healthcare",
+   "branza": "Medical Instruments & Supplies",
+   "data_wynikow": "2027-02-10",
+   "insider": {
+    "srednia_cena": 14.12,
+    "kurs_vs_insider": -0.0011
+   },
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "MTDR",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 45.35,
+    "zmiana_1s": 0.013,
+    "zmiana_5s": 0.0631,
+    "zmiana_20s": -0.054,
+    "od_szczytu_52t": -0.3071,
+    "szczyt_52t": 65.45,
+    "dolek_20s": 41.54,
+    "minimum_sesji": 44.56,
+    "maksimum_sesji": 45.58,
+    "atr14": 1.4843,
+    "atr20": 1.599,
+    "obrot_20s": 85002506.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   },
+   "sygnaly": [
+    "B"
+   ],
+   "powody": [
+    "prezes/CFO kupił(o) akcje za 1 489 162 USD w 30 dni"
+   ],
+   "flagi": [],
+   "insiderzy": [
+    {
+     "osoba": "Baty Robert Gaines",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-18",
+     "kod": "P",
+     "akcje": 700.0,
+     "cena": 42.85,
+     "wartosc_usd": 29995.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-22",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000168849026000009/wk-form4_1797975151.xml"
+    },
+    {
+     "osoba": "Ehrman Monika U",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-14",
+     "kod": "P",
+     "akcje": 425.0,
+     "cena": 42.93,
+     "wartosc_usd": 18245.25,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-16",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000178687726000009/wk-form4_1797424429.xml"
+    },
+    {
+     "osoba": "Foran Joseph Wm",
+     "funkcja": "Chairman and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-14",
+     "kod": "P",
+     "akcje": 2500.0,
+     "cena": 42.59,
+     "wartosc_usd": 106475.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-16",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000047/wk-form4_1797424386.xml"
+    },
+    {
+     "osoba": "Foran Joseph Wm",
+     "funkcja": "Chairman and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-15",
+     "kod": "P",
+     "akcje": 2000.0,
+     "cena": 42.0,
+     "wartosc_usd": 84000.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-16",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000047/wk-form4_1797424386.xml"
+    },
+    {
+     "osoba": "Colodney Benjamin T",
+     "funkcja": "SVP & Chief Accounting Officer",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-11",
+     "kod": "P",
+     "akcje": 250.0,
+     "cena": 42.99,
+     "wartosc_usd": 10747.5,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-15",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000207475526000010/wk-form4_1797370682.xml"
+    },
+    {
+     "osoba": "Colodney Benjamin T",
+     "funkcja": "SVP & Chief Accounting Officer",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-11",
+     "kod": "P",
+     "akcje": 200.0,
+     "cena": 42.77,
+     "wartosc_usd": 8554.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-15",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000207475526000010/wk-form4_1797370682.xml"
+    },
+    {
+     "osoba": "Appel Shelley F",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-14",
+     "kod": "P",
+     "akcje": 883.0,
+     "cena": 43.0,
+     "wartosc_usd": 37969.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-15",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000198119326000009/wk-form4_1797370629.xml"
+    },
+    {
+     "osoba": "Appel Shelley F",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-14",
+     "kod": "P",
+     "akcje": 88.0,
+     "cena": 43.2,
+     "wartosc_usd": 3801.6,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-15",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000198119326000009/wk-form4_1797370629.xml"
+    },
+    {
+     "osoba": "Appel Shelley F",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-15",
+     "kod": "P",
+     "akcje": 50.0,
+     "cena": 42.65,
+     "wartosc_usd": 2132.5,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-15",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000198119326000009/wk-form4_1797370629.xml"
+    },
+    {
+     "osoba": "Stetson Glenn W",
+     "funkcja": "EVP and COO",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-11",
+     "kod": "P",
+     "akcje": 750.0,
+     "cena": 43.22,
+     "wartosc_usd": 32415.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-15",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000202028926000011/wk-form4_1797338155.xml"
+    },
+    {
+     "osoba": "Elsener William Thomas",
+     "funkcja": "EVP, Reservoir Engineering",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-11",
+     "kod": "P",
+     "akcje": 900.0,
+     "cena": 43.8,
+     "wartosc_usd": 39420.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-14",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000193469226000010/wk-form4_1797282927.xml"
+    },
+    {
+     "osoba": "Foran Joseph Wm",
+     "funkcja": "Chairman and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-10",
+     "kod": "P",
+     "akcje": 2500.0,
+     "cena": 47.28,
+     "wartosc_usd": 118200.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-14",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000045/wk-form4_1797252335.xml"
+    },
+    {
+     "osoba": "Foran Joseph Wm",
+     "funkcja": "Chairman and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-11",
+     "kod": "P",
+     "akcje": 12000.0,
+     "cena": 43.62,
+     "wartosc_usd": 523440.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-14",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000045/wk-form4_1797252335.xml"
+    },
+    {
+     "osoba": "Ward Susan M",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-09",
+     "kod": "P",
+     "akcje": 5000.0,
+     "cena": 47.9,
+     "wartosc_usd": 239500.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-10",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000162318726000005/wk-form4_1796938845.xml"
+    },
+    {
+     "osoba": "Foran Joseph Wm",
+     "funkcja": "Chairman and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-09",
+     "kod": "P",
+     "akcje": 2000.0,
+     "cena": 47.74,
+     "wartosc_usd": 95480.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-10",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000043/wk-form4_1796906175.xml"
+    },
+    {
+     "osoba": "Erman Bryan A",
+     "funkcja": "President",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-09",
+     "kod": "P",
+     "akcje": 495.0,
+     "cena": 47.92,
+     "wartosc_usd": 23720.4,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-09",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000201575426000005/wk-form4_1796854084.xml"
+    },
+    {
+     "osoba": "Foran Joseph Wm",
+     "funkcja": "Chairman and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-01",
+     "kod": "P",
+     "akcje": 2270.0,
+     "cena": 50.69,
+     "wartosc_usd": 115066.3,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-02",
+     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000040/wk-form4_1796247174.xml"
+    }
+   ],
+   "poziom": "obserwuj",
+   "widelki": {},
+   "pozycja": {},
+   "zrodla": [
+    "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000040/wk-form4_1796247174.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000043/wk-form4_1796906175.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000045/wk-form4_1797252335.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000047/wk-form4_1797424386.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000162318726000005/wk-form4_1796938845.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000168849026000009/wk-form4_1797975151.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000178687726000009/wk-form4_1797424429.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000193469226000010/wk-form4_1797282927.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000198119326000009/wk-form4_1797370629.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000201575426000005/wk-form4_1796854084.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000202028926000011/wk-form4_1797338155.xml",
+    "https://www.sec.gov/Archives/edgar/data/1520006/000207475526000010/wk-form4_1797370682.xml"
+   ],
+   "ostrzezenia": [],
+   "sektor": "Energy",
+   "branza": "Oil & Gas E&P",
+   "data_wynikow": "2027-02-23",
+   "insider": {
+    "srednia_cena": 45.26,
+    "kurs_vs_insider": 0.0021
+   },
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "SF",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 64.98,
+    "zmiana_1s": 0.0037,
+    "zmiana_5s": 0.0164,
+    "zmiana_20s": -0.0539,
+    "od_szczytu_52t": -0.2684,
+    "szczyt_52t": 88.8133,
+    "dolek_20s": 61.81,
+    "minimum_sesji": 64.41,
+    "maksimum_sesji": 65.22,
+    "atr14": 1.4964,
+    "atr20": 1.4215,
+    "obrot_20s": 96013279.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   },
+   "sygnaly": [
+    "B"
+   ],
+   "powody": [
+    "prezes/CFO kupił(o) akcje za 1 000 000 USD w 30 dni"
+   ],
+   "flagi": [],
+   "insiderzy": [
+    {
+     "osoba": "KRUSZEWSKI RONALD J",
+     "funkcja": "Chief Executive Officer",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-11",
+     "kod": "P",
+     "akcje": 16000.0,
+     "cena": 62.5,
+     "wartosc_usd": 1000000.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-11",
+     "link": "https://www.sec.gov/Archives/edgar/data/720672/000119312526494199/ownership.xml"
+    }
+   ],
+   "poziom": "obserwuj",
+   "widelki": {},
+   "pozycja": {},
+   "zrodla": [
+    "https://www.sec.gov/Archives/edgar/data/720672/000119312526494199/ownership.xml"
+   ],
+   "ostrzezenia": [],
+   "sektor": "Financial Services",
+   "branza": "Capital Markets",
+   "data_wynikow": "2027-01-27",
+   "insider": {
+    "srednia_cena": 62.5,
+    "kurs_vs_insider": 0.0397
+   },
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "BG",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 87.81,
+    "zmiana_1s": 0.0046,
+    "zmiana_5s": -0.0007,
+    "zmiana_20s": -0.0039,
+    "od_szczytu_52t": -0.3318,
+    "szczyt_52t": 131.41,
+    "dolek_20s": 85.56,
+    "minimum_sesji": 87.36,
+    "maksimum_sesji": 88.2,
+    "atr14": 2.1021,
+    "atr20": 2.2845,
+    "obrot_20s": 123325615.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   },
+   "sygnaly": [
+    "B"
+   ],
+   "powody": [
+    "2 insiderów kupił(o) akcje za 661 667 USD w 30 dni"
+   ],
+   "flagi": [],
+   "insiderzy": [
+    {
+     "osoba": "Isman Adrian",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-14",
+     "kod": "P",
+     "akcje": 800.0,
+     "cena": 87.75,
+     "wartosc_usd": 70200.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-16",
+     "link": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026079705/wk-form4_1797455067.xml"
+    },
+    {
+     "osoba": "Isman Adrian",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-09",
+     "kod": "P",
+     "akcje": 1700.0,
+     "cena": 88.01,
+     "wartosc_usd": 149617.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-11",
+     "link": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026078612/wk-form4_1797023155.xml"
+    },
+    {
+     "osoba": "Mahoney Christopher",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-11-25",
+     "kod": "P",
+     "akcje": 5000.0,
+     "cena": 88.37,
+     "wartosc_usd": 441850.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-11-30",
+     "link": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026076221/wk-form4_1796073011.xml"
+    }
+   ],
+   "poziom": "obserwuj",
+   "widelki": {},
+   "pozycja": {},
+   "zrodla": [
+    "https://www.sec.gov/Archives/edgar/data/1996862/000162828026076221/wk-form4_1796073011.xml",
+    "https://www.sec.gov/Archives/edgar/data/1996862/000162828026078612/wk-form4_1797023155.xml",
+    "https://www.sec.gov/Archives/edgar/data/1996862/000162828026079705/wk-form4_1797455067.xml"
+   ],
+   "ostrzezenia": [],
+   "sektor": "Consumer Defensive",
+   "branza": "Farm Products",
+   "data_wynikow": "2027-02-03",
+   "insider": {
+    "srednia_cena": 88.22,
+    "kurs_vs_insider": -0.0047
+   },
+   "wersja_regul": "v2",
+   "grupa": "S&P 500"
+  },
+  {
+   "ticker": "IESC",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 178.02,
+    "zmiana_1s": -0.0187,
+    "zmiana_5s": -0.029,
+    "zmiana_20s": 0.0351,
+    "od_szczytu_52t": -0.5516,
+    "szczyt_52t": 396.98,
+    "dolek_20s": 170.67,
+    "minimum_sesji": 177.25,
+    "maksimum_sesji": 182.25,
+    "atr14": 8.3879,
+    "atr20": 9.156,
+    "obrot_20s": 73196547.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   },
+   "sygnaly": [
+    "B"
+   ],
+   "powody": [
+    "prezes/CFO kupił(o) akcje za 2 093 050 USD w 30 dni"
+   ],
+   "flagi": [],
+   "insiderzy": [
+    {
+     "osoba": "Fouts John Louis",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-16",
+     "kod": "P",
+     "akcje": 2500.0,
+     "cena": 177.98,
+     "wartosc_usd": 444950.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-18",
+     "link": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/wk-form4_1797632731.xml"
+    },
+    {
+     "osoba": "Fouts John Louis",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-12-07",
+     "kod": "P",
+     "akcje": 2500.0,
+     "cena": 187.39,
+     "wartosc_usd": 468475.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-09",
+     "link": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000007/wk-form4_1796854758.xml"
+    },
+    {
+     "osoba": "Fouts John Louis",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-11-30",
+     "kod": "P",
+     "akcje": 2500.0,
+     "cena": 194.19,
+     "wartosc_usd": 485475.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-02",
+     "link": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000202/wk-form4_1796250293.xml"
+    },
+    {
+     "osoba": "Simmes Matthew J",
+     "funkcja": "President and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-11-24",
+     "kod": "P",
+     "akcje": 247.0,
+     "cena": 166.6,
+     "wartosc_usd": 41150.2,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-11-27",
+     "link": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000200/wk-form4_1795816697.xml"
+    },
+    {
+     "osoba": "Gendell David B.",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-11-24",
+     "kod": "P",
+     "akcje": 3000.0,
+     "cena": 163.0,
+     "wartosc_usd": 489000.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-11-27",
+     "link": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000191/wk-form4_1795816406.xml"
+    },
+    {
+     "osoba": "Gendell David B.",
+     "funkcja": "Director",
+     "ceo_cfo": false,
+     "data_transakcji": "2026-11-24",
+     "kod": "P",
+     "akcje": 1000.0,
+     "cena": 164.0,
+     "wartosc_usd": 164000.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-11-27",
+     "link": "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000191/wk-form4_1795816406.xml"
+    }
+   ],
+   "poziom": "obserwuj",
+   "widelki": {},
+   "pozycja": {},
+   "zrodla": [
+    "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000191/wk-form4_1795816406.xml",
+    "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000200/wk-form4_1795816697.xml",
+    "https://www.sec.gov/Archives/edgar/data/1048268/000104826826000202/wk-form4_1796250293.xml",
+    "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000007/wk-form4_1796854758.xml",
+    "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/wk-form4_1797632731.xml"
+   ],
+   "ostrzezenia": [],
+   "sektor": "Industrials",
+   "branza": "Engineering & Construction",
+   "data_wynikow": "2027-01-29",
+   "insider": {
+    "srednia_cena": 179.03,
+    "kurs_vs_insider": -0.0056
+   },
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "MCHP",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 67.3,
+    "zmiana_1s": 0.0067,
+    "zmiana_5s": 0.0582,
+    "zmiana_20s": 0.1672,
+    "od_szczytu_52t": -0.3461,
+    "szczyt_52t": 102.92,
+    "dolek_20s": 56.58,
+    "minimum_sesji": 66.34,
+    "maksimum_sesji": 68.09,
+    "atr14": 2.8429,
+    "atr20": 3.071,
+    "obrot_20s": 1001635517.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   },
+   "sygnaly": [
+    "B"
+   ],
+   "powody": [
+    "prezes/CFO kupił(o) akcje za 1 977 600 USD w 30 dni"
+   ],
+   "flagi": [],
+   "insiderzy": [
+    {
+     "osoba": "Sanghi Steve",
+     "funkcja": "President, CEO and Chair of Bd",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-18",
+     "kod": "P",
+     "akcje": 30000.0,
+     "cena": 63.8,
+     "wartosc_usd": 1914000.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-21",
+     "link": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/wk-form4_1797889983.xml"
+    },
+    {
+     "osoba": "Sanghi Steve",
+     "funkcja": "President, CEO and Chair of Bd",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-18",
+     "kod": "P",
+     "akcje": 1000.0,
+     "cena": 63.6,
+     "wartosc_usd": 63600.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-21",
+     "link": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/wk-form4_1797889983.xml"
+    }
+   ],
+   "poziom": "obserwuj",
+   "widelki": {},
+   "pozycja": {},
+   "zrodla": [
+    "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/wk-form4_1797889983.xml"
+   ],
+   "ostrzezenia": [],
+   "sektor": "Technology",
+   "branza": "Semiconductors",
+   "data_wynikow": "2027-02-04",
+   "insider": {
+    "srednia_cena": 63.79,
+    "kurs_vs_insider": 0.055
+   },
+   "wersja_regul": "v2",
+   "grupa": "S&P 500"
+  },
+  {
+   "ticker": "CLF",
+   "rynek": "USA",
+   "waluta": "USD",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 13.65,
+    "zmiana_1s": 0.0119,
+    "zmiana_5s": 0.2477,
+    "zmiana_20s": 0.2112,
+    "od_szczytu_52t": -0.0954,
+    "szczyt_52t": 15.09,
+    "dolek_20s": 9.88,
+    "minimum_sesji": 13.38,
+    "maksimum_sesji": 13.68,
+    "atr14": 0.61,
+    "atr20": 0.6355,
+    "obrot_20s": 216474124.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   },
+   "sygnaly": [
+    "B"
+   ],
+   "powody": [
+    "prezes/CFO kupił(o) akcje za 2 827 376 USD w 30 dni"
+   ],
+   "flagi": [],
+   "insiderzy": [
+    {
+     "osoba": "Goncalves Celso L Jr",
+     "funkcja": "President and CFO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-15",
+     "kod": "P",
+     "akcje": 50000.0,
+     "cena": 10.2175,
+     "wartosc_usd": 510875.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-16",
+     "link": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000127/wk-form4_1797430663.xml"
+    },
+    {
+     "osoba": "Koci Keith",
+     "funkcja": "EVP & President, CC Services",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-10",
+     "kod": "P",
+     "akcje": 8900.0,
+     "cena": 11.19,
+     "wartosc_usd": 99591.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-10",
+     "link": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000125/wk-form4_1796919387.xml"
+    },
+    {
+     "osoba": "GONCALVES LOURENCO",
+     "funkcja": "Chairman and CEO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-10",
+     "kod": "P",
+     "akcje": 100000.0,
+     "cena": 11.1287,
+     "wartosc_usd": 1112870.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-10",
+     "link": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000123/wk-form4_1796919273.xml"
+    },
+    {
+     "osoba": "Goncalves Celso L Jr",
+     "funkcja": "President and CFO",
+     "ceo_cfo": true,
+     "data_transakcji": "2026-12-10",
+     "kod": "P",
+     "akcje": 100000.0,
+     "cena": 11.0404,
+     "wartosc_usd": 1104040.0,
+     "plan_10b5_1": false,
+     "data_zgloszenia": "2026-12-10",
+     "link": "https://www.sec.gov/Archives/edgar/data/764065/000076406526000121/wk-form4_1796919185.xml"
+    }
+   ],
+   "poziom": "obserwuj",
+   "widelki": {},
+   "pozycja": {},
+   "zrodla": [
+    "https://www.sec.gov/Archives/edgar/data/764065/000076406526000121/wk-form4_1796919185.xml",
+    "https://www.sec.gov/Archives/edgar/data/764065/000076406526000123/wk-form4_1796919273.xml",
+    "https://www.sec.gov/Archives/edgar/data/764065/000076406526000125/wk-form4_1796919387.xml",
+    "https://www.sec.gov/Archives/edgar/data/764065/000076406526000127/wk-form4_1797430663.xml"
+   ],
+   "ostrzezenia": [],
+   "sektor": "Basic Materials",
+   "branza": "Steel",
+   "data_wynikow": "2027-02-08",
+   "insider": {
+    "srednia_cena": 10.93,
+    "kurs_vs_insider": 0.2487
+   },
+   "wersja_regul": "v2",
+   "grupa": "S&P 400"
+  },
+  {
+   "ticker": "PUM.DE",
+   "rynek": "EU",
+   "waluta": "EUR",
+   "fakty": {
+    "data_notowania": "2026-12-23",
+    "kurs": 18.44,
+    "zmiana_1s": 0.0096,
+    "zmiana_5s": 0.0077,
+    "zmiana_20s": -0.1955,
+    "od_szczytu_52t": -0.3853,
+    "szczyt_52t": 30.0,
+    "dolek_20s": 18.03,
+    "minimum_sesji": 18.35,
+    "maksimum_sesji": 18.64,
+    "atr14": 0.8321,
+    "atr20": 0.785,
+    "obrot_20s": 19410875.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0025,
+    "rynek_20s": 0.0403,
+    "rodzaj_przeceny": "20s",
+    "spadek": -0.1955,
+    "spadek_ponad_rynek": -0.2358
+   },
+   "sygnaly": [
+    "C"
+   ],
+   "powody": [
+    "spadek -19.6% w 20 sesjach, -23.6% ponad rynek (indeks +4.0%)"
+   ],
+   "flagi": [
+    "strata netto i ujemna EBITDA"
+   ],
+   "insiderzy": [],
+   "poziom": "obserwuj_ryzyko",
+   "widelki": {
+    "strefa_od": 18.02,
+    "strefa_do": 18.44,
+    "wyjscie_ze_strata": 15.5,
+    "cel": 19.41,
+    "waznosc_sesji": 5,
+    "wyjscie_czasowe_sesji": 20,
+    "horyzont_dni": 28
+   },
+   "pozycja": {
+    "zysk_brutto_proc": 0.0647,
+    "koszty_proc": 0.003,
+    "zysk_netto_proc": 0.05,
+    "zysk_netto_pln": 2.5,
+    "horyzont_dni": 28,
+    "zysk_netto_roczny_proc": 0.8889,
+    "oplacalny": true,
+    "sztuk": 0.6194,
+    "wartosc_pln": 50.0,
+    "strata_przy_wyjsciu_pln": 8.63,
+    "uwaga": ""
+   },
+   "zrodla": [],
+   "ostrzezenia": [],
+   "sektor": "Consumer Cyclical",
+   "branza": "Footwear & Accessories",
+   "data_wynikow": "2027-02-25",
+   "insider": {},
+   "wersja_regul": "v2",
+   "grupa": "STOXX 600"
+  }
+ ],
+ "otwarte_pozycje": [
+  {
+   "data": "2026-12-15",
+   "ticker": "COIN",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": 90.96,
+   "sztuk": 0.1318,
+   "waluta": "USD",
+   "typ_sygnalu": "C",
+   "poziom": "obserwuj",
+   "uwagi": "dokładna cena i sztuki z XTB; wyjście 83.40, cel 111.17",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-15"
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "ETN",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": 327.0,
+   "sztuk": 0.0387,
+   "waluta": "USD",
+   "typ_sygnalu": "B",
+   "poziom": "kup",
+   "uwagi": "zrealizowane po otwarciu 17.12 (luka w górę, powyżej strefy 309.09–321.39); TP 352.14, SL 296.79 ustawione w XTB",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-17"
+  },
+  {
+   "data": "2026-12-18",
+   "ticker": "BG",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": 87.87,
+   "sztuk": 0.1608,
+   "waluta": "USD",
+   "typ_sygnalu": "B",
+   "poziom": "kup",
+   "uwagi": "zrealizowany limit 87,87 (XTB 18.12, zrzut 23:00); wyjście 83.60, cel 94.41 (TP ustawiony w XTB na 94,41, raport podawał 96,41)",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-18"
+  }
+ ],
+ "sledzone": [
+  {
+   "data": "2026-12-15",
+   "ticker": "COIN",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": 90.96,
+   "sztuk": 0.1318,
+   "waluta": "USD",
+   "typ_sygnalu": "C",
+   "poziom": "obserwuj",
+   "uwagi": "dokładna cena i sztuki z XTB; wyjście 83.40, cel 111.17",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-15",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 101.72,
+    "zmiana_1s": 0.0355,
+    "zmiana_5s": 0.0953,
+    "zmiana_20s": -0.0193,
+    "od_szczytu_52t": -0.6024,
+    "szczyt_52t": 255.86,
+    "dolek_20s": 84.7,
+    "minimum_sesji": 99.06,
+    "maksimum_sesji": 102.96,
+    "atr14": 6.0929,
+    "atr20": 6.518,
+    "obrot_20s": 999089965.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "ticker": "ETN",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": 327.0,
+   "sztuk": 0.0387,
+   "waluta": "USD",
+   "typ_sygnalu": "B",
+   "poziom": "kup",
+   "uwagi": "zrealizowane po otwarciu 17.12 (luka w górę, powyżej strefy 309.09–321.39); TP 352.14, SL 296.79 ustawione w XTB",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-17",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 335.28,
+    "zmiana_1s": -0.0018,
+    "zmiana_5s": 0.0109,
+    "zmiana_20s": 0.055,
+    "od_szczytu_52t": -0.2711,
+    "szczyt_52t": 459.96,
+    "dolek_20s": 305.5,
+    "minimum_sesji": 334.12,
+    "maksimum_sesji": 336.81,
+    "atr14": 11.0064,
+    "atr20": 11.4015,
+    "obrot_20s": 887600122.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   }
+  },
+  {
+   "data": "2026-12-18",
+   "ticker": "BG",
+   "rynek": "USA",
+   "akcja": "kupno",
+   "cena": 87.87,
+   "sztuk": 0.1608,
+   "waluta": "USD",
+   "typ_sygnalu": "B",
+   "poziom": "kup",
+   "uwagi": "zrealizowany limit 87,87 (XTB 18.12, zrzut 23:00); wyjście 83.60, cel 94.41 (TP ustawiony w XTB na 94,41, raport podawał 96,41)",
+   "transze": 1,
+   "data_pierwszego_kupna": "2026-12-18",
+   "fakty": {
+    "data_notowania": "2026-12-24",
+    "kurs": 87.81,
+    "zmiana_1s": 0.0046,
+    "zmiana_5s": -0.0007,
+    "zmiana_20s": -0.0039,
+    "od_szczytu_52t": -0.3318,
+    "szczyt_52t": 131.41,
+    "dolek_20s": 85.56,
+    "minimum_sesji": 87.36,
+    "maksimum_sesji": 88.2,
+    "atr14": 2.1021,
+    "atr20": 2.2845,
+    "obrot_20s": 123325615.0,
+    "sesji_zamrozonych": 0,
+    "rynek_1s": 0.0079,
+    "rynek_20s": 0.0328
+   }
+  }
+ ],
+ "bledy": [
+  "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 50 sesji)",
+  "NIEAKTUALNE KURSY: 1537 walorów bez sesji {'EU': '2026-12-25', 'GPW': '2026-12-25', 'USA': '2026-12-25'} (np. 11B (2026-12-23), 1AT (2026-12-23), A (2026-12-24)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe",
+  "REC.MI: za mało notowań (1)"
+ ],
+ "liczba_bledow": 3
+}

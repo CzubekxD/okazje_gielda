@@ -324,15 +324,31 @@
    "sesja": "2026-12-24",
    "z_rotacja": {
     "zdarzenia": [
-     "bez rotacji: NVR: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)"
+     "bez rotacji: BBWI: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: HUBS: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: NVR: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: BC.MI: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: BRBY.L: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: GAP: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: COLM: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: SMG: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)",
+     "bez rotacji: VFC: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 7/20, ETN 5/126, LYB 3/20, EBAY 3/20)"
     ],
-    "wartosc_pln": 210.18
+    "wartosc_pln": 211.44
    },
    "bez_rotacji": {
     "zdarzenia": [
-     "NVR: brak gotówki, czeka"
+     "BBWI: brak gotówki, czeka",
+     "HUBS: brak gotówki, czeka",
+     "NVR: brak gotówki, czeka",
+     "BC.MI: brak gotówki, czeka",
+     "BRBY.L: brak gotówki, czeka",
+     "GAP: brak gotówki, czeka",
+     "COLM: brak gotówki, czeka",
+     "SMG: brak gotówki, czeka",
+     "VFC: brak gotówki, czeka"
     ],
-    "wartosc_pln": 210.18
+    "wartosc_pln": 211.44
    }
   }
  ],
