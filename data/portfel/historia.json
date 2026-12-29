@@ -95,10 +95,10 @@
  },
  {
   "data": "2026-12-29",
-  "razem": 209.61,
-  "wynik": 17.38,
+  "razem": 209.49,
+  "wynik": 17.37,
   "proc": 0.03832,
-  "system_proc": 0.0904,
+  "system_proc": 0.09039,
   "etf_proc": 0.06791
  }
 ]

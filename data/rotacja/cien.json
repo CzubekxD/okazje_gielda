@@ -361,12 +361,12 @@
      "bez rotacji: GAP: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)",
      "bez rotacji: NVR: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)",
      "bez rotacji: VFC: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)",
-     "bez rotacji: BC.MI: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)",
      "bez rotacji: SMG: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)",
+     "bez rotacji: BC.MI: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)",
      "bez rotacji: BRBY.L: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)",
      "bez rotacji: BKG.L: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 9/20, ETN 7/126, LYB 5/20, EBAY 5/20)"
     ],
-    "wartosc_pln": 210.04
+    "wartosc_pln": 209.89
    },
    "bez_rotacji": {
     "zdarzenia": [
@@ -376,12 +376,12 @@
      "GAP: brak gotówki, czeka",
      "NVR: brak gotówki, czeka",
      "VFC: brak gotówki, czeka",
-     "BC.MI: brak gotówki, czeka",
      "SMG: brak gotówki, czeka",
+     "BC.MI: brak gotówki, czeka",
      "BRBY.L: brak gotówki, czeka",
      "BKG.L: brak gotówki, czeka"
     ],
-    "wartosc_pln": 210.04
+    "wartosc_pln": 209.89
    }
   }
  ],

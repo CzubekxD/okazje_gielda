@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-29T04:27:59+00:00",
+ "wygenerowano": "2026-12-29T13:12:28+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -704,10 +704,10 @@
     },
     {
      "d": "2026-12-28",
-     "o": 67.6,
-     "h": 68.72,
-     "l": 67.46,
-     "c": 68.64
+     "o": 73.68,
+     "h": 73.68,
+     "l": 73.68,
+     "c": 73.68
     }
    ]
   },
@@ -899,6 +899,13 @@
      "h": 8.24,
      "l": 7.36,
      "c": 8.22
+    },
+    {
+     "d": "2026-12-28",
+     "o": 8.22,
+     "h": 9.08,
+     "l": 8.22,
+     "c": 9.08
     }
    ]
   },
@@ -962,6 +969,10 @@
      "przewaga": 0.049521
     },
     "potwierdzenie": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 1172.0,
+     "cel": 1233.0714,
+     "stop": 996.2,
      "wyjscie": "w_toku"
     }
    },
@@ -1000,6 +1011,13 @@
      "h": 1179.0,
      "l": 1146.0,
      "c": 1160.0
+    },
+    {
+     "d": "2026-12-28",
+     "o": 1172.0,
+     "h": 1187.0,
+     "l": 1163.0,
+     "c": 1180.0
     }
    ]
   },
@@ -1152,6 +1170,13 @@
      "h": 151.14,
      "l": 148.7,
      "c": 151.14
+    },
+    {
+     "d": "2026-12-28",
+     "o": 150.24,
+     "h": 152.26,
+     "l": 150.0,
+     "c": 151.88
     }
    ]
   },
@@ -1326,9 +1351,9 @@
    "grupa": "STOXX 600",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.317326,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 71.6,
    "okna": {
     "5": null,
     "20": null,
@@ -1340,16 +1365,32 @@
    "strefa_trafiona": null,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 71.6,
+     "cel": 74.9675,
+     "stop": 60.86,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 71.6,
+     "cel": 79.7,
+     "stop": 67.7506,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 71.6,
+     "h": 72.68,
+     "l": 71.52,
+     "c": 72.64
+    }
+   ]
   },
   {
    "ticker": "BRBY.L",
@@ -1863,7 +1904,7 @@
    ],
    "grupa": "Europa",
    "wersja_regul": "v2",
-   "zysk_do_ryzyka": 0.44308,
+   "zysk_do_ryzyka": 0.5,
    "status": "czeka",
    "data_wejscia": null,
    "cena_wejscia": null,
@@ -1935,9 +1976,9 @@
   },
   {
    "data": "2026-12-28",
-   "wplacone": 1300.0,
-   "system": 1316.16,
-   "spy": 1328.29
+   "wplacone": 1350.0,
+   "system": 1367.13,
+   "spy": 1378.43
   }
  ],
  "decyzje": {
@@ -2205,7 +2246,7 @@
    "STOXX 600": {
     "sygnalow": 4,
     "kup": 3,
-    "weszlo": 1,
+    "weszlo": 2,
     "okno_5": {
      "ocenionych": 0,
      "sredni_zwrot": null,
