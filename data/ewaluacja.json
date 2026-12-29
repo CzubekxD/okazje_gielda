@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-28T06:25:10+00:00",
+ "wygenerowano": "2026-12-29T04:27:59+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -10,7 +10,7 @@
  "okno_glowne": 20,
  "kwota_na_sygnal_pln": 50.0,
  "podsumowanie": {
-  "sygnalow": 28,
+  "sygnalow": 31,
   "ocenionych_20": 0,
   "wystarczajaco": false,
   "min_sygnalow": 30,
@@ -88,7 +88,7 @@
    "cel": 2,
    "wyjscie": 1,
    "nic": 0,
-   "w_toku": 24
+   "w_toku": 22
   },
   "wg_wersji": {
    "v1": {
@@ -97,7 +97,7 @@
     "srednia_przewaga": null
    },
    "v2": {
-    "sygnalow": 18,
+    "sygnalow": 21,
     "ocenionych": 0,
     "srednia_przewaga": null
    }
@@ -106,7 +106,7 @@
    "nowa": {
     "opis": "Nowa reguła",
     "zamknietych": 4,
-    "w_toku": 15,
+    "w_toku": 18,
     "bez_wejscia": 0,
     "srednia_przewaga": -0.029977,
     "mediana_przewagi": 0.011656,
@@ -122,7 +122,7 @@
    "stara": {
     "opis": "Stara reguła",
     "zamknietych": 3,
-    "w_toku": 16,
+    "w_toku": 19,
     "bez_wejscia": 0,
     "srednia_przewaga": -0.045652,
     "mediana_przewagi": -0.006143,
@@ -138,7 +138,7 @@
    "potwierdzenie": {
     "opis": "Wejście po potwierdzeniu",
     "zamknietych": 0,
-    "w_toku": 19,
+    "w_toku": 22,
     "bez_wejscia": 0,
     "srednia_przewaga": null,
     "mediana_przewagi": null,
@@ -257,6 +257,13 @@
      "h": 179.68,
      "l": 176.69,
      "c": 177.08
+    },
+    {
+     "d": "2026-12-28",
+     "o": 176.8,
+     "h": 177.75,
+     "l": 174.03,
+     "c": 175.39
     }
    ]
   },
@@ -367,6 +374,13 @@
      "h": 51.07,
      "l": 50.3,
      "c": 50.65
+    },
+    {
+     "d": "2026-12-28",
+     "o": 50.33,
+     "h": 51.09,
+     "l": 50.01,
+     "c": 51.03
     }
    ]
   },
@@ -467,6 +481,13 @@
      "h": 157.03,
      "l": 154.45,
      "c": 156.67
+    },
+    {
+     "d": "2026-12-28",
+     "o": 155.2,
+     "h": 156.07,
+     "l": 153.9,
+     "c": 156.03
     }
    ]
   },
@@ -571,6 +592,13 @@
      "h": 47.3,
      "l": 46.84,
      "c": 47.13
+    },
+    {
+     "d": "2026-12-28",
+     "o": 47.31,
+     "h": 47.61,
+     "l": 47.15,
+     "c": 47.48
     }
    ]
   },
@@ -673,6 +701,13 @@
      "h": 73.68,
      "l": 73.68,
      "c": 73.68
+    },
+    {
+     "d": "2026-12-28",
+     "o": 67.6,
+     "h": 68.72,
+     "l": 67.46,
+     "c": 68.64
     }
    ]
   },
@@ -1032,6 +1067,13 @@
      "h": 99.53,
      "l": 98.04,
      "c": 98.54
+    },
+    {
+     "d": "2026-12-28",
+     "o": 97.8,
+     "h": 98.25,
+     "l": 96.89,
+     "c": 97.47
     }
    ]
   },
@@ -1125,9 +1167,9 @@
    "grupa": "",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.345041,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 4855.5,
    "okna": {
     "5": null,
     "20": null,
@@ -1136,19 +1178,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 4855.5,
+     "cel": 5104.6322,
+     "stop": 4127.175,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 4855.5,
+     "cel": 5436.9105,
+     "stop": 4595.894,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 4855.5,
+     "h": 4882.5,
+     "l": 4804.8101,
+     "c": 4845.3398
+    }
+   ]
   },
   {
    "ticker": "BBWI",
@@ -1162,9 +1220,9 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.501066,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 13.6,
    "okna": {
     "5": null,
     "20": null,
@@ -1173,19 +1231,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 13.6,
+     "cel": 14.7723,
+     "stop": 11.2555,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 13.6,
+     "cel": 16.5953,
+     "stop": 12.44,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 13.6,
+     "h": 14.0,
+     "l": 13.38,
+     "c": 13.79
+    }
+   ]
   },
   {
    "ticker": "HUBS",
@@ -1199,9 +1273,9 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.5,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 158.13,
    "okna": {
     "5": null,
     "20": null,
@@ -1210,19 +1284,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 158.13,
+     "cel": 171.1511,
+     "stop": 132.0879,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 158.13,
+     "cel": 185.5936,
+     "stop": 149.1046,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 158.13,
+     "h": 160.07,
+     "l": 156.5,
+     "c": 159.87
+    }
+   ]
   },
   {
    "ticker": "BC.MI",
@@ -1310,9 +1400,9 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.413005,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 19.0,
    "okna": {
     "5": null,
     "20": null,
@@ -1321,19 +1411,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 19.0,
+     "cel": 20.1737,
+     "stop": 16.15,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 19.0,
+     "cel": 21.1797,
+     "stop": 18.0368,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 19.0,
+     "h": 19.37,
+     "l": 18.97,
+     "c": 18.99
+    }
+   ]
   },
   {
    "ticker": "COLM",
@@ -1347,9 +1453,9 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.381745,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 66.87,
    "okna": {
     "5": null,
     "20": null,
@@ -1361,16 +1467,32 @@
    "strefa_trafiona": null,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 66.87,
+     "cel": 70.6553,
+     "stop": 56.8395,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 66.87,
+     "cel": 73.7574,
+     "stop": 62.7028,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 66.87,
+     "h": 68.21,
+     "l": 66.87,
+     "c": 67.08
+    }
+   ]
   },
   {
    "ticker": "SMG",
@@ -1384,9 +1506,9 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.376539,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 51.75,
    "okna": {
     "5": null,
     "20": null,
@@ -1395,19 +1517,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 51.75,
+     "cel": 54.6525,
+     "stop": 43.9875,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 51.75,
+     "cel": 57.2444,
+     "stop": 49.0168,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 51.75,
+     "h": 51.85,
+     "l": 50.75,
+     "c": 51.59
+    }
+   ]
   },
   {
    "ticker": "VFC",
@@ -1421,9 +1559,9 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.426415,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 17.65,
    "okna": {
     "5": null,
     "20": null,
@@ -1432,19 +1570,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 17.65,
+     "cel": 18.7757,
+     "stop": 15.0025,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 17.65,
+     "cel": 19.6495,
+     "stop": 16.8143,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 17.65,
+     "h": 18.01,
+     "l": 17.58,
+     "c": 17.92
+    }
+   ]
   },
   {
    "ticker": "AVTR",
@@ -1458,16 +1612,16 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": null,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 14.07,
    "okna": {
     "5": null,
     "20": null,
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "brak"
    },
    "strefa_trafiona": null
   },
@@ -1483,16 +1637,16 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": null,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 45.51,
    "okna": {
     "5": null,
     "20": null,
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "brak"
    },
    "strefa_trafiona": null
   },
@@ -1508,16 +1662,16 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": null,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 64.88,
    "okna": {
     "5": null,
     "20": null,
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "brak"
    },
    "strefa_trafiona": null
   },
@@ -1533,16 +1687,16 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": null,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 176.52,
    "okna": {
     "5": null,
     "20": null,
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "brak"
    },
    "strefa_trafiona": null
   },
@@ -1558,16 +1712,16 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": null,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 13.48,
    "okna": {
     "5": null,
     "20": null,
     "60": null
    },
    "widelki": {
-    "wynik": "w_toku"
+    "wynik": "brak"
    },
    "strefa_trafiona": null
   },
@@ -1583,6 +1737,133 @@
    "grupa": "STOXX 600",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.432234,
+   "status": "ocena",
+   "data_wejscia": "2026-12-28",
+   "cena_wejscia": 18.6,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 18.6,
+     "cel": 19.7775,
+     "stop": 15.81,
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "data_wejscia": "2026-12-28",
+     "cena_wejscia": 18.6,
+     "cel": 20.6805,
+     "stop": 17.1919,
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": [
+    {
+     "d": "2026-12-28",
+     "o": 18.6,
+     "h": 18.885,
+     "l": 18.49,
+     "c": 18.605
+    }
+   ]
+  },
+  {
+   "ticker": "DKS",
+   "rynek": "USA",
+   "waluta": "USD",
+   "data": "2026-12-29",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "S&P 400",
+   "wersja_regul": "v2",
+   "zysk_do_ryzyka": 0.421913,
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "BKG.L",
+   "rynek": "EU",
+   "waluta": "GBP",
+   "data": "2026-12-29",
+   "poziom": "kup",
+   "typy": [
+    "C"
+   ],
+   "grupa": "STOXX 600",
+   "wersja_regul": "v2",
+   "zysk_do_ryzyka": 0.446389,
+   "status": "czeka",
+   "data_wejscia": null,
+   "cena_wejscia": null,
+   "okna": {
+    "5": null,
+    "20": null,
+    "60": null
+   },
+   "widelki": {
+    "wynik": "w_toku"
+   },
+   "strefa_trafiona": null,
+   "warianty": {
+    "nowa": {
+     "wyjscie": "w_toku"
+    },
+    "stara": {
+     "wyjscie": "w_toku"
+    },
+    "potwierdzenie": {
+     "wyjscie": "w_toku"
+    }
+   },
+   "sciezka": []
+  },
+  {
+   "ticker": "STLAP.PA",
+   "rynek": "EU",
+   "waluta": "EUR",
+   "data": "2026-12-29",
+   "poziom": "obserwuj_ryzyko",
+   "typy": [
+    "C"
+   ],
+   "grupa": "Europa",
+   "wersja_regul": "v2",
+   "zysk_do_ryzyka": 0.44308,
    "status": "czeka",
    "data_wejscia": null,
    "cena_wejscia": null,
@@ -1651,6 +1932,12 @@
    "wplacone": 650.0,
    "system": 664.99,
    "spy": 680.18
+  },
+  {
+   "data": "2026-12-28",
+   "wplacone": 1300.0,
+   "system": 1316.16,
+   "spy": 1328.29
   }
  ],
  "decyzje": {
@@ -1678,9 +1965,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": 0.118294,
-    "zwrot_spy": 0.055737,
-    "przewaga": 0.062557
+    "zwrot": 0.078276,
+    "zwrot_spy": 0.053384,
+    "przewaga": 0.024892
    },
    {
     "ticker": "ETN",
@@ -1690,9 +1977,9 @@
     "cena": 327.0,
     "sztuk": 0.0387,
     "otwarta": true,
-    "zwrot": 0.025321,
-    "zwrot_spy": 0.050106,
-    "przewaga": -0.024785
+    "zwrot": 0.027737,
+    "zwrot_spy": 0.047765,
+    "przewaga": -0.020028
    },
    {
     "ticker": "BG",
@@ -1702,9 +1989,9 @@
     "cena": 87.87,
     "sztuk": 0.1608,
     "otwarta": true,
-    "zwrot": -0.000683,
-    "zwrot_spy": 0.032442,
-    "przewaga": -0.033125
+    "zwrot": 0.013884,
+    "zwrot_spy": 0.030141,
+    "przewaga": -0.016257
    }
   ],
   "seria": [
@@ -1755,6 +2042,12 @@
     "wplacone": 50.76,
     "ty": 55.1842,
     "spy": 52.8322
+   },
+   {
+    "data": "2026-12-28",
+    "wplacone": 50.76,
+    "ty": 54.9409,
+    "spy": 52.7419
    }
   ]
  },
@@ -1810,7 +2103,7 @@
  "proba_zysku_do_ryzyka": {
   "prog": 0.35,
   "zostaje": {
-   "sygnalow": 7,
+   "sygnalow": 9,
    "tickery": [
     "EBAY",
     "BBWI",
@@ -1818,11 +2111,13 @@
     "GAP",
     "COLM",
     "SMG",
-    "VFC"
+    "VFC",
+    "DKS",
+    "BKG.L"
    ],
    "opis": "Nowa reguła",
    "zamknietych": 0,
-   "w_toku": 7,
+   "w_toku": 9,
    "bez_wejscia": 0,
    "srednia_przewaga": null,
    "mediana_przewagi": null,
@@ -1863,9 +2158,9 @@
  "przeceny_wg_grupy": {
   "od": "2026-12-26",
   "grupy": {
-   "S&P 400": {
-    "sygnalow": 6,
-    "kup": 6,
+   "Europa": {
+    "sygnalow": 1,
+    "kup": 0,
     "weszlo": 0,
     "okno_5": {
      "ocenionych": 0,
@@ -1881,14 +2176,36 @@
      "cel": 0,
      "wyjscie": 0,
      "nic": 0,
-     "w_toku": 6,
+     "w_toku": 1,
+     "brak": 0
+    }
+   },
+   "S&P 400": {
+    "sygnalow": 7,
+    "kup": 7,
+    "weszlo": 6,
+    "okno_5": {
+     "ocenionych": 0,
+     "sredni_zwrot": null,
+     "srednia_przewaga": null
+    },
+    "okno_20": {
+     "ocenionych": 0,
+     "sredni_zwrot": null,
+     "srednia_przewaga": null
+    },
+    "widelki": {
+     "cel": 0,
+     "wyjscie": 0,
+     "nic": 0,
+     "w_toku": 7,
      "brak": 0
     }
    },
    "STOXX 600": {
-    "sygnalow": 3,
-    "kup": 2,
-    "weszlo": 0,
+    "sygnalow": 4,
+    "kup": 3,
+    "weszlo": 1,
     "okno_5": {
      "ocenionych": 0,
      "sredni_zwrot": null,
@@ -1903,7 +2220,7 @@
      "cel": 0,
      "wyjscie": 0,
      "nic": 0,
-     "w_toku": 3,
+     "w_toku": 4,
      "brak": 0
     }
    }
