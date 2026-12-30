@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-29T13:12:28+00:00",
+ "wygenerowano": "2026-12-30T03:02:25+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -17,8 +17,8 @@
   "wg_poziomu": {
    "kup": {
     "5": {
-     "ocenionych": 2,
-     "srednia_przewaga": -0.014124,
+     "ocenionych": 3,
+     "srednia_przewaga": -0.01523,
      "dodatnich": 1
     },
     "20": {
@@ -34,9 +34,9 @@
    },
    "obserwuj": {
     "5": {
-     "ocenionych": 8,
-     "srednia_przewaga": -0.031967,
-     "dodatnich": 3
+     "ocenionych": 9,
+     "srednia_przewaga": -0.02185,
+     "dodatnich": 4
     },
     "20": {
      "ocenionych": 0,
@@ -264,6 +264,13 @@
      "h": 177.75,
      "l": 174.03,
      "c": 175.39
+    },
+    {
+     "d": "2026-12-29",
+     "o": 173.97,
+     "h": 175.39,
+     "l": 173.03,
+     "c": 175.15
     }
    ]
   },
@@ -381,6 +388,13 @@
      "h": 51.09,
      "l": 50.01,
      "c": 51.03
+    },
+    {
+     "d": "2026-12-29",
+     "o": 50.85,
+     "h": 51.28,
+     "l": 49.81,
+     "c": 50.21
     }
    ]
   },
@@ -488,6 +502,13 @@
      "h": 156.07,
      "l": 153.9,
      "c": 156.03
+    },
+    {
+     "d": "2026-12-29",
+     "o": 157.3,
+     "h": 158.19,
+     "l": 154.75,
+     "c": 156.29
     }
    ]
   },
@@ -599,6 +620,13 @@
      "h": 47.61,
      "l": 47.15,
      "c": 47.48
+    },
+    {
+     "d": "2026-12-29",
+     "o": 47.93,
+     "h": 49.1,
+     "l": 47.84,
+     "c": 48.41
     }
    ]
   },
@@ -1037,7 +1065,12 @@
    "data_wejscia": "2026-12-22",
    "cena_wejscia": 99.59,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-29",
+     "zwrot": -0.00733,
+     "zwrot_spy": 0.010111,
+     "przewaga": -0.017441
+    },
     "20": null,
     "60": null
    },
@@ -1092,6 +1125,13 @@
      "h": 98.25,
      "l": 96.89,
      "c": 97.47
+    },
+    {
+     "d": "2026-12-29",
+     "o": 97.1,
+     "h": 98.94,
+     "l": 97.1,
+     "c": 98.86
     }
    ]
   },
@@ -1111,7 +1151,12 @@
    "data_wejscia": "2026-12-22",
    "cena_wejscia": 63.01,
    "okna": {
-    "5": null,
+    "5": {
+     "data": "2026-12-29",
+     "zwrot": 0.069195,
+     "zwrot_spy": 0.010111,
+     "przewaga": 0.059084
+    },
     "20": null,
     "60": null
    },
@@ -1230,6 +1275,13 @@
      "h": 4882.5,
      "l": 4804.8101,
      "c": 4845.3398
+    },
+    {
+     "d": "2026-12-29",
+     "o": 4807.0601,
+     "h": 4844.3198,
+     "l": 4742.7798,
+     "c": 4770.1699
     }
    ]
   },
@@ -1283,6 +1335,13 @@
      "h": 14.0,
      "l": 13.38,
      "c": 13.79
+    },
+    {
+     "d": "2026-12-29",
+     "o": 13.84,
+     "h": 13.96,
+     "l": 13.47,
+     "c": 13.5
     }
    ]
   },
@@ -1336,6 +1395,13 @@
      "h": 160.07,
      "l": 156.5,
      "c": 159.87
+    },
+    {
+     "d": "2026-12-29",
+     "o": 161.0,
+     "h": 161.88,
+     "l": 156.08,
+     "c": 159.32
     }
    ]
   },
@@ -1404,9 +1470,9 @@
    "grupa": "STOXX 600",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.309787,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-29",
+   "cena_wejscia": 9.8,
    "okna": {
     "5": null,
     "20": null,
@@ -1415,19 +1481,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-29",
+     "cena_wejscia": 9.8,
+     "cel": 10.2535,
+     "stop": 8.33,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-29",
+     "cena_wejscia": 9.8,
+     "cel": 10.9149,
+     "stop": 9.349,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-29",
+     "o": 9.8,
+     "h": 9.896,
+     "l": 9.786,
+     "c": 9.81
+    }
+   ]
   },
   {
    "ticker": "GAP",
@@ -1479,6 +1561,13 @@
      "h": 19.37,
      "l": 18.97,
      "c": 18.99
+    },
+    {
+     "d": "2026-12-29",
+     "o": 18.97,
+     "h": 19.02,
+     "l": 18.61,
+     "c": 18.88
     }
    ]
   },
@@ -1505,7 +1594,7 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
      "data_wejscia": "2026-12-28",
@@ -1532,6 +1621,13 @@
      "h": 68.21,
      "l": 66.87,
      "c": 67.08
+    },
+    {
+     "d": "2026-12-29",
+     "o": 67.27,
+     "h": 67.87,
+     "l": 66.49,
+     "c": 67.26
     }
    ]
   },
@@ -1585,6 +1681,13 @@
      "h": 51.85,
      "l": 50.75,
      "c": 51.59
+    },
+    {
+     "d": "2026-12-29",
+     "o": 51.26,
+     "h": 51.5,
+     "l": 50.66,
+     "c": 51.22
     }
    ]
   },
@@ -1638,6 +1741,13 @@
      "h": 18.01,
      "l": 17.58,
      "c": 17.92
+    },
+    {
+     "d": "2026-12-29",
+     "o": 17.84,
+     "h": 18.11,
+     "l": 17.69,
+     "c": 17.74
     }
    ]
   },
@@ -1831,9 +1941,9 @@
    "grupa": "S&P 400",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.421913,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-29",
+   "cena_wejscia": 125.0,
    "okna": {
     "5": null,
     "20": null,
@@ -1842,19 +1952,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-29",
+     "cena_wejscia": 125.0,
+     "cel": 132.8728,
+     "stop": 106.25,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-29",
+     "cena_wejscia": 125.0,
+     "cel": 144.9858,
+     "stop": 118.8694,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-29",
+     "o": 125.0,
+     "h": 125.9,
+     "l": 123.3,
+     "c": 124.1
+    }
+   ]
   },
   {
    "ticker": "BKG.L",
@@ -1868,9 +1994,9 @@
    "grupa": "STOXX 600",
    "wersja_regul": "v2",
    "zysk_do_ryzyka": 0.446389,
-   "status": "czeka",
-   "data_wejscia": null,
-   "cena_wejscia": null,
+   "status": "ocena",
+   "data_wejscia": "2026-12-29",
+   "cena_wejscia": 29.78,
    "okna": {
     "5": null,
     "20": null,
@@ -1879,19 +2005,35 @@
    "widelki": {
     "wynik": "w_toku"
    },
-   "strefa_trafiona": null,
+   "strefa_trafiona": true,
    "warianty": {
     "nowa": {
+     "data_wejscia": "2026-12-29",
+     "cena_wejscia": 29.78,
+     "cel": 31.1394,
+     "stop": 25.214,
      "wyjscie": "w_toku"
     },
     "stara": {
+     "data_wejscia": "2026-12-29",
+     "cena_wejscia": 29.78,
+     "cel": 32.0392,
+     "stop": 22.115,
      "wyjscie": "w_toku"
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
     }
    },
-   "sciezka": []
+   "sciezka": [
+    {
+     "d": "2026-12-29",
+     "o": 29.78,
+     "h": 29.78,
+     "l": 29.2,
+     "c": 29.42
+    }
+   ]
   },
   {
    "ticker": "STLAP.PA",
@@ -1979,6 +2121,12 @@
    "wplacone": 1350.0,
    "system": 1367.13,
    "spy": 1378.43
+  },
+  {
+   "data": "2026-12-29",
+   "wplacone": 1500.0,
+   "system": 1518.65,
+   "spy": 1531.11
   }
  ],
  "decyzje": {
@@ -2006,9 +2154,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": 0.078276,
-    "zwrot_spy": 0.053384,
-    "przewaga": 0.024892
+    "zwrot": 0.059807,
+    "zwrot_spy": 0.050089,
+    "przewaga": 0.009717
    },
    {
     "ticker": "ETN",
@@ -2018,9 +2166,9 @@
     "cena": 327.0,
     "sztuk": 0.0387,
     "otwarta": true,
-    "zwrot": 0.027737,
-    "zwrot_spy": 0.047765,
-    "przewaga": -0.020028
+    "zwrot": 0.018838,
+    "zwrot_spy": 0.044488,
+    "przewaga": -0.02565
    },
    {
     "ticker": "BG",
@@ -2030,9 +2178,9 @@
     "cena": 87.87,
     "sztuk": 0.1608,
     "otwarta": true,
-    "zwrot": 0.013884,
-    "zwrot_spy": 0.030141,
-    "przewaga": -0.016257
+    "zwrot": 0.005007,
+    "zwrot_spy": 0.026919,
+    "przewaga": -0.021912
    }
   ],
   "seria": [
@@ -2089,6 +2237,12 @@
     "wplacone": 50.76,
     "ty": 54.9409,
     "spy": 52.7419
+   },
+   {
+    "data": "2026-12-29",
+    "wplacone": 50.76,
+    "ty": 54.4814,
+    "spy": 52.6154
    }
   ]
  },
@@ -2224,7 +2378,7 @@
    "S&P 400": {
     "sygnalow": 7,
     "kup": 7,
-    "weszlo": 6,
+    "weszlo": 7,
     "okno_5": {
      "ocenionych": 0,
      "sredni_zwrot": null,
@@ -2246,7 +2400,7 @@
    "STOXX 600": {
     "sygnalow": 4,
     "kup": 3,
-    "weszlo": 2,
+    "weszlo": 4,
     "okno_5": {
      "ocenionych": 0,
      "sredni_zwrot": null,
