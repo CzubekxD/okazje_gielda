@@ -393,7 +393,7 @@
      "bez rotacji: BC.MI: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 10/20, ETN 8/126, LYB 6/20, EBAY 6/20)",
      "bez rotacji: BRBY.L: brak gotówki, a wszystkie pozycje mają jeszcze przewagę (COIN 10/20, ETN 8/126, LYB 6/20, EBAY 6/20)"
     ],
-    "wartosc_pln": 210.75
+    "wartosc_pln": 211.35
    },
    "bez_rotacji": {
     "zdarzenia": [
@@ -402,7 +402,7 @@
      "BC.MI: brak gotówki, czeka",
      "BRBY.L: brak gotówki, czeka"
     ],
-    "wartosc_pln": 210.75
+    "wartosc_pln": 211.35
    }
   }
  ],
