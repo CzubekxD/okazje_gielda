@@ -66,7 +66,7 @@ data,ticker,rynek,akcja,cena,sztuk,waluta,typ_sygnalu,poziom,uwagi
 ```
 
 - `akcja`: `zlecenie_kupna`, `kupno`, `sprzedaz`, `anulowane` (zlecenie), `gotowka` (wolne środki), `wplata`, `werdykt` (wynik analizy).
-- `werdykt`: gdy analiza odradza zakup, zacznij `uwagi` od `NIE KUPUJ`. Dashboard pokaże wtedy przy sygnale „Nie kupuj” zamiast „Kup”.
+- `werdykt`: zacznij `uwagi` od `KUP`, `NIE KUPUJ` albo `TRZYMAJ`. Dashboard pokaże przy sygnale „Kup” dopiero po werdykcie `KUP`, wcześniej „Bez analizy”.
 - `rynek`: `USA`, `GPW` albo `EU`.
 - `sztuk`: wpisuj zawsze z XTB. Dokupienie to kolejny wiersz `kupno` (sztuki się sumują, cena się uśrednia).
   Sprzedaż części pozycji: `sprzedaz` z liczbą sprzedanych sztuk; bez liczby sztuk sprzedaż zamyka całą pozycję.

@@ -17,7 +17,7 @@ Etykieta kandydata mówiąca, co z nim zrobić: kup, obserwuj, obserwuj_ryzyko a
 _Unikaj_: ocena, rekomendacja
 
 **Werdykt**:
-Wynik osobnej analizy waloru zapisany w dzienniku (`akcja=werdykt`), np. NIE KUPUJ. Dashboard pokazuje „Nie kupuj” zamiast poziomu, ale poziom z reguł i ewaluacja się nie zmieniają.
+Wynik osobnej analizy waloru zapisany w dzienniku (`akcja=werdykt`), KUP, NIE KUPUJ albo TRZYMAJ. Dashboard pokazuje „Kup” dopiero po werdykcie KUP (wcześniej „Bez analizy”), ale poziom z reguł i ewaluacja się nie zmieniają.
 _Unikaj_: poziom (gdy chodzi o wynik analizy)
 
 **Spadek ponad rynek**:

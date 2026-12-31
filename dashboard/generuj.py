@@ -195,24 +195,43 @@ def wybierz(d, *pola):
     return {k: d.get(k) for k in pola}
 
 
-def odradzone(sygnaly):
-    """Indeksy sygnałów, których ostatni werdykt po analizie (akcja=werdykt w dzienniku) to NIE KUPUJ.
+def etykiety(sygnaly):
+    """Co pokazać w kolumnie Poziom. Samo przejście reguł to nie rada, żeby kupować.
 
-    Werdykt należy do ostatniego sygnału waloru sprzed jego daty, więc nowy sygnał zaczyna bez werdyktu.
-    Poziom z reguł zostaje bez zmian, bo na nim liczy się ewaluacja.
+    Werdykt (akcja=werdykt w dzienniku) należy do ostatniego sygnału waloru sprzed jego daty, a liczy się
+    najnowszy. NIE KUPUJ wygrywa zawsze. Sygnał z poziomem kup dostaje „kup” dopiero po werdykcie KUP i tylko
+    dopóki jest w dzisiejszym raporcie. Poziom z reguł zostaje bez zmian, bo na nim liczy się ewaluacja.
     """
-    wynik = set()
+    klucze = [(s["ticker"], s["rynek"]) for s in sygnaly]
+
+    def ostatni(klucz, do="9999"):
+        pasuje = [i for i, s in enumerate(sygnaly) if klucze[i] == klucz and s["data"] <= do]
+        return max(pasuje, key=lambda i: sygnaly[i]["data"], default=None)
+
+    werdykty = {}
     for r in sorted((r for r in dziennik if r["akcja"].strip() == "werdykt"), key=lambda r: r["data"]):
-        pasuje = [i for i, s in enumerate(sygnaly) if s["data"] <= r["data"]
-                  and (s["ticker"], s["rynek"]) == (r["ticker"].strip(), r["rynek"].strip())]
-        if pasuje:
-            i = max(pasuje, key=lambda i: sygnaly[i]["data"])
-            (wynik.add if re.match(r"\s*NIE KUPUJ", r["uwagi"] or "", re.I) else wynik.discard)(i)
-    return wynik
+        w = re.match(r"\s*(NIE KUPUJ|KUP|TRZYMAJ)\b", r["uwagi"] or "", re.I)
+        if w:
+            werdykty[ostatni((r["ticker"].strip(), r["rynek"].strip()), r["data"])] = w.group(1).upper()
+    aktywne = {(k["ticker"], k.get("rynek")) for k in latest.get("kandydaci") or []}
+
+    def etykieta(i, s):
+        w = werdykty.get(i)
+        if w == "NIE KUPUJ":
+            return "nie_kupuj"
+        if s["poziom"] != "kup":
+            return s["poziom"]
+        if w == "TRZYMAJ" and s["ticker"] in otwarte:
+            return "trzymaj"
+        if klucze[i] not in aktywne or ostatni(klucze[i]) != i:
+            return "nieaktualny"
+        return "kup" if w == "KUP" else "bez_analizy"
+
+    return [etykieta(i, s) for i, s in enumerate(sygnaly)]
 
 
 def ewaluacja_dla_strony(ew):
-    nie_kupuj = odradzone(ew.get("sygnaly") or [])
+    etyk = etykiety(ew.get("sygnaly") or [])
     pods = ew.get("podsumowanie") or {}
     okno = ew.get("okno_glowne", 20)
     return dict(
@@ -223,10 +242,10 @@ def ewaluacja_dla_strony(ew):
         warianty=[w for w in (pods.get("warianty") or {}).values() if w],
         wersje=[dict(wersja=k, **wybierz(v, "sygnalow", "srednia_przewaga")) for k, v in (pods.get("wg_wersji") or {}).items()],
         sygnaly=[dict(wybierz(s, "ticker", "rynek", "data", "poziom", "status", "strefa_trafiona"),
-                      nie_kupuj=i in nie_kupuj, typy=s.get("typy") or [], widelki=(s.get("widelki") or {}).get("wynik"),
+                      etykieta=e, typy=s.get("typy") or [], widelki=(s.get("widelki") or {}).get("wynik"),
                       przewaga={str(n): ((s.get("okna") or {}).get(str(n)) or {}).get("przewaga")
                                 for n in ew.get("okna") or [5, 20, 60]})
-                 for i, s in enumerate(ew.get("sygnaly") or [])],
+                 for s, e in zip(ew.get("sygnaly") or [], etyk)],
         portfel=[dict(data=x["data"], a=x["system"] - x["wplacone"], b=x["spy"] - x["wplacone"])
                  for x in ew.get("portfel_systemu") or []],
         zakupy=[dict(data=x["data"], a=x["ty"] - x["wplacone"], b=x["spy"] - x["wplacone"])
