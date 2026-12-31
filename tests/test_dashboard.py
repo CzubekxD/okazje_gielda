@@ -81,3 +81,20 @@ def test_etykieta_sygnalu_z_werdyktu(tmp_path):
     # archiwum: odradzone i nieobecne w raporcie, ale nigdy to, co jest w portfelu
     assert [s["archiwum"] for s in sygnaly] == [True, False, True, False, True, False, True, False, False, True]
     assert [s["poziom"] for s in sygnaly] == [s["poziom"] for s, _ in przypadki]
+
+
+def test_dalszy_spadek_w_tabeli_a_slaba_kondycja_w_archiwum(tmp_path):
+    def syg(ticker, status="spada_dalej", kondycja="dobra"):
+        return {"ticker": ticker, "rynek": "USA", "data": "2026-03-02", "poziom": "obserwuj",
+                "dalszy_spadek": {"status": status, "data": "2026-03-06", "kondycja": {"ocena": kondycja}}}
+
+    def werdykt(data, ticker):
+        return f"{data},{ticker},USA,werdykt,10,,USD,C,kup,NIE KUPUJ\n"
+
+    sygnaly = [syg("DOBRA"), syg("SLABA", kondycja="slaba"), syg("BEZ", kondycja="brak_danych"), syg("KONIEC", "zakonczony"),
+               syg("PRZED"), syg("PO"), syg("AAA")]
+    dziennik = "2026-03-02,AAA,USA,kupno,10,2,USD,C,kup,\n" + werdykt("2026-03-04", "PRZED") + werdykt("2026-03-09", "PO")
+    wynik = _generuj(tmp_path, dziennik, {"sygnaly": sygnaly})["ewaluacja"]["sygnaly"]
+    assert [(s["etykieta"], s["archiwum"]) for s in wynik] == [
+        ("spada_dalej", False), ("slaba_kondycja", True), ("spada_dalej", False), ("obserwuj", True),
+        ("spada_dalej", False), ("nie_kupuj", True), ("obserwuj", False)]
