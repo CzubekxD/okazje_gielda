@@ -39,6 +39,14 @@ _Unikaj_: krach, korekta
 Zdarzenie: S&P 500, WIG20 albo STOXX 600 spadł o co najmniej 3% w jedną sesję (od zamknięcia do zamknięcia); samo ostrzeżenie, nie sygnał kupna.
 _Unikaj_: tąpnięcie rynku (gdy chodzi o jedną sesję)
 
+**Dalszy spadek**:
+Przecena, która w ciągu 20 sesji po sygnale zamknęła się co najmniej 10% poniżej ceny wejścia, zanim doszła do celu. Spółka w dobrej kondycji zostaje w obserwowanych jako „Spada dalej”, a drugi zakup liczymy tylko na próbę.
+_Unikaj_: druga szansa, uśrednianie (posiadanej pozycji nie dokupujemy)
+
+**Kondycja**:
+Ocena sprawozdań spółki w chwili dalszego spadku: dobra, gdy zysk z 12 miesięcy i gotówka z działalności są na plusie, a zysk nie spadł o ponad 25% rok do roku; inaczej słaba. Bez danych o zysku: brak_danych. Banków i ubezpieczycieli nie oceniamy po gotówce z działalności.
+_Unikaj_: fundamenty, jakość spółki
+
 **Widełki**:
 Strefa zakupu, poziom wyjścia i cel podane w raporcie dla kandydata.
 _Unikaj_: stop, TP, zakres

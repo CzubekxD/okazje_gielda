@@ -201,7 +201,8 @@ def etykiety(sygnaly):
     Werdykt (akcja=werdykt w dzienniku) należy do ostatniego sygnału waloru sprzed jego daty, a liczy się
     najnowszy. NIE KUPUJ wygrywa zawsze. Sygnał z poziomem kup dostaje „kup” dopiero po werdykcie KUP i tylko
     dopóki jest w dzisiejszym raporcie. Do archiwum idzie to, czego nie ma w portfelu i czego już nie bierzemy
-    pod uwagę: odradzone albo nieobecne w dzisiejszym raporcie. Poziom z reguł zostaje bez zmian, bo na nim liczy się ewaluacja.
+    pod uwagę: odradzone albo nieobecne w dzisiejszym raporcie. Wyjątek: przecena, która po sygnale spadła o kolejne
+    10%, zostaje w tabeli jako „spada_dalej”, a przy słabej kondycji spółki trafia do archiwum. Poziom z reguł zostaje bez zmian, bo na nim liczy się ewaluacja.
     """
     klucze = [(s["ticker"], s["rynek"]) for s in sygnaly]
 
@@ -213,7 +214,7 @@ def etykiety(sygnaly):
     for r in sorted((r for r in dziennik if r["akcja"].strip() == "werdykt"), key=lambda r: r["data"]):
         w = re.match(r"\s*(NIE KUPUJ|KUP|TRZYMAJ)\b", r["uwagi"] or "", re.I)
         if w:
-            werdykty[ostatni((r["ticker"].strip(), r["rynek"].strip()), r["data"])] = w.group(1).upper()
+            werdykty[ostatni((r["ticker"].strip(), r["rynek"].strip()), r["data"])] = (w.group(1).upper(), r["data"])
     aktywne = {(k["ticker"], k.get("rynek")) for k in latest.get("kandydaci") or []}
 
     def aktualny(i):
@@ -223,7 +224,11 @@ def etykiety(sygnaly):
         return sygnaly[i]["ticker"] in otwarte and ostatni(klucze[i]) == i
 
     def etykieta(i, s):
-        w = werdykty.get(i)
+        w, data_w = werdykty.get(i, (None, ""))
+        d = s.get("dalszy_spadek") or {}
+        # werdykt sprzed dalszego spadku dotyczył innej ceny, więc go nie przykrywa
+        if d.get("status") == "spada_dalej" and not w_portfelu(i) and not (w == "NIE KUPUJ" and data_w > d["data"]):
+            return "slaba_kondycja" if (d.get("kondycja") or {}).get("ocena") == "slaba" else "spada_dalej"
         if w == "NIE KUPUJ":
             return "nie_kupuj"
         if s["poziom"] != "kup":
@@ -237,7 +242,8 @@ def etykiety(sygnaly):
     pary = []
     for i, s in enumerate(sygnaly):
         e = etykieta(i, s)
-        pary.append((e, not w_portfelu(i) and (e == "nie_kupuj" or not aktualny(i))))
+        pary.append((e, not w_portfelu(i) and e != "spada_dalej"
+                         and (e in ("nie_kupuj", "slaba_kondycja") or not aktualny(i))))
     return pary
 
 
