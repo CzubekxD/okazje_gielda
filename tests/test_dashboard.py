@@ -78,4 +78,6 @@ def test_etykieta_sygnalu_z_werdyktu(tmp_path):
     kandydaci = [{"ticker": x, "rynek": "USA"} for x in ("NIE", "ZMIANA", "BRAK", "OBS")]
     sygnaly = _generuj(tmp_path, dziennik, {"sygnaly": [s for s, _ in przypadki]}, kandydaci)["ewaluacja"]["sygnaly"]
     assert [s["etykieta"] for s in sygnaly] == [e for _, e in przypadki]
+    # archiwum: odradzone i nieobecne w raporcie, ale nigdy to, co jest w portfelu
+    assert [s["archiwum"] for s in sygnaly] == [True, False, True, False, True, False, True, False, False, True]
     assert [s["poziom"] for s in sygnaly] == [s["poziom"] for s, _ in przypadki]
