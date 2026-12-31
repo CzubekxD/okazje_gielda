@@ -20,6 +20,10 @@ _Unikaj_: ocena, rekomendacja
 Wynik osobnej analizy waloru zapisany w dzienniku (`akcja=werdykt`), KUP, NIE KUPUJ albo TRZYMAJ. Dashboard pokazuje „Kup” dopiero po werdykcie KUP (wcześniej „Bez analizy”), ale poziom z reguł i ewaluacja się nie zmieniają.
 _Unikaj_: poziom (gdy chodzi o wynik analizy)
 
+**Powrót**:
+Data w werdykcie NIE KUPUJ (`powrót RRRR-MM-DD`), kiedy raport ma sprawdzić spółkę jeszcze raz. Do tego dnia dashboard pokazuje „Czekamy”, potem „Do sprawdzenia”.
+_Unikaj_: przypomnienie
+
 **Spadek ponad rynek**:
 Zmiana kursu walora minus zmiana indeksu jego rynku (SPY, WIG, Euro Stoxx 50) w tym samym czasie; to od niej zależy typ C, a nie od surowego spadku.
 _Unikaj_: przecena (gdy chodzi o liczbę)
@@ -29,7 +33,7 @@ Reguła, która nie dopuszcza do typu C spadku z wiadomością firmową (wyniki,
 _Unikaj_: filtr newsów, klasyfikacja przyczyny
 
 **Informacja insiderska**:
-Typ B pokazywany tylko jako informacja (kto kupił i po jakiej cenie), nigdy z poziomem kup.
+Typ B: zakupy zarządu. Sam nigdy nie daje poziomu kup, więc nie trafia do raportu ani do tabeli aktualnych sygnałów; kod śledzi go tylko do ewaluacji.
 
 **Tąpnięcie rynku**:
 Stan: S&P 500 co najmniej 10% pod szczytem z 52 tygodni albo VIX powyżej 25; notka o możliwym dokupieniu ETF-u, oceniana w ewaluacji.

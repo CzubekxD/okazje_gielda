@@ -50,6 +50,32 @@ def test_ewaluacja_i_tekst_ze_znacznikiem(tmp_path):
     assert e["warianty"][0]["opis"] == "Nowa reguła" and e["tapniecia"][0]["powody"] == ["VIX 31"]
 
 
+def test_powrot_do_obserwowanych(tmp_path):
+    def syg(ticker, poziom="kup", typy=("C",)):
+        return {"ticker": ticker, "rynek": "USA", "data": "2026-03-02", "poziom": poziom, "typy": list(typy)}
+
+    def werdykt(data, ticker, tekst):
+        return f'{data},{ticker},USA,werdykt,10,,USD,C,kup,"{tekst}"\n'
+
+    # raport jest z 2026-03-11
+    przypadki = [
+        (syg("CZEKA"), ("czekamy", False, "2026-03-12")),
+        (syg("DZIS"), ("do_sprawdzenia", False, "2026-03-11")),
+        (syg("PO"), ("nie_kupuj", True, None)),                                  # nowszy werdykt bez daty zamyka temat
+        (syg("INSIDER", "obserwuj", "B"), ("insiderzy", True, None)),
+        (syg("AWANS", "obserwuj", "B"), ("bez_analizy", False, None)),           # dziś spełnia regułę przeceny
+        (syg("RYZYKO", "obserwuj_ryzyko"), ("obserwuj_ryzyko", False, None)),
+    ]
+    dziennik = (werdykt("2026-03-03", "CZEKA", "NIE KUPUJ: wyniki; powrót 2026-03-12")
+                + werdykt("2026-03-03", "DZIS", "NIE KUPUJ: wyniki; powrót 2026-03-11")
+                + werdykt("2026-03-03", "PO", "NIE KUPUJ; powrót 2026-03-09") + werdykt("2026-03-10", "PO", "NIE KUPUJ"))
+    kandydaci = [{"ticker": "INSIDER", "rynek": "USA", "poziom": "obserwuj", "sygnaly": ["B"]},
+                 {"ticker": "AWANS", "rynek": "USA", "poziom": "kup", "sygnaly": ["B", "C"]},
+                 {"ticker": "RYZYKO", "rynek": "USA", "poziom": "obserwuj_ryzyko", "sygnaly": ["C"]}]
+    sygnaly = _generuj(tmp_path, dziennik, {"sygnaly": [s for s, _ in przypadki]}, kandydaci)["ewaluacja"]["sygnaly"]
+    assert [(s["etykieta"], s["archiwum"], s["powrot"]) for s in sygnaly] == [e for _, e in przypadki]
+
+
 def test_etykieta_sygnalu_z_werdyktu(tmp_path):
     def syg(ticker, data="2026-03-02", rynek="USA", poziom="kup"):
         return {"ticker": ticker, "rynek": rynek, "data": data, "poziom": poziom}
