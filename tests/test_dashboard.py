@@ -48,3 +48,18 @@ def test_ewaluacja_i_tekst_ze_znacznikiem(tmp_path):
     assert e["sygnaly"][0]["ticker"] == "</script><b>"
     assert e["sygnaly"][0]["przewaga"] == {"5": 0.03, "20": None}
     assert e["warianty"][0]["opis"] == "Nowa reguła" and e["tapniecia"][0]["powody"] == ["VIX 31"]
+
+
+def test_werdykt_nie_kupuj_przy_sygnale(tmp_path):
+    def syg(ticker, data, rynek="USA"):
+        return {"ticker": ticker, "rynek": rynek, "data": data, "poziom": "kup"}
+
+    ew = {"sygnaly": [syg("AAA", "2026-03-02"), syg("AAA", "2026-04-20"), syg("BBB", "2026-03-02"),
+                      syg("CCC", "2026-03-02"), syg("DDD", "2026-03-02"), syg("AAA", "2026-03-02", "GPW")]}
+    e = _generuj(tmp_path, '2026-03-04,AAA,USA,werdykt,10,,USD,C,kup,"NIE KUPUJ: wiadomości spółki"\n'
+                           '2026-03-03,BBB,USA,werdykt,10,,USD,C,kup,"NIE KUPUJ (obniżone)"\n'
+                           '2026-03-05,BBB,USA,werdykt,10,,USD,C,kup,"KUP (warunkowo)"\n'
+                           '2026-03-03,CCC,USA,werdykt,10,,USD,C,kup,"TRZYMAJ"\n', ew)["ewaluacja"]
+    # tylko pierwszy sygnał AAA w USA: nowy sygnał, zmieniony werdykt, brak analizy i inny rynek zostają przy regułach
+    assert [s["nie_kupuj"] for s in e["sygnaly"]] == [True, False, False, False, False, False]
+    assert {s["poziom"] for s in e["sygnaly"]} == {"kup"}
