@@ -1,7 +1,7 @@
 {
  "data": "2027-01-01",
  "wersja_regul": "v2",
- "wygenerowano": "2027-01-01T03:09:24+00:00",
+ "wygenerowano": "2027-01-01T13:20:28+00:00",
  "rynek": {
   "^VIX": {
    "data_notowania": "2026-12-31",
@@ -186,18 +186,18 @@
    "GPW": "2026-12-31",
    "USA": "2026-12-31"
   },
-  "nieaktualne": 641,
+  "nieaktualne": 376,
   "przyklady": [
    "11B (2026-12-30)",
    "1AT (2026-12-30)",
    "A2A.MI (2026-12-30)",
-   "AAF.L (2026-12-30)",
-   "AAL.L (2026-12-30)",
-   "AALB.AS (2026-12-30)",
    "ABBN.SW (2026-12-30)",
-   "ABDN.L (2026-12-30)",
    "ABE (2026-12-30)",
-   "ABF.L (2026-12-30)"
+   "ABS (2026-12-30)",
+   "ACLN.SW (2026-12-30)",
+   "ACP (2026-12-30)",
+   "ADDT-B.ST (2026-12-30)",
+   "ADEN.SW (2026-12-30)"
   ]
  },
  "tapniecie_rynku": {
@@ -226,10 +226,10 @@
   {
    "symbol": "BTC-USD",
    "nazwa": "Bitcoin",
-   "data_notowania": "2026-12-30",
-   "kurs_usd": 49938.2,
-   "srednia_10m": 68850.1,
-   "wobec_sredniej": -0.2747,
+   "data_notowania": "2026-12-31",
+   "kurs_usd": 49323.19,
+   "srednia_10m": 68788.6,
+   "wobec_sredniej": -0.283,
    "trend": "pod"
   }
  ],
@@ -309,32 +309,32 @@
   "EU": [
    {
     "ticker": "BRBY.L",
-    "kurs": 9.826,
-    "zmiana_1s": 0.0016,
-    "zmiana_20s": -0.1655,
-    "ponad_rynek_1s": 0.0033,
-    "ponad_rynek_20s": -0.1921,
-    "bliskosc": 0.96,
+    "kurs": 9.754,
+    "zmiana_1s": -0.0073,
+    "zmiana_20s": -0.1723,
+    "ponad_rynek_1s": -0.0056,
+    "ponad_rynek_20s": -0.1989,
+    "bliskosc": 0.995,
     "okno": "20s",
     "bez_indeksu": false
    },
    {
-    "ticker": "STLAP.PA",
-    "kurs": 2.8905,
-    "zmiana_1s": -0.0046,
-    "zmiana_20s": -0.1588,
-    "ponad_rynek_1s": -0.0029,
-    "ponad_rynek_20s": -0.1854,
-    "bliskosc": 0.927,
+    "ticker": "KER.PA",
+    "kurs": 145.42,
+    "zmiana_1s": -0.0112,
+    "zmiana_20s": -0.169,
+    "ponad_rynek_1s": -0.0095,
+    "ponad_rynek_20s": -0.1956,
+    "bliskosc": 0.978,
     "okno": "20s",
     "bez_indeksu": false
    },
    {
     "ticker": "NEX.PA",
-    "kurs": 102.7,
-    "zmiana_1s": -0.0048,
+    "kurs": 103.2,
+    "zmiana_1s": 0.0049,
     "zmiana_20s": -0.1589,
-    "ponad_rynek_1s": -0.0031,
+    "ponad_rynek_1s": 0.0066,
     "ponad_rynek_20s": -0.1855,
     "bliskosc": 0.927,
     "okno": "20s",
@@ -1324,7 +1324,7 @@
  ],
  "bledy": [
   "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 53 sesji)",
-  "NIEAKTUALNE KURSY: 641 walorów bez sesji {'EU': '2026-12-31', 'GPW': '2026-12-31', 'USA': '2026-12-31'} (np. 11B (2026-12-30), 1AT (2026-12-30), A2A.MI (2026-12-30)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe",
+  "NIEAKTUALNE KURSY: 376 walorów bez sesji {'EU': '2026-12-31', 'GPW': '2026-12-31', 'USA': '2026-12-31'} (np. 11B (2026-12-30), 1AT (2026-12-30), A2A.MI (2026-12-30)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe",
   "REC.MI: za mało notowań (1)"
  ],
  "liczba_bledow": 3
