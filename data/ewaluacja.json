@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2026-12-31T12:49:46+00:00",
+ "wygenerowano": "2027-01-01T03:09:24+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -121,16 +121,16 @@
    },
    "stara": {
     "opis": "Stara reguła",
-    "zamknietych": 3,
-    "w_toku": 19,
+    "zamknietych": 4,
+    "w_toku": 18,
     "bez_wejscia": 0,
-    "srednia_przewaga": -0.045652,
-    "mediana_przewagi": -0.006143,
+    "srednia_przewaga": -0.043016,
+    "mediana_przewagi": -0.020625,
     "lepszych_od_spy": 1,
-    "sredni_zwrot": -0.025778,
+    "sredni_zwrot": -0.03257,
     "wyjscia": {
      "cel": 2,
-     "stop": 1,
+     "stop": 2,
      "czas": 0,
      "wiadomosc": 0
     }
@@ -278,8 +278,19 @@
      "h": 176.0,
      "l": 172.11,
      "c": 173.22
+    },
+    {
+     "d": "2026-12-31",
+     "o": 171.09,
+     "h": 172.31,
+     "l": 168.53,
+     "c": 169.42
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "odbila",
+    "data": "2026-12-18"
+   }
   },
   {
    "ticker": "FISV",
@@ -409,8 +420,19 @@
      "h": 50.04,
      "l": 48.27,
      "c": 48.39
+    },
+    {
+     "d": "2026-12-31",
+     "o": 48.2,
+     "h": 48.2,
+     "l": 47.09,
+     "c": 47.99
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "odbila",
+    "data": "2026-12-23"
+   }
   },
   {
    "ticker": "CRM",
@@ -530,8 +552,18 @@
      "h": 158.7,
      "l": 152.84,
      "c": 152.95
+    },
+    {
+     "d": "2026-12-31",
+     "o": 152.7,
+     "h": 153.07,
+     "l": 150.11,
+     "c": 152.53
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "LYB",
@@ -655,8 +687,18 @@
      "h": 48.19,
      "l": 46.91,
      "c": 46.95
+    },
+    {
+     "d": "2026-12-31",
+     "o": 47.81,
+     "h": 48.0,
+     "l": 47.33,
+     "c": 47.43
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "PZU",
@@ -779,7 +821,10 @@
      "l": 73.68,
      "c": 73.68
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "BG",
@@ -1001,7 +1046,35 @@
      "l": 9.5,
      "c": 9.78
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "zakonczony",
+    "data": "2026-12-21",
+    "kurs": 7.6,
+    "od_sygnalu": -0.136364,
+    "wiadomosc_po_sygnale": null,
+    "proba": {
+     "data_wejscia": "2026-12-22",
+     "cena_wejscia": 7.58,
+     "cel": 8.2978,
+     "stop": 6.1444,
+     "wyjscie": "cel",
+     "sesji": 3,
+     "data_wyjscia": "2026-12-28",
+     "cena_wyjscia": 8.2978,
+     "zwrot": 0.094697,
+     "zwrot_spy": 0.01303,
+     "przewaga": 0.081667
+    },
+    "kondycja": {
+     "ocena": "slaba",
+     "powody": [
+      "strata netto z 12 miesięcy"
+     ],
+     "dane_do": "2025-12-31",
+     "oceniono": "2027-01-01"
+    }
+   }
   },
   {
    "ticker": "KTY",
@@ -1127,7 +1200,11 @@
      "l": 1186.0,
      "c": 1192.0
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "odbila",
+    "data": "2026-12-17"
+   }
   },
   {
    "ticker": "EBAY",
@@ -1219,8 +1296,18 @@
      "h": 98.59,
      "l": 95.1,
      "c": 95.34
+    },
+    {
+     "d": "2026-12-31",
+     "o": 95.35,
+     "h": 95.63,
+     "l": 94.72,
+     "c": 95.55
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "MCHP",
@@ -1324,7 +1411,10 @@
      "l": 143.7,
      "c": 147.06
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "NVR",
@@ -1390,8 +1480,18 @@
      "h": 4767.4902,
      "l": 4675.9199,
      "c": 4703.8701
+    },
+    {
+     "d": "2026-12-31",
+     "o": 4659.5498,
+     "h": 4708.3701,
+     "l": 4630.0,
+     "c": 4663.0098
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "BBWI",
@@ -1457,8 +1557,18 @@
      "h": 13.55,
      "l": 13.18,
      "c": 13.21
+    },
+    {
+     "d": "2026-12-31",
+     "o": 13.15,
+     "h": 13.21,
+     "l": 12.85,
+     "c": 12.94
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "HUBS",
@@ -1524,8 +1634,18 @@
      "h": 162.51,
      "l": 157.12,
      "c": 158.84
+    },
+    {
+     "d": "2026-12-31",
+     "o": 158.44,
+     "h": 159.55,
+     "l": 155.42,
+     "c": 159.32
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "BC.MI",
@@ -1596,7 +1716,10 @@
      "l": 71.0,
      "c": 71.04
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "BRBY.L",
@@ -1656,7 +1779,10 @@
      "l": 9.768,
      "c": 9.826
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "GAP",
@@ -1722,8 +1848,18 @@
      "h": 18.85,
      "l": 18.42,
      "c": 18.58
+    },
+    {
+     "d": "2026-12-31",
+     "o": 18.42,
+     "h": 18.51,
+     "l": 18.19,
+     "c": 18.45
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "COLM",
@@ -1789,8 +1925,18 @@
      "h": 67.29,
      "l": 66.0,
      "c": 66.33
+    },
+    {
+     "d": "2026-12-31",
+     "o": 65.92,
+     "h": 66.46,
+     "l": 65.14,
+     "c": 65.76
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "SMG",
@@ -1829,7 +1975,13 @@
      "cena_wejscia": 51.75,
      "cel": 57.2444,
      "stop": 49.0168,
-     "wyjscie": "w_toku"
+     "wyjscie": "stop",
+     "sesji": 4,
+     "data_wyjscia": "2026-12-31",
+     "cena_wyjscia": 49.01,
+     "zwrot": -0.052947,
+     "zwrot_spy": -0.01784,
+     "przewaga": -0.035107
     },
     "potwierdzenie": {
      "wyjscie": "w_toku"
@@ -1856,8 +2008,18 @@
      "h": 51.16,
      "l": 49.44,
      "c": 49.48
+    },
+    {
+     "d": "2026-12-31",
+     "o": 49.01,
+     "h": 49.34,
+     "l": 48.45,
+     "c": 49.22
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "VFC",
@@ -1923,8 +2085,18 @@
      "h": 17.79,
      "l": 17.19,
      "c": 17.33
+    },
+    {
+     "d": "2026-12-31",
+     "o": 17.13,
+     "h": 17.26,
+     "l": 16.94,
+     "c": 17.13
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "AVTR",
@@ -2116,7 +2288,10 @@
      "l": 18.535,
      "c": 18.685
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "DKS",
@@ -2175,8 +2350,18 @@
      "h": 124.47,
      "l": 122.55,
      "c": 123.93
+    },
+    {
+     "d": "2026-12-31",
+     "o": 123.0,
+     "h": 123.78,
+     "l": 119.95,
+     "c": 121.95
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "BKG.L",
@@ -2236,7 +2421,10 @@
      "l": 29.0,
      "c": 29.0
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   },
   {
    "ticker": "STLAP.PA",
@@ -2296,7 +2484,10 @@
      "l": 2.8815,
      "c": 2.8905
     }
-   ]
+   ],
+   "dalszy_spadek": {
+    "status": "czeka"
+   }
   }
  ],
  "portfel_systemu": [
@@ -2359,6 +2550,12 @@
    "wplacone": 1550.0,
    "system": 1551.84,
    "spy": 1573.93
+  },
+  {
+   "data": "2026-12-31",
+   "wplacone": 1550.0,
+   "system": 1549.9,
+   "spy": 1569.27
   }
  ],
  "decyzje": {
@@ -2386,9 +2583,9 @@
     "cena": 90.96,
     "sztuk": 0.1318,
     "otwarta": true,
-    "zwrot": 0.025726,
-    "zwrot_spy": 0.04059,
-    "przewaga": -0.014865
+    "zwrot": 0.038478,
+    "zwrot_spy": 0.031748,
+    "przewaga": 0.006731
    },
    {
     "ticker": "ETN",
@@ -2398,9 +2595,9 @@
     "cena": 327.0,
     "sztuk": 0.0387,
     "otwarta": true,
-    "zwrot": 0.012661,
-    "zwrot_spy": 0.03504,
-    "przewaga": -0.022379
+    "zwrot": -0.007676,
+    "zwrot_spy": 0.026244,
+    "przewaga": -0.03392
    },
    {
     "ticker": "BG",
@@ -2410,9 +2607,9 @@
     "cena": 87.87,
     "sztuk": 0.1608,
     "otwarta": true,
-    "zwrot": 0.000114,
-    "zwrot_spy": 0.01763,
-    "przewaga": -0.017516
+    "zwrot": 0.037442,
+    "zwrot_spy": 0.008982,
+    "przewaga": 0.028459
    }
   ],
   "seria": [
@@ -2481,6 +2678,12 @@
     "wplacone": 50.76,
     "ty": 53.9255,
     "spy": 52.2507
+   },
+   {
+    "data": "2026-12-31",
+    "wplacone": 50.76,
+    "ty": 54.3485,
+    "spy": 51.9112
    }
   ]
  },
@@ -2659,6 +2862,239 @@
    }
   },
   "uwaga": "zwroty przed kosztami (UK, Szwajcaria i Skandynawia mają je wyższe o 1–1,5%)"
+ },
+ "dalszy_spadek": {
+  "obserwowane": [],
+  "proba": {
+   "dobra": {
+    "sygnalow": 0,
+    "tickery": [],
+    "zamknietych": 0,
+    "srednia_przewaga": null,
+    "lepszych_od_spy": 0,
+    "wyjscia": {
+     "cel": 0,
+     "stop": 0,
+     "czas": 0,
+     "wiadomosc": 0
+    }
+   },
+   "slaba": {
+    "sygnalow": 1,
+    "tickery": [
+     "REX"
+    ],
+    "zamknietych": 1,
+    "srednia_przewaga": 0.081667,
+    "lepszych_od_spy": 1,
+    "wyjscia": {
+     "cel": 1,
+     "stop": 0,
+     "czas": 0,
+     "wiadomosc": 0
+    }
+   },
+   "brak_danych": {
+    "sygnalow": 0,
+    "tickery": [],
+    "zamknietych": 0,
+    "srednia_przewaga": null,
+    "lepszych_od_spy": 0,
+    "wyjscia": {
+     "cel": 0,
+     "stop": 0,
+     "czas": 0,
+     "wiadomosc": 0
+    }
+   }
+  },
+  "uwaga": "drugi zakup tylko na próbę; zwroty przed kosztami"
+ },
+ "werdykty": {
+  "lista": [
+   {
+    "ticker": "COIN",
+    "rynek": "USA",
+    "data": "2026-12-21",
+    "werdykt": "TRZYMAJ",
+    "przewaga": {
+     "5": 0.033838,
+     "20": null
+    }
+   },
+   {
+    "ticker": "LYB",
+    "rynek": "USA",
+    "data": "2026-12-22",
+    "werdykt": "KUP",
+    "przewaga": {
+     "5": 0.013573,
+     "20": null
+    }
+   },
+   {
+    "ticker": "EBAY",
+    "rynek": "USA",
+    "data": "2026-12-22",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": -0.017441,
+     "20": null
+    }
+   },
+   {
+    "ticker": "KER.PA",
+    "rynek": "EU",
+    "data": "2026-12-24",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "NVR",
+    "rynek": "USA",
+    "data": "2026-12-25",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "BBWI",
+    "rynek": "USA",
+    "data": "2026-12-28",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "HUBS",
+    "rynek": "USA",
+    "data": "2026-12-28",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "DKS",
+    "rynek": "USA",
+    "data": "2026-12-29",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "ETN",
+    "rynek": "USA",
+    "data": "2026-12-30",
+    "werdykt": "TRZYMAJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "BG",
+    "rynek": "USA",
+    "data": "2026-12-30",
+    "werdykt": "TRZYMAJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "COIN",
+    "rynek": "USA",
+    "data": "2026-12-31",
+    "werdykt": "TRZYMAJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "BKG.L",
+    "rynek": "EU",
+    "data": "2026-12-31",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "BC.MI",
+    "rynek": "EU",
+    "data": "2026-12-31",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   },
+   {
+    "ticker": "BRBY.L",
+    "rynek": "EU",
+    "data": "2026-12-31",
+    "werdykt": "NIE KUPUJ",
+    "przewaga": {
+     "5": null,
+     "20": null
+    }
+   }
+  ],
+  "wg_werdyktu": {
+   "KUP": {
+    "werdyktow": 1,
+    "okno_5": {
+     "ocenionych": 1,
+     "srednia_przewaga": 0.013573,
+     "trafnych": 1
+    },
+    "okno_20": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "trafnych": 0
+    }
+   },
+   "NIE KUPUJ": {
+    "werdyktow": 9,
+    "okno_5": {
+     "ocenionych": 1,
+     "srednia_przewaga": -0.017441,
+     "trafnych": 1
+    },
+    "okno_20": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "trafnych": 0
+    }
+   },
+   "TRZYMAJ": {
+    "werdyktow": 4,
+    "okno_5": {
+     "ocenionych": 1,
+     "srednia_przewaga": 0.033838,
+     "trafnych": 1
+    },
+    "okno_20": {
+     "ocenionych": 0,
+     "srednia_przewaga": null,
+     "trafnych": 0
+    }
+   }
+  },
+  "uwaga": "zwroty przed kosztami"
  },
  "bledy": []
 }
