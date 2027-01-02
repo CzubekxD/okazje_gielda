@@ -1,5 +1,5 @@
 {
- "wygenerowano": "2027-01-01T13:20:29+00:00",
+ "wygenerowano": "2027-01-02T02:57:12+00:00",
  "od": "2026-12-15",
  "benchmark": "SPY",
  "okna": [
@@ -3129,5 +3129,41 @@
   },
   "uwaga": "zwroty przed kosztami"
  },
+ "sledzenie_dna": [
+  {
+   "ticker": "BBWI",
+   "rynek": "USA",
+   "waluta": "USD",
+   "od": "2027-01-01",
+   "status": "sledzimy",
+   "kurs_startu": 12.94,
+   "kurs": 12.94,
+   "data_kursu": "2026-12-31",
+   "sesji": 0,
+   "zmiana": 0.0,
+   "dolek": 12.94,
+   "data_dolka": "2026-12-31",
+   "najnizej": 0.0,
+   "nad_dolkiem": 0.0,
+   "sesji_bez_dolka": 0
+  },
+  {
+   "ticker": "BC.MI",
+   "rynek": "EU",
+   "waluta": "EUR",
+   "od": "2027-01-01",
+   "status": "sledzimy",
+   "kurs_startu": 71.040001,
+   "kurs": 71.040001,
+   "data_kursu": "2026-12-30",
+   "sesji": 0,
+   "zmiana": 0.0,
+   "dolek": 71.040001,
+   "data_dolka": "2026-12-30",
+   "najnizej": 0.0,
+   "nad_dolkiem": 0.0,
+   "sesji_bez_dolka": 0
+  }
+ ],
  "bledy": []
 }

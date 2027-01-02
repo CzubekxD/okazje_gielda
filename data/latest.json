@@ -1,7 +1,7 @@
 {
- "data": "2027-01-01",
+ "data": "2027-01-02",
  "wersja_regul": "v2",
- "wygenerowano": "2027-01-01T13:20:28+00:00",
+ "wygenerowano": "2027-01-02T02:57:11+00:00",
  "rynek": {
   "^VIX": {
    "data_notowania": "2026-12-31",
@@ -173,31 +173,31 @@
  "kursy_walut": {
   "USDPLN": 4.1901,
   "EURPLN": 4.4398,
-  "GBPPLN": 5.3171,
+  "GBPPLN": 5.3213,
   "CHFPLN": 4.8209,
   "SEKPLN": 0.3894,
   "DKKPLN": 0.5939,
-  "NOKPLN": 0.4182
+  "NOKPLN": 0.4183
  },
  "aktualnosc": {
   "dane_aktualne": false,
   "oczekiwana_sesja": {
-   "EU": "2026-12-31",
-   "GPW": "2026-12-31",
-   "USA": "2026-12-31"
+   "EU": "2027-01-01",
+   "GPW": "2027-01-01",
+   "USA": "2027-01-01"
   },
-  "nieaktualne": 376,
+  "nieaktualne": 1538,
   "przyklady": [
    "11B (2026-12-30)",
    "1AT (2026-12-30)",
+   "A (2026-12-31)",
    "A2A.MI (2026-12-30)",
-   "ABBN.SW (2026-12-30)",
-   "ABE (2026-12-30)",
-   "ABS (2026-12-30)",
-   "ACLN.SW (2026-12-30)",
-   "ACP (2026-12-30)",
-   "ADDT-B.ST (2026-12-30)",
-   "ADEN.SW (2026-12-30)"
+   "AA (2026-12-31)",
+   "AAF.L (2026-12-31)",
+   "AAL (2026-12-31)",
+   "AAL.L (2026-12-31)",
+   "AALB.AS (2026-12-31)",
+   "AAON (2026-12-31)"
   ]
  },
  "tapniecie_rynku": {
@@ -210,7 +210,9 @@
   "prog": -0.03,
   "lista": [],
   "bez_ostatniej_sesji": [
-   "WIG20 (ostatnia sesja w danych: 2026-12-30)"
+   "S&P 500 (ostatnia sesja w danych: 2026-12-31)",
+   "WIG20 (ostatnia sesja w danych: 2026-12-30)",
+   "STOXX 600 (ostatnia sesja w danych: 2026-12-31)"
   ]
  },
  "inne_aktywa": [
@@ -532,7 +534,7 @@
     "B"
    ],
    "powody": [
-    "prezes/CFO kupił(o) akcje za 1 489 162 USD w 30 dni"
+    "prezes/CFO kupił(o) akcje za 1 374 095 USD w 30 dni"
    ],
    "flagi": [],
    "insiderzy": [
@@ -743,26 +745,12 @@
      "plan_10b5_1": false,
      "data_zgloszenia": "2026-12-09",
      "link": "https://www.sec.gov/Archives/edgar/data/1520006/000201575426000005/wk-form4_1796854084.xml"
-    },
-    {
-     "osoba": "Foran Joseph Wm",
-     "funkcja": "Chairman and CEO",
-     "ceo_cfo": true,
-     "data_transakcji": "2026-12-01",
-     "kod": "P",
-     "akcje": 2270.0,
-     "cena": 50.69,
-     "wartosc_usd": 115066.3,
-     "plan_10b5_1": false,
-     "data_zgloszenia": "2026-12-02",
-     "link": "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000040/wk-form4_1796247174.xml"
     }
    ],
    "poziom": "obserwuj",
    "widelki": {},
    "pozycja": {},
    "zrodla": [
-    "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000040/wk-form4_1796247174.xml",
     "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000043/wk-form4_1796906175.xml",
     "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000045/wk-form4_1797252335.xml",
     "https://www.sec.gov/Archives/edgar/data/1520006/000154065526000047/wk-form4_1797424386.xml",
@@ -780,8 +768,8 @@
    "branza": "Oil & Gas E&P",
    "data_wynikow": "2027-02-23",
    "insider": {
-    "srednia_cena": 45.26,
-    "kurs_vs_insider": 0.0219
+    "srednia_cena": 44.8,
+    "kurs_vs_insider": 0.0323
    },
    "wersja_regul": "v2",
    "grupa": "S&P 400"
@@ -1324,7 +1312,7 @@
  ],
  "bledy": [
   "ZAMROŻONE DANE (Yahoo nie aktualizuje, sprawdź w XTB, czy walor jest notowany): PZU (GPW, kurs 73.68 od 53 sesji)",
-  "NIEAKTUALNE KURSY: 376 walorów bez sesji {'EU': '2026-12-31', 'GPW': '2026-12-31', 'USA': '2026-12-31'} (np. 11B (2026-12-30), 1AT (2026-12-30), A2A.MI (2026-12-30)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe",
+  "NIEAKTUALNE KURSY: 1538 walorów bez sesji {'EU': '2027-01-01', 'GPW': '2027-01-01', 'USA': '2027-01-01'} (np. 11B (2026-12-30), 1AT (2026-12-30), A (2026-12-31)); sygnały i widełki liczone ze starszych cen, chyba że to święto giełdowe",
   "REC.MI: za mało notowań (1)"
  ],
  "liczba_bledow": 3
